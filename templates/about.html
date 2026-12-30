@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block title %}About | BeyondBig{% endblock %}
+
+{% block content %}
+<section class="page-heading" id="how-we-check">
+  <p class="eyebrow">About BeyondBig</p>
+  <h1>How we check jobs</h1>
+</section>
+
+<div class="about-grid">
+  <article class="text-card">
+    <h2>How we check companies</h2>
+    <p>This list does not include every company in Hyderabad. A company on the list may not be hiring. Check its website for the latest details.</p>
+    {% if published_count == 0 %}<p>No companies are listed yet.</p>{% endif %}
+    <p>We check some company job feeds automatically twice a day. We check other jobs by hand. Automatic checks are current for up to 48 hours. Manual checks are current for up to 14 days. If a check is missing or too old, we say “Not confirmed.”</p>
+    <p>If a job's deadline has passed, we mark it “Not confirmed.” Check the company job page before you apply.</p>
+    <p>We use the company details we can find. “Established / Private” does not tell you when a company started.</p>
+    <p>We use company lists from Invest Telangana and HYSEA. They do not list every company in Telangana.</p>
+    <ul>
+      <li><a href="https://invest.telangana.gov.in/sectors/it-and-gcc/" target="_blank" rel="noopener noreferrer">Invest Telangana: IT and GCC</a></li>
+      <li><a href="https://invest.telangana.gov.in/sectors/aerospace-and-defence/" target="_blank" rel="noopener noreferrer">Invest Telangana: Aerospace, Defence and Space</a></li>
+      <li><a href="https://it.telangana.gov.in/resources/industry-bodies/" target="_blank" rel="noopener noreferrer">Telangana IT Department: industry groups</a></li>
+      <li><a href="https://hysea.in/existing-members/" target="_blank" rel="noopener noreferrer">HYSEA company list</a></li>
+    </ul>
+  </article>
+  <article class="text-card">
+    <h2>Job status</h2>
+    <ul>
+      <li><span class="status open">Open</span> A recent check found at least one job in Hyderabad.</li>
+      <li><span class="status none">No openings</span> A recent check found no jobs in Hyderabad.</li>
+      <li><span class="status unknown">Not confirmed</span> We have not checked the job, could not check it, or the information is old.</li>
+    </ul>
+  </article>
+  <article class="text-card" id="job-safety">
+    <h2>Report a problem</h2>
+    <p>You cannot send a report from this site yet. Check every job on the company website. Never pay to apply, sign up, train, or get a job.</p>
+  </article>
+  <article class="text-card">
+    <h2>About this directory</h2>
+    <p>BeyondBig is not part of any company on this list. Each company decides which jobs it has open.</p>
+  </article>
+</div>
+{% endblock %}

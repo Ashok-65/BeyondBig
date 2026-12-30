@@ -1,0 +1,204 @@
+﻿{% extends "base.html" %}
+{% from "_company_card.html" import company_card %}
+{% from "_icons.html" import location_icon %}
+
+{% block title %}{% if filters.q %}{{ filters.q }} results | BeyondBig{% else %}Companies | BeyondBig{% endif %}{% endblock %}
+
+{% block content %}
+<section class="page-heading">
+  <p class="eyebrow">Companies</p>
+  <h1>{% if filters.q %}Search results{% else %}Search companies{% endif %}</h1>
+  <p>
+    Showing <strong>{{ page_start }}-{{ page_end }}</strong> of <strong>{{ total_results }}</strong> companies
+    {% if filters.q %}for <strong class="search-term">{{ filters.q }}</strong>{% endif %}
+  </p>
+</section>
+
+<p class="coverage-note">Company details may change. Only a recent company-site check can confirm hiring. Not confirmed means we do not have a current check.</p>
+
+<div class="recent-search-row">
+  <div>
+    <span>Recent searches</span>
+    <div class="recent-searches"></div>
+  </div>
+  <button type="button" data-clear-recent>Clear</button>
+</div>
+
+<form class="filters" method="get" action="{{ url_for('companies') }}">
+  {% set advanced_count = [filters.company_type, filters.category, filters.area, filters.hiring_status, filters.hires, filters.branch] | select | list | length %}
+  <label>
+    Search
+  <input id="company-search" name="q" value="{{ filters.q }}" type="search" autocomplete="off" placeholder="Company, area, or type">
+    <div class="suggestions-dropdown" aria-live="polite"></div>
+  </label>
+  <label>
+    Field
+    <select name="track">
+      <option value="">All fields</option>
+      <option value="core" {{ 'selected' if filters.track == 'core' }}>Core</option>
+      <option value="it" {{ 'selected' if filters.track == 'it' }}>IT</option>
+    </select>
+  </label>
+  <label>
+    Company type
+    <select name="company_group">
+      <option value="">All company types</option>
+      {% for group in options.company_groups %}
+        <option value="{{ group.value }}" {{ 'selected' if filters.company_group == group.value }}>{{ group.label }}</option>
+      {% endfor %}
+    </select>
+  </label>
+  <details class="advanced-filters">
+    <summary>More filters <span>{% if advanced_count %}{{ advanced_count }} active{% else %}Optional{% endif %}</span></summary>
+    <div class="advanced-filter-grid">
+      <label>
+        Business type
+        <select name="type">
+          <option value="">All types</option>
+          {% for type in options.types %}
+            <option value="{{ type }}" {{ 'selected' if filters.company_type|lower == type|lower }}>{{ type }}</option>
+          {% endfor %}
+        </select>
+      </label>
+      <label>
+        Industry
+        <select name="category">
+          <option value="">All industries</option>
+          {% for category in options.categories %}
+            <option value="{{ category }}" {{ 'selected' if filters.category|lower == category|lower }}>{{ category }}</option>
+          {% endfor %}
+        </select>
+      </label>
+      <label>
+        Area
+        <select name="area">
+          <option value="">All areas</option>
+          {% for area in options.areas %}
+            <option value="{{ area }}" {{ 'selected' if filters.area|lower == area|lower }}>{{ area }}</option>
+          {% endfor %}
+        </select>
+      </label>
+      <label>
+        Job status
+        <select name="status">
+          <option value="">Any status</option>
+          <option value="open" {{ 'selected' if filters.hiring_status == 'open' }}>Open</option>
+          <option value="none" {{ 'selected' if filters.hiring_status == 'none' }}>No openings</option>
+          <option value="unknown" {{ 'selected' if filters.hiring_status == 'unknown' }}>Not confirmed</option>
+        </select>
+      </label>
+      <label>
+        Experience level
+        <select name="hires">
+          <option value="">Any level</option>
+          <option value="freshers" {{ 'selected' if filters.hires == 'freshers' }}>Freshers</option>
+          <option value="experienced" {{ 'selected' if filters.hires == 'experienced' }}>Experienced</option>
+          <option value="both" {{ 'selected' if filters.hires == 'both' }}>Both</option>
+        </select>
+      </label>
+      <label>
+        Branch
+        <select name="branch">
+          <option value="">All branches</option>
+          {% for branch in options.branches %}
+            <option value="{{ branch }}" {{ 'selected' if filters.branch|lower == branch|lower }}>{{ branch }}</option>
+          {% endfor %}
+        </select>
+      </label>
+      <label>
+        Sort
+        <select name="sort">
+          <option value="open" {{ 'selected' if filters.sort == 'open' }}>Open first</option>
+          <option value="name" {{ 'selected' if filters.sort == 'name' }}>Name</option>
+          <option value="checked" {{ 'selected' if filters.sort == 'checked' }}>Checked recently</option>
+        </select>
+      </label>
+      <label>
+        View
+        <select name="view">
+          <option value="cards" {{ 'selected' if view_mode == 'cards' }}>Cards</option>
+          <option value="table" {{ 'selected' if view_mode == 'table' }}>Table</option>
+        </select>
+      </label>
+      <label>
+        Companies per page
+        <select name="page_size">
+          <option value="25" {{ 'selected' if page_size == '25' }}>25</option>
+          <option value="50" {{ 'selected' if page_size == '50' }}>50</option>
+          <option value="100" {{ 'selected' if page_size == '100' }}>100</option>
+          <option value="all" {{ 'selected' if page_size == 'all' }}>All ({{ total_results }})</option>
+        </select>
+      </label>
+    </div>
+  </details>
+  <div class="filter-actions">
+    <button type="submit">Apply</button>
+    <a class="clear-link" href="{{ url_for('companies') }}">Clear</a>
+  </div>
+</form>
+
+<div class="directory-tools">
+  <button type="button" class="copy-links-button" data-copy-careers>Copy job links</button>
+  <span class="copy-feedback" data-copy-feedback aria-live="polite"></span>
+</div>
+
+<div class="active-filters" aria-label="Active filters">
+  {% for key, value in filters.items() if value and key not in ['sort'] %}
+    <button type="button" class="filter-chip" data-filter="{{ 'type' if key == 'company_type' else 'status' if key == 'hiring_status' else key }}" data-value="{{ value }}">{{ value }} <span aria-hidden="true">x</span></button>
+  {% endfor %}
+</div>
+
+{% if view_mode == 'table' %}
+<div class="directory-table-wrap">
+  <table class="directory-table">
+    <thead>
+      <tr>
+        <th scope="col">Company</th>
+        <th scope="col">Field</th>
+        <th scope="col">Company type</th>
+        <th scope="col">Industry</th>
+        <th scope="col">Area</th>
+        <th scope="col">Company site</th>
+        <th scope="col">Jobs</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for company in companies %}
+      <tr class="directory-row">
+        <th scope="row"><a href="{{ url_for('company_detail', slug=company.slug) }}">{{ company.name }}</a></th>
+        <td><span class="track-pill {{ company.track }}">{{ company.track|upper }}</span></td>
+        <td><span class="company-kind-badge {{ company.company_group }}">{{ company.company_group_label }}</span></td>
+        <td>{{ company.company_category or company.company_type or 'Company' }}</td>
+        <td><span class="location">{{ location_icon() }}<span>{{ company.area or company.city or 'Hyderabad' }}</span></span></td>
+        <td>
+          {% if company.website %}
+          <a href="{{ company.website }}" target="_blank" rel="noopener noreferrer">Website ></a>
+          {% else %}Not listed{% endif %}
+        </td>
+        <td><a class="careers-link" data-company-name="{{ company.name }}" href="{{ company.careers_url }}" target="_blank" rel="noopener noreferrer">{% if company.fresher_role %}Job for freshers{% else %}Company jobs{% endif %} ></a></td>
+      </tr>
+      {% else %}
+      <tr><td colspan="7" class="table-empty">No companies found. Remove a filter and try again.</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% else %}
+<p class="directory-hint">Tap a card or select More to see details. Select a company name to open its page.</p>
+<div class="company-grid">
+  {% for company in companies %}
+    {{ company_card(company) }}
+  {% else %}
+    <p class="empty-state">No companies found. Remove a filter and try again.</p>
+  {% endfor %}
+</div>
+{% endif %}
+
+{% if total_pages > 1 %}
+<nav class="pagination" aria-label="Company pages">
+  {% for number in range(1, total_pages + 1) %}
+    <a class="{{ 'active' if number == page else '' }}" href="{{ url_for('companies', q=filters.q, track=filters.track, type=filters.company_type, category=filters.category, company_group=filters.company_group, area=filters.area, status=filters.hiring_status, hires=filters.hires, branch=filters.branch, sort=filters.sort, page=number, page_size=page_size, view=view_mode) }}">{{ number }}</a>
+  {% endfor %}
+</nav>
+{% endif %}
+{% endblock %}

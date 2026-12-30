@@ -1,0 +1,2284 @@
+{
+  "last_run": "2026-12-29T19:28:50.232055Z",
+  "companies": {
+    "mtar-technologies": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://mtar.in/career/",
+      "deadline": null,
+      "jobs": []
+    },
+    "azad-engineering": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://azad.in/company-fact-sheet/",
+      "deadline": null,
+      "jobs": []
+    },
+    "tata-advanced-systems": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "boeing-tata-boeing-aerospace": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "lockheed-martin-tata-lockheed-martin-aerostructures": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "sikorsky-tata-sikorsky-aerospace": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "ge-aerospace": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "safran": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "gmr-aero-technic": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "skyroot-aerospace": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "dhruva-space": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "elbit-systems": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "adani-defence-aerospace": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "zen-technologies": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "bharat-dynamics-limited": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://bdl-india.in/hr",
+      "deadline": null,
+      "jobs": []
+    },
+    "hindustan-aeronautics-limited": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "bharat-heavy-electricals-limited": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "ananth-technologies": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "cyient-dlm": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://careers.cyientdlm.com/jobs/Careers",
+      "deadline": null,
+      "jobs": []
+    },
+    "raghu-vamsi-machine-tools": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://raghuvamsi.com/careers/search",
+      "deadline": null,
+      "jobs": []
+    },
+    "microsoft": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "amazon": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "google": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "goldman-sachs": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "wells-fargo": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "salesforce": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "deloitte": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "ubs": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "novartis": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "micron": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "amgen": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "servicenow": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "t-mobile": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "southwest-airlines": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "pepsico": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "meta": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "heineken": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "lpl-financial": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "cyient": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://hysea.in/existing-members/",
+      "deadline": null,
+      "jobs": []
+    },
+    "hcltech": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://hysea.in/existing-members/",
+      "deadline": null,
+      "jobs": []
+    },
+    "infosys": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://hysea.in/existing-members/",
+      "deadline": null,
+      "jobs": []
+    },
+    "wipro": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://it.telangana.gov.in/resources/industry-bodies/",
+      "deadline": null,
+      "jobs": []
+    },
+    "cognizant": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://it.telangana.gov.in/resources/industry-bodies/",
+      "deadline": null,
+      "jobs": []
+    },
+    "tata-consultancy-services": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://it.telangana.gov.in/resources/industry-bodies/",
+      "deadline": null,
+      "jobs": []
+    },
+    "tech-mahindra": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://it.telangana.gov.in/resources/industry-bodies/",
+      "deadline": null,
+      "jobs": []
+    },
+    "capgemini": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://it.telangana.gov.in/resources/industry-bodies/",
+      "deadline": null,
+      "jobs": []
+    },
+    "qualcomm": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://it.telangana.gov.in/resources/industry-bodies/",
+      "deadline": null,
+      "jobs": []
+    },
+    "hsbc": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://it.telangana.gov.in/resources/industry-bodies/",
+      "deadline": null,
+      "jobs": []
+    },
+    "state-street": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://it.telangana.gov.in/resources/industry-bodies/",
+      "deadline": null,
+      "jobs": []
+    },
+    "firstsource": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://it.telangana.gov.in/resources/industry-bodies/",
+      "deadline": null,
+      "jobs": []
+    },
+    "chubb": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://it.telangana.gov.in/resources/industry-bodies/",
+      "deadline": null,
+      "jobs": []
+    },
+    "infor": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://it.telangana.gov.in/resources/industry-bodies/",
+      "deadline": null,
+      "jobs": []
+    },
+    "valuemomentum": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://it.telangana.gov.in/resources/industry-bodies/",
+      "deadline": null,
+      "jobs": []
+    },
+    "valuelabs": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://it.telangana.gov.in/resources/industry-bodies/",
+      "deadline": null,
+      "jobs": []
+    },
+    "synchrony": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://it.telangana.gov.in/resources/industry-bodies/",
+      "deadline": null,
+      "jobs": []
+    },
+    "invenio-solutions": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://it.telangana.gov.in/resources/industry-bodies/",
+      "deadline": null,
+      "jobs": []
+    },
+    "osi-digital": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://it.telangana.gov.in/resources/industry-bodies/",
+      "deadline": null,
+      "jobs": []
+    },
+    "intel": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://it.telangana.gov.in/resources/industry-bodies/",
+      "deadline": null,
+      "jobs": []
+    },
+    "broadridge": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://it.telangana.gov.in/resources/industry-bodies/",
+      "deadline": null,
+      "jobs": []
+    },
+    "cibc": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://it.telangana.gov.in/resources/industry-bodies/",
+      "deadline": null,
+      "jobs": []
+    },
+    "zf": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://it.telangana.gov.in/resources/industry-bodies/",
+      "deadline": null,
+      "jobs": []
+    },
+    "opentext": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-27",
+      "evidence_url": "https://it.telangana.gov.in/resources/industry-bodies/",
+      "deadline": null,
+      "jobs": []
+    },
+    "bharat-dynamics": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "nucon-aerospace": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "digilogic-systems": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "jeh-aerospace": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "collins-aerospace": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "bhel-hyderabad": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "meil": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "medha-servo-drives": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "olectra-greentech": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "kirby-building-systems": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "hbl-engineering": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "kalyani-rafael-advanced-systems": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "kalyani-strategic-systems": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "solar-industries": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "premier-explosives": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "vem-technologies": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "astra-microwave-products": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "data-patterns": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "avantel": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "electro-magnetic-works": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "coreel-technologies": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "miracle-electronic-devices": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "darwinbox": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "highradius": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "swipe": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "turbohire": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "byteridge": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-29",
+      "evidence_url": "https://hirastra.com/jobs/byteridge-software-development-engineer-freshers",
+      "deadline": null,
+      "jobs": []
+    },
+    "smartrecon": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "ctrls": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "prodiscover": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "zaggle": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "incepto": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "statwig": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "yext": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "fulcrum-gt": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "skillsoft": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "cigniti": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "openfinancial": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "zenoti": {
+      "source_type": "greenhouse",
+      "status": "open",
+      "checked_at": "2026-12-29T19:28:50.232055Z",
+      "evidence_url": "https://www.zenoti.com/company/careers",
+      "deadline": null,
+      "jobs": [
+        {
+          "title": "Director, Legal, Commercial & Procurement Lead",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/8201847003",
+          "source": "greenhouse",
+          "entry_level": false,
+          "first_seen": "2026-12-29T19:28:50.232055Z",
+          "last_seen": "2026-12-29T19:28:50.232055Z"
+        },
+        {
+          "title": "Director -  Product Management (Payments/Fintech)",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/7513859003",
+          "source": "greenhouse",
+          "entry_level": false,
+          "first_seen": "2026-12-29T19:28:50.232055Z",
+          "last_seen": "2026-12-29T19:28:50.232055Z"
+        },
+        {
+          "title": "Implementation Consultant",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/7495572003",
+          "source": "greenhouse",
+          "entry_level": false,
+          "first_seen": "2026-12-29T19:28:50.232055Z",
+          "last_seen": "2026-12-29T19:28:50.232055Z"
+        },
+        {
+          "title": "IT Engineer",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/8004584003",
+          "source": "greenhouse",
+          "entry_level": false,
+          "first_seen": "2026-12-29T19:28:50.232055Z",
+          "last_seen": "2026-12-29T19:28:50.232055Z"
+        },
+        {
+          "title": "Lead - AI Data Intelligence (ETL,Azure, SQL, Python, Spark, Data Lakehouse) 7 - 11 years exp from SaaS companies",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/8004525003",
+          "source": "greenhouse",
+          "entry_level": false,
+          "first_seen": "2026-12-29T19:28:50.232055Z",
+          "last_seen": "2026-12-29T19:28:50.232055Z"
+        },
+        {
+          "title": "Lead Engineer - Full Stack (AI)",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/7825552003",
+          "source": "greenhouse",
+          "entry_level": false,
+          "first_seen": "2026-12-29T19:28:50.232055Z",
+          "last_seen": "2026-12-29T19:28:50.232055Z"
+        },
+        {
+          "title": "Lead Product Manager (Market + Billing)",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/7729931003",
+          "source": "greenhouse",
+          "entry_level": false,
+          "first_seen": "2026-12-29T19:28:50.232055Z",
+          "last_seen": "2026-12-29T19:28:50.232055Z"
+        },
+        {
+          "title": "Lead Product Manager(SaaS + AI)",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/7806709003",
+          "source": "greenhouse",
+          "entry_level": false,
+          "first_seen": "2026-12-29T19:28:50.232055Z",
+          "last_seen": "2026-12-29T19:28:50.232055Z"
+        },
+        {
+          "title": "Lead - Product Specialist",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/6690086003",
+          "source": "greenhouse",
+          "entry_level": false,
+          "first_seen": "2026-12-29T19:28:50.232055Z",
+          "last_seen": "2026-12-29T19:28:50.232055Z"
+        },
+        {
+          "title": "Lead Reliability Engineer - Network and Security",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/8004593003",
+          "source": "greenhouse",
+          "entry_level": false,
+          "first_seen": "2026-12-29T19:28:50.232055Z",
+          "last_seen": "2026-12-29T19:28:50.232055Z"
+        },
+        {
+          "title": "Lead Site Reliability Engineer  -   Platform Engineering / SRE",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/8004591003",
+          "source": "greenhouse",
+          "entry_level": false,
+          "first_seen": "2026-12-29T19:28:50.232055Z",
+          "last_seen": "2026-12-29T19:28:50.232055Z"
+        },
+        {
+          "title": "Manager, Product Management (SaaS B2B)",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/8204626003",
+          "source": "greenhouse",
+          "entry_level": false,
+          "first_seen": "2026-12-29T19:28:50.232055Z",
+          "last_seen": "2026-12-29T19:28:50.232055Z"
+        },
+        {
+          "title": "Project Manager",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/6617580003",
+          "source": "greenhouse",
+          "entry_level": false,
+          "first_seen": "2026-12-29T19:28:50.232055Z",
+          "last_seen": "2026-12-29T19:28:50.232055Z"
+        },
+        {
+          "title": "Sales Operations Analyst",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/8045789003",
+          "source": "greenhouse",
+          "entry_level": false,
+          "first_seen": "2026-12-29T19:28:50.232055Z",
+          "last_seen": "2026-12-29T19:28:50.232055Z"
+        },
+        {
+          "title": "Senior Gainsight Administrator",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/8225341003",
+          "source": "greenhouse",
+          "entry_level": false,
+          "first_seen": "2026-12-29T19:28:50.232055Z",
+          "last_seen": "2026-12-29T19:28:50.232055Z"
+        },
+        {
+          "title": "Senior Implementation Consultant",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/7821167003",
+          "source": "greenhouse",
+          "entry_level": false,
+          "first_seen": "2026-12-29T19:28:50.232055Z",
+          "last_seen": "2026-12-29T19:28:50.232055Z"
+        },
+        {
+          "title": "Senior Implementation Consultant",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/7958272003",
+          "source": "greenhouse",
+          "entry_level": false,
+          "first_seen": "2026-12-29T19:28:50.232055Z",
+          "last_seen": "2026-12-29T19:28:50.232055Z"
+        },
+        {
+          "title": "Senior Implementation Consultant",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/7799421003",
+          "source": "greenhouse",
+          "entry_level": false,
+          "first_seen": "2026-12-29T19:28:50.232055Z",
+          "last_seen": "2026-12-29T19:28:50.232055Z"
+        },
+        {
+          "title": "Senior Implementation Consultant",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/7795653003",
+          "source": "greenhouse",
+          "entry_level": false,
+          "first_seen": "2026-12-29T19:28:50.232055Z",
+          "last_seen": "2026-12-29T19:28:50.232055Z"
+        },
+        {
+          "title": "Senior Manager -  Product Management (Payments/Fintech)",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/8029893003",
+          "source": "greenhouse",
+          "entry_level": false,
+          "first_seen": "2026-12-29T19:28:50.232055Z",
+          "last_seen": "2026-12-29T19:28:50.232055Z"
+        },
+        {
+          "title": "Senior Manager -  Product Marketing",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/8202026003",
+          "source": "greenhouse",
+          "entry_level": false,
+          "first_seen": "2026-12-29T19:28:50.232055Z",
+          "last_seen": "2026-12-29T19:28:50.232055Z"
+        },
+        {
+          "title": "Senior Product Specialist - Customer Onboarding",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/7608201003",
+          "source": "greenhouse",
+          "entry_level": false,
+          "first_seen": "2026-12-29T19:28:50.232055Z",
+          "last_seen": "2026-12-29T19:28:50.232055Z"
+        },
+        {
+          "title": "Senior Product Specialist - Implementation/Onboarding",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/7990656003",
+          "source": "greenhouse",
+          "entry_level": false,
+          "first_seen": "2026-12-29T19:28:50.232055Z",
+          "last_seen": "2026-12-29T19:28:50.232055Z"
+        },
+        {
+          "title": "Senior Product Specialist (Implementation) - SaaS",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/7490977003",
+          "source": "greenhouse",
+          "entry_level": false,
+          "first_seen": "2026-12-29T19:28:50.232055Z",
+          "last_seen": "2026-12-29T19:28:50.232055Z"
+        },
+        {
+          "title": "Senior Product Specialist - SaaS Implementation",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/7793410003",
+          "source": "greenhouse",
+          "entry_level": false,
+          "first_seen": "2026-12-29T19:28:50.232055Z",
+          "last_seen": "2026-12-29T19:28:50.232055Z"
+        },
+        {
+          "title": "Senior Product Specialist (SaaS Implementation and Onboarding)",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/7751486003",
+          "source": "greenhouse",
+          "entry_level": false,
+          "first_seen": "2026-12-29T19:28:50.232055Z",
+          "last_seen": "2026-12-29T19:28:50.232055Z"
+        },
+        {
+          "title": "Senior Software Engineer - .NET + AI",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/8004504003",
+          "source": "greenhouse",
+          "entry_level": false,
+          "first_seen": "2026-12-29T19:28:50.232055Z",
+          "last_seen": "2026-12-29T19:28:50.232055Z"
+        },
+        {
+          "title": "Senior Software Engineer - Python, Data Engineering, AI",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/8004516003",
+          "source": "greenhouse",
+          "entry_level": false,
+          "first_seen": "2026-12-29T19:28:50.232055Z",
+          "last_seen": "2026-12-29T19:28:50.232055Z"
+        },
+        {
+          "title": "Technical Project Manager (AI Enabled Initiaives)",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/8197408003",
+          "source": "greenhouse",
+          "entry_level": false,
+          "first_seen": "2026-12-29T19:28:50.232055Z",
+          "last_seen": "2026-12-29T19:28:50.232055Z"
+        },
+        {
+          "title": "Vice President, Product Marketing",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/8203044003",
+          "source": "greenhouse",
+          "entry_level": false,
+          "first_seen": "2026-12-29T19:28:50.232055Z",
+          "last_seen": "2026-12-29T19:28:50.232055Z"
+        }
+      ]
+    },
+    "notion": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "tata-elxsi": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "persistent-systems": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "innominds": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "adp": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "oracle": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "ibm": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "accenture": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "genpact": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "concentrix": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "fis": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "fiserv": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "franklin-templeton": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "roche": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "sanofi": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "nielseniq": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "bristol-myers-squibb": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "astrazeneca": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "honeywell": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "carrier": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "dupont": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "johnson-johnson": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "philips": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "siemens": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "abb": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "schneider-electric": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "hitachi": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "ncr-atleos": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "voya-india": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "carrier-global": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "mcdonald-s-india": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "jp-morgan-chase": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "morgan-stanley": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "citi": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "bank-of-america": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "deutsche-bank": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "experian": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "equifax": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "transunion": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "s-p-global": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "msci": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "thomson-reuters": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "relx": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "arcesium": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "warburg-pincus": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "aes": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "synamedia": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "vertiv": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "trimble": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "uber": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "apple": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "netflix": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "paypal": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "visa": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "mastercard": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "nvidia": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "amd": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "dell-technologies": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "cisco": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "netapp": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "s-p-global-mobility": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "zoho": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "freshworks": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "redbus": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "turing": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "neoteric": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "quantela": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "dazeworks": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "apcin": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "torry-harris": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "cloud4c": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "techwave": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "ozonetel": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "keka": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "murf": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "druva": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "virtusa": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "epam": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "birlasoft": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "ltimindtree": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "mphasis": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "red-hat": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "vmware": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "sap": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "jll": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "kpmg": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "ey": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "pwc": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "bmc-software": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "teksystems": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "ust": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "sagility": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "globaldata": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "silicon-labs": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "epig": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "gridlex": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "tanla-platforms": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "cyfuture": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "xerago": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "agnikul-cosmos": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "sky-industries": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "rudra-ecovation": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "larsen-toubro-hyderabad": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "kia-india-hyderabad": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "rane-holdings": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "amara-raja-group": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "ncl-industries": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "penna-cement-industries": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "ramky-infrastructure": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "lanco-infratech": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "hetero-labs": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "dr-reddy-s-laboratories": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "divi-s-laboratories": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "gland-pharma": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "bharat-biotech": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "aurobindo-pharma": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "indian-immunologicals": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "bec-fertilisers": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "sreenidhi-engineering-works": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "refroid": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "biological-e": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "syngene-international": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "sai-life-sciences": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "aragen-life-sciences": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "laurus-labs": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "msn-laboratories": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "vimta-labs": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "aurigene-pharmaceutical-services": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "eurofins-advinus": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/aerospace-and-defence/",
+      "deadline": null,
+      "jobs": []
+    },
+    "thermo-fisher-scientific": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "icici-bank": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "hdfc-bank": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "axis-bank": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "kotak-mahindra-bank": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "idfc-first-bank": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "bandhan-bank": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-28",
+      "evidence_url": "https://invest.telangana.gov.in/sectors/it-and-gcc/",
+      "deadline": null,
+      "jobs": []
+    },
+    "access-healthcare": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": null,
+      "evidence_url": "https://www.accesshealthcare.com/about/locations",
+      "deadline": null,
+      "jobs": []
+    },
+    "o9-solutions": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": null,
+      "evidence_url": "https://o9solutions.com/news/o9-opens-office-in-hyderabad",
+      "deadline": null,
+      "jobs": []
+    },
+    "synopsys": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": null,
+      "evidence_url": "https://careers.synopsys.com/location/hyderabad-jobs/44408/1269750-1254788-1269843/4",
+      "deadline": null,
+      "jobs": []
+    },
+    "medtronic": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": null,
+      "evidence_url": "https://www.medtronic.com/in-en/our-company/india/medtronic-engineering-innovation-center.html",
+      "deadline": null,
+      "jobs": []
+    },
+    "amplelogic": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-29",
+      "evidence_url": "https://hirastra.com/jobs/amplelogic-applied-ai-llm-engineer",
+      "deadline": null,
+      "jobs": []
+    },
+    "centific": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-29",
+      "evidence_url": "https://hirastra.com/jobs/centific-associate-software-engineer",
+      "deadline": null,
+      "jobs": []
+    },
+    "vistex": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-29",
+      "evidence_url": "https://hirastra.com/jobs/vistex-associate-software-developer-trainee",
+      "deadline": null,
+      "jobs": []
+    },
+    "glory": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-29",
+      "evidence_url": "https://hirastra.com/jobs/glory-software-engineer-associate",
+      "deadline": "2027-01-31",
+      "jobs": []
+    },
+    "proarch": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-29",
+      "evidence_url": "https://hirastra.com/jobs/proarch-trainee-security-analyst",
+      "deadline": null,
+      "jobs": []
+    },
+    "guidehouse": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-29",
+      "evidence_url": "https://hirastra.com/jobs/guidehouse-soc-analyst-l1",
+      "deadline": null,
+      "jobs": []
+    },
+    "digitals-ai": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-29",
+      "evidence_url": "https://hirastra.com/jobs/digitals-ai-generative-ai-engineer-freshers-2026-27-2",
+      "deadline": null,
+      "jobs": []
+    },
+    "diebold-nixdorf": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-29",
+      "evidence_url": "https://hirastra.com/jobs/diebold-nixdorf-associate-service-desk-representative-2",
+      "deadline": "2026-12-29",
+      "jobs": []
+    },
+    "smartdocs": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-29",
+      "evidence_url": "https://www.smartdocs.ai/about/careers/associate-developer-early-careers/",
+      "deadline": null,
+      "jobs": []
+    },
+    "pragma-edge": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-29",
+      "evidence_url": "https://hirastra.com/jobs/pragma-edge-quality-analyst-trainee-2",
+      "deadline": null,
+      "jobs": []
+    }
+  }
+}

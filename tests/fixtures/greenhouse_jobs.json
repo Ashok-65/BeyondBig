@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "id": 101,
+      "title": "Graduate Software Trainee",
+      "location": {
+        "name": "Hyderabad, Telangana"
+      },
+      "absolute_url": "https://boards.greenhouse.io/example/jobs/1",
+      "content": "<p>Fresh graduate; 0 years of experience.</p>"
+    },
+    {
+      "id": 102,
+      "title": "Senior Engineer",
+      "location": {
+        "name": "Bengaluru, India"
+      },
+      "absolute_url": "https://boards.greenhouse.io/example/jobs/2",
+      "content": "<p>Experienced role.</p>"
+    }
+  ]
+}

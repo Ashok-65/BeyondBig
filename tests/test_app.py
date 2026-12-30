@@ -1,0 +1,735 @@
+import csv
+import json
+from datetime import date, datetime, timedelta, timezone
+
+import pytest
+
+import app as app_module
+import data_loader
+from app import app
+from data_loader import DATA_FILE, filter_companies, get_status, load_companies
+
+
+@pytest.fixture()
+def client(monkeypatch):
+    app.config.update(TESTING=True)
+    monkeypatch.setattr(
+        app_module,
+        "load_companies",
+        lambda: data_loader.load_companies(include_hidden=True),
+    )
+    monkeypatch.setattr(app_module, "get_monitor_status", lambda: {
+        "active": True,
+        "source_count": 1,
+        "checked_count": 1,
+        "open_companies": 0,
+        "open_roles": 0,
+        "last_run": "2026-12-29T06:20:49.258483Z",
+    })
+    with app.test_client() as test_client:
+        yield test_client
+
+
+def test_home_route(client):
+    response = client.get("/")
+    assert response.status_code == 200
+    assert b"Find jobs for freshers in Hyderabad." in response.data
+    assert b'id="theme-toggle"' in response.data
+    assert b"brand-mark.svg" in response.data
+    assert b"Before you apply" in response.data
+    assert b"Browse company types" in response.data
+    assert b"Live checks active" in response.data
+    assert b'href="/companies?status=open"' in response.data
+    assert b'<body data-page="home">' in response.data
+    assert b'<a class="skip-link" href="#main-content">Skip to main content</a>' in response.data
+    assert b'<main id="main-content" tabindex="-1">' in response.data
+    assert b"BeyondBig" in response.data
+    assert b'aria-current="page"' in response.data
+    assert b"Go back" not in response.data
+    assert b"Refresh page" not in response.data
+
+
+def test_home_shows_open_roles_separately_from_fresher_jobs(client, monkeypatch):
+    monkeypatch.setattr(app_module, "get_monitor_status", lambda: {
+        "active": True,
+        "source_count": 1,
+        "checked_count": 1,
+        "open_companies": 1,
+        "open_roles": 30,
+        "last_run": "2026-12-29T19:28:50.232055Z",
+    })
+
+    response = client.get("/")
+
+    assert response.status_code == 200
+    assert b'<span class="stat-overline">OPEN JOBS</span>' in response.data
+    assert b'<span class="stat-number">30</span>' in response.data
+    assert b"open jobs in Hyderabad" in response.data
+    assert b"0 fresher jobs confirmed" in response.data
+    assert b"Confirmed fresher jobs open now" in response.data
+    assert b"See all 0 confirmed fresher jobs" in response.data
+    assert b"See all 0 open jobs" not in response.data
+
+
+def test_home_links_to_currently_hiring_company(monkeypatch):
+    companies = data_loader.load_companies(include_hidden=True)
+    zenoti = next(company for company in companies if company["slug"] == "zenoti")
+    zenoti.update(
+        hiring_status="open",
+        fresher_status="unknown",
+        jobs_current=True,
+        hiring_checked_at="2026-12-29T19:28:50.232055Z",
+        hiring_deadline="",
+        jobs=[{
+            "title": "Engineer",
+            "location": "Hyderabad/Secunderabad",
+            "apply_url": "https://example.com/jobs/engineer",
+        }, {
+            "title": "Remote role",
+            "location": "Remote - India",
+            "apply_url": "https://example.com/jobs/remote",
+        }],
+    )
+    monkeypatch.setattr(app_module, "load_companies", lambda: companies)
+    monkeypatch.setattr(app_module, "get_monitor_status", lambda: {
+        "active": True,
+        "source_count": 1,
+        "checked_count": 1,
+        "open_companies": 1,
+        "open_roles": 1,
+        "last_run": "2026-12-29T06:20:49.258483Z",
+    })
+
+    with app.test_client() as test_client:
+        response = test_client.get("/")
+
+    assert response.status_code == 200
+    assert b"scheduled to refresh twice daily" in response.data
+    assert b'href="/companies/zenoti">Zenoti: 1 open Hyderabad job</a>' in response.data
+    assert b'class="hero-hiring-indicator" role="status" aria-label="Companies hiring now"' in response.data
+    assert b"<strong>Hiring now:</strong>" in response.data
+    assert b'<a href="/companies/zenoti">Zenoti</a>' in response.data
+    assert zenoti["fresher_status"] == "unknown"
+    assert b"Companies hiring now" in response.data
+    assert b"Hiring now" in response.data
+    assert b"Engineer" in response.data
+    assert b"Remote role" not in response.data
+    assert b"Application deadline:</strong> Not listed in the checked feed" in response.data
+    assert b"Last checked:</strong> 30 Dec 2026, 12:58 AM IST" in response.data
+
+
+def test_home_does_not_call_stale_feed_results_active(monkeypatch):
+    companies = data_loader.load_companies(include_hidden=True)
+    zenoti = next(company for company in companies if company["slug"] == "zenoti")
+    zenoti.update(
+        hiring_status="open",
+        jobs_current=True,
+        jobs=[{"location": "Hyderabad/Secunderabad"}],
+    )
+    monkeypatch.setattr(app_module, "load_companies", lambda: companies)
+    monkeypatch.setattr(app_module, "get_monitor_status", lambda: {
+        "active": False,
+        "source_count": 1,
+        "checked_count": 0,
+        "open_companies": 1,
+        "open_roles": 1,
+        "last_run": "2026-12-27T06:20:49.258483Z",
+    })
+
+    with app.test_client() as test_client:
+        response = test_client.get("/")
+
+    assert response.status_code == 200
+    assert b"results may be out of date" in response.data
+    assert b'href="/companies/zenoti">Zenoti: 1 open Hyderabad job</a>' not in response.data
+    assert b"Hiring now" not in response.data
+    assert b'<span class="stat-number">\xe2\x80\x94</span>' in response.data
+    assert b"count unavailable" in response.data
+
+
+def test_main_navigation_is_link_based_and_after_the_page_content(client):
+    response = client.get("/companies")
+    assert response.status_code == 200
+    assert b'href="/companies" aria-current="page"' in response.data
+    assert b">Home</span>" in response.data
+    assert b">Saved</span>" in response.data
+    navigation_start = response.data.index(b'<nav id="primary-navigation"')
+    main_start = response.data.index(b"<main")
+    main_end = response.data.index(b"</main>")
+    footer_start = response.data.index(b'<footer class="site-footer">')
+    footer_end = response.data.index(b"</footer>")
+    assert main_start < main_end < footer_start < footer_end < navigation_start
+
+
+def test_companies_route(client):
+    response = client.get("/companies")
+    assert response.status_code == 200
+    assert b"Search companies" in response.data
+
+
+def test_company_cards_can_expand_and_filters_use_clear_labels(client):
+    response = client.get("/companies")
+    assert response.status_code == 200
+    assert b"Field" in response.data
+    assert b"Experience level" in response.data
+    assert b"Tap a card or select More to see details." in response.data
+    assert response.data.count(b'data-card-expand') == 25
+    assert b'class="card-expanded-details"' in response.data
+
+
+def test_company_search_results_name_the_query(client):
+    response = client.get("/companies?q=AmpleLogic")
+    assert response.status_code == 200
+    assert b"Search results" in response.data
+    assert b"for <strong class=\"search-term\">AmpleLogic</strong>" in response.data
+    assert b"AmpleLogic" in response.data
+
+
+def test_company_directory_table_and_page_size(client):
+    response = client.get("/companies?view=table&page_size=50")
+    assert response.status_code == 200
+    assert response.data.count(b'class="directory-row"') == 50
+    assert b"Showing <strong>1-50</strong> of <strong>251</strong>" in response.data
+    assert b"page_size=50" in response.data
+    assert b"company_group=" in response.data
+    assert b'Area</th>' in response.data
+
+
+def test_advanced_filters_are_collapsed_until_needed(client):
+    default_response = client.get("/companies")
+    assert b'<details class="advanced-filters">' in default_response.data
+    assert b'name="company_group"' in default_response.data
+
+    filtered_response = client.get("/companies?branch=Mechanical")
+    assert b'<details class="advanced-filters">' in filtered_response.data
+    assert b"1 active" in filtered_response.data
+
+
+def test_company_directory_all_page_size_and_invalid_view(client):
+    response = client.get("/companies?view=invalid&page_size=all")
+    assert response.status_code == 200
+    assert response.data.count(b'class="company-card"') == 251
+    assert b"Showing <strong>1-251</strong> of <strong>251</strong>" in response.data
+
+
+def test_about_route(client):
+    response = client.get("/about")
+    assert response.status_code == 200
+    assert b"How we check companies" in response.data
+    assert b"BeyondBig is not part of any company on this list" in response.data
+
+
+def test_footer_contains_owner_handle_and_safe_actions(client):
+    response = client.get("/")
+    assert response.status_code == 200
+    assert b"Companies and jobs in Hyderabad" in response.data
+    assert b"Ashok" in response.data
+    assert b"@Ashokk_65" in response.data
+    assert b"By Ashok" in response.data
+    assert b"x.com/Ashokk_65" in response.data
+    assert b"Never pay to apply" in response.data
+    assert b'href="/saved"' in response.data
+
+
+def test_buy_me_a_coffee_link_requires_a_valid_profile_url(client, monkeypatch):
+    monkeypatch.setitem(app.config, "BUY_ME_A_COFFEE_URL", "https://www.buymeacoffee.com/ashokk65")
+    response = client.get("/")
+    assert b'href="https://www.buymeacoffee.com/ashokk65"' in response.data
+    assert b"Buy me a coffee" in response.data
+    assert b"rel=\"noopener noreferrer\"" in response.data
+
+    monkeypatch.setitem(app.config, "BUY_ME_A_COFFEE_URL", "javascript:alert(1)")
+    response = client.get("/")
+    assert b"Buy me a coffee" not in response.data
+
+
+def test_company_detail_and_saved_routes(client):
+    response = client.get("/companies/mtar-technologies")
+    assert response.status_code == 200
+    assert b"MTAR Technologies" in response.data
+    assert client.get("/saved").status_code == 200
+
+
+def test_fresher_role_tracker_and_saved_board_markup(client):
+    detail = client.get("/companies/amplelogic")
+    assert detail.status_code == 200
+    assert b'data-application-stage="amplelogic"' not in detail.data
+    assert b"Saved in this browser only" not in detail.data
+
+    saved = client.get("/saved")
+    assert b'id="tracked-applications"' in saved.data
+    assert b'id="saved-companies"' in saved.data
+    assert b"data-application-feedback" in saved.data
+    assert b"Find confirmed jobs for freshers" in saved.data
+
+
+def test_company_api_includes_fields_needed_for_saved_board(client):
+    response = client.get("/api/companies")
+    assert response.status_code == 200
+    company = next(item for item in response.get_json() if item["slug"] == "amplelogic")
+    assert company["fresher_role"] == ""
+    assert company["fresher_status"] == "unknown"
+    assert company["hiring_status"] == "unknown"
+    assert company["hiring_source_type"] == "manual"
+    assert company["careers_url"].startswith("https://")
+    assert company["company_group_label"]
+
+
+def test_refroid_and_branch_filters():
+    companies = load_companies(include_hidden=True)
+    refroid = next((item for item in companies if item["name"] == "Refroid"), None)
+    assert refroid is not None
+    assert "EEE" in refroid["branches"]
+    assert [item["name"] for item in filter_companies(companies, branch="b.com") if "B.Com" in item.get("branches", "")] 
+
+
+def test_unknown_address_returns_helpful_404(client):
+    response = client.get("/this-address-does-not-exist")
+    assert response.status_code == 404
+    assert b"Page not found" in response.data
+
+
+def test_filter_by_track():
+    companies = [
+        {"name": "Core Co", "track": "core", "company_type": "Product", "area": "Hyderabad", "fresher_status": "unknown", "experienced_status": "unknown"},
+        {"name": "IT Co", "track": "it", "company_type": "Service", "area": "Hyderabad", "fresher_status": "unknown", "experienced_status": "unknown"},
+    ]
+    assert [item["name"] for item in filter_companies(companies, track="core")] == ["Core Co"]
+    assert [item["name"] for item in filter_companies(companies, track="it")] == ["IT Co"]
+
+
+def test_search_and_filter_by_company_profile():
+    companies = load_companies(include_hidden=True)
+    startups = filter_companies(companies, q="startup")
+    mncs = filter_companies(companies, company_group="mnc")
+    established = filter_companies(companies, q="established")
+
+    assert startups
+    assert all(company["company_group"] == "startup" for company in startups)
+    assert mncs
+    assert all(company["company_group"] == "mnc" for company in mncs)
+    assert established
+    assert all(company["company_group"] == "established" for company in established)
+
+
+def test_company_profile_filter_route_and_location_icons(client):
+    response = client.get("/companies?company_group=startup")
+    assert response.status_code == 200
+    assert b"Startup" in response.data
+    assert b'class="location-icon"' in response.data
+
+    detail = client.get("/companies/skyroot-aerospace")
+    assert b"detail-location" in detail.data
+    assert b"Startup" in detail.data
+
+
+def test_fresher_core_word_filter():
+    companies = [
+        {"name": "Mechanical Co", "track": "core", "company_type": "Manufacturing", "area": "Hyderabad", "fresher_status": "open", "experienced_status": "unknown", "checked_on": "2026-12-27"},
+        {"name": "Software Co", "track": "it", "company_type": "Product", "area": "Hyderabad", "fresher_status": "open", "experienced_status": "unknown", "checked_on": "2026-12-27"},
+    ]
+    assert [item["name"] for item in filter_companies(companies, q="fresher core")] == ["Mechanical Co"]
+
+
+def test_search_handles_case_spaces_partial_words_and_keyword_filters():
+    companies = [
+        {
+            "name": "Skyroot Aerospace",
+            "track": "core",
+            "company_type": "Manufacturing",
+            "company_category": "Startup / Deep Tech",
+            "company_group": "startup",
+            "area": "Hitech City",
+            "city": "Hyderabad",
+            "fresher_status": "open",
+            "experienced_status": "unknown",
+            "checked_on": date.today().isoformat(),
+            "source_type": "manual",
+        },
+        {
+            "name": "Technology Services",
+            "track": "it",
+            "company_type": "IT",
+            "company_category": "MNC / IT",
+            "company_group": "mnc",
+            "area": "Gachibowli",
+            "city": "Hyderabad",
+            "fresher_status": "unknown",
+            "experienced_status": "unknown",
+            "checked_on": "",
+            "source_type": "manual",
+        },
+    ]
+    assert [item["name"] for item in filter_companies(companies, q="  SKYROOT   ")] == ["Skyroot Aerospace"]
+    assert [item["name"] for item in filter_companies(companies, q="skyro")] == ["Skyroot Aerospace"]
+    assert [item["name"] for item in filter_companies(companies, q="fresher core")] == ["Skyroot Aerospace"]
+    assert [item["name"] for item in filter_companies(companies, q="it")] == ["Technology Services"]
+    assert [item["name"] for item in filter_companies(companies, q="core hitech")] == ["Skyroot Aerospace"]
+    assert filter_companies(companies, q="!@#$") == []
+    assert filter_companies(companies, q="x" * 2048) == []
+
+
+def test_combined_filters_apply_together():
+    companies = load_companies(include_hidden=True)
+    candidate = next(item for item in companies if item["track"] == "core")
+    results = filter_companies(
+        companies,
+        track="core",
+        area=candidate["area"] or candidate["city"],
+        category=candidate["company_category"],
+        company_group=candidate["company_group"],
+    )
+    assert candidate["slug"] in {item["slug"] for item in results}
+
+
+def test_status_expires_after_two_days():
+    today = date(2026, 12, 27)
+    recent = {"fresher_status": "open", "checked_on": "2026-12-25"}
+    stale = {"fresher_status": "open", "checked_on": "2026-12-24"}
+    assert get_status(recent, "fresher", today=today) == "open"
+    assert get_status(stale, "fresher", today=today) == "unknown"
+
+
+def test_date_only_status_uses_hyderabad_date_after_utc_midnight():
+    now = datetime(2026, 12, 29, 20, 0, tzinfo=timezone.utc)
+    company = {
+        "fresher_status": "open",
+        "checked_on": "2026-12-30",
+        "source_type": "manual",
+    }
+    assert get_status(company, "fresher", today=now) == "open"
+
+
+def test_fresher_status_expires_after_application_deadline():
+    role = {
+        "fresher_status": "open",
+        "checked_on": "2026-12-29",
+        "fresher_deadline": "2026-12-29",
+    }
+
+    assert get_status(role, "fresher", today=date(2026, 12, 29)) == "open"
+    assert get_status(role, "fresher", today=date(2026, 12, 30)) == "unknown"
+
+
+def test_directory_entries_have_source_and_conservative_hiring_status():
+    assert len(load_companies()) == 251
+    companies = load_companies(include_hidden=True)
+    assert len(companies) == 251
+    assert all(company["careers_url"].startswith("https://") for company in companies)
+    assert all(company["evidence_url"].startswith("https://") for company in companies)
+    assert all(company["checked_on"] in {"2026-12-27", "2026-12-28", "2026-12-29", ""} for company in companies)
+    assert all(
+        not company["fresher_role"] or company["fresher_evidence_url"].startswith("https://")
+        for company in companies
+    )
+    assert all(company["experienced_status"] == "unknown" for company in companies)
+    assert all(company["fresher_status"] == "unknown" for company in companies)
+    assert all(company["visible"] == "yes" for company in companies)
+    assert all(company["verified"] == "false" for company in companies)
+
+
+def test_verified_fresher_roles_have_current_official_and_eligibility_sources(client):
+    companies = {company["name"]: company for company in load_companies(include_hidden=True)}
+    role_companies = {name: company for name, company in companies.items() if company["fresher_role"]}
+    assert not any(company["fresher_status"] == "open" for company in role_companies.values())
+
+    with DATA_FILE.open("r", encoding="utf-8-sig", newline="") as handle:
+        raw_companies = {row["name"]: row for row in csv.DictReader(handle)}
+
+    assert all(row["fresher_status"] == "unknown" for row in raw_companies.values())
+
+    detail = client.get("/companies/amplelogic")
+    assert detail.status_code == 200
+    assert b"Applied AI/LLM Engineer" not in detail.data
+    assert b"There is no job list here yet" in detail.data
+
+
+def test_new_company_entries_are_source_linked_and_unconfirmed():
+    directory = load_companies(include_hidden=True)
+    companies = {company["name"]: company for company in directory}
+    expected_groups = {
+        "Access Healthcare": "established",
+        "o9 Solutions": "mnc",
+        "Synopsys": "mnc",
+        "Medtronic": "mnc",
+    }
+
+    for name, group in expected_groups.items():
+        company = companies[name]
+        assert company["company_group"] == group
+        assert company["careers_url"].startswith("https://")
+        assert company["evidence_url"].startswith("https://")
+        assert company["fresher_status"] == "unknown"
+        assert company["experienced_status"] == "unknown"
+        assert company["checked_on"] == ""
+        assert name in {item["name"] for item in filter_companies(directory, company_group=group)}
+        if company["track"] == "both":
+            assert name in {item["name"] for item in filter_companies(directory, track="core")}
+            assert name in {item["name"] for item in filter_companies(directory, track="it")}
+
+
+def test_hiring_status_api_and_expiry(client):
+    response = client.get("/api/hiring-status/refroid")
+    assert response.status_code == 200
+    payload = response.get_json()
+    assert payload["freshers"] == "unknown"
+    assert payload["experienced"] == "unknown"
+
+
+def test_candidate_directory_is_public_without_claiming_verified_hiring():
+    with app.test_client() as public_client:
+        response = public_client.get("/api/companies")
+        assert response.status_code == 200
+        payload = response.get_json()
+        assert len(payload) == 251
+        amplelogic = next(item for item in payload if item["slug"] == "amplelogic")
+        assert amplelogic["hiring_status"] == "unknown"
+        assert amplelogic["fresher_status"] == "unknown"
+        assert b"A company listing does not mean it is hiring" in public_client.get("/").data
+        assert b"251" in public_client.get("/").data
+
+
+def test_candidate_company_detail_is_public_with_unconfirmed_status():
+    with app.test_client() as public_client:
+        response = public_client.get("/companies/amplelogic")
+        assert response.status_code == 200
+        assert b"Not confirmed" in response.data
+
+
+def test_only_visible_rows_load_and_manual_csv_status_wins(tmp_path, monkeypatch):
+    data_path = tmp_path / "companies.csv"
+    fields = [
+        "name", "slug", "track", "company_type", "company_category",
+        "visible", "fresher_status", "experienced_status", "checked_on",
+        "careers_url",
+    ]
+    today = date.today().isoformat()
+    rows = [
+        ["Hidden", "hidden", "core", "test", "Private / Manufacturing", "no", "open", "unknown", today, "https://example.com"],
+        ["Not confirmed", "not-confirmed", "core", "test", "Private / Manufacturing", "yes", "unknown", "unknown", "", "https://example.com"],
+        ["Manual status", "manual-status", "core", "test", "Private / Manufacturing", "yes", "none", "unknown", today, "https://example.com"],
+    ]
+    with data_path.open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.writer(handle)
+        writer.writerow(fields)
+        writer.writerows(rows)
+    jobs_path = tmp_path / "jobs.json"
+    jobs_path.write_text(
+        json.dumps({"companies": {"manual-status": {"status": "open", "jobs": []}}}),
+        encoding="utf-8",
+    )
+    monkeypatch.setattr(data_loader, "DATA_FILE", data_path)
+    monkeypatch.setattr(data_loader, "JOBS_FILE", jobs_path)
+
+    companies = data_loader.load_companies()
+    assert [item["slug"] for item in companies] == ["not-confirmed", "manual-status"]
+    assert companies[0]["fresher_status"] == "unknown"
+    assert companies[0]["hiring_status"] == "unknown"
+    assert companies[1]["source_type"] == "manual"
+    assert companies[1]["fresher_status"] == "none"
+    assert companies[1]["jobs"] == []
+    assert companies[1]["jobs_current"] is False
+
+
+def test_fresh_automatic_feed_updates_company_hiring_status(tmp_path, monkeypatch):
+    data_path = tmp_path / "companies.csv"
+    fields = [
+        "name", "slug", "track", "company_type", "company_category",
+        "visible", "fresher_status", "experienced_status", "checked_on",
+        "careers_url",
+    ]
+    with data_path.open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.writer(handle)
+        writer.writerow(fields)
+        writer.writerow([
+            "Example", "example", "core", "manufacturing", "Private / Manufacturing",
+            "yes", "unknown", "unknown", "", "https://example.com/careers",
+        ])
+    checked_at = datetime.now(timezone.utc).isoformat()
+    jobs_path = tmp_path / "jobs.json"
+    jobs_path.write_text(json.dumps({
+        "last_run": checked_at,
+        "companies": {
+            "example": {
+                "source_type": "greenhouse",
+                "status": "open",
+                "checked_at": checked_at,
+                "deadline": "2027-01-15",
+                "jobs": [{
+                    "title": "Engineer",
+                    "location": "Hyderabad/Secunderabad",
+                    "apply_url": "https://example.com/job/1",
+                    "source": "greenhouse",
+                    "entry_level": False,
+                    "first_seen": checked_at,
+                    "last_seen": checked_at,
+                }],
+            },
+        },
+    }), encoding="utf-8")
+    monkeypatch.setattr(data_loader, "DATA_FILE", data_path)
+    monkeypatch.setattr(data_loader, "JOBS_FILE", jobs_path)
+
+    company = data_loader.load_companies()[0]
+    assert company["hiring_status"] == "open"
+    assert company["hiring_source_type"] == "greenhouse"
+    assert company["fresher_status"] == "unknown"
+    assert company["jobs_current"] is True
+    assert company["hiring_deadline"] == "2027-01-15"
+    assert company["jobs"][0]["title"] == "Engineer"
+
+    with app.test_client() as test_client:
+        detail = test_client.get("/companies/example")
+        api = test_client.get("/api/companies")
+    assert detail.status_code == 200
+    assert b"Jobs in Hyderabad" in detail.data
+    assert b"Application deadline: 2027-01-15" in detail.data
+    assert b"Engineer" in detail.data
+    assert api.status_code == 200
+    api_company = api.get_json()[0]
+    assert api_company["hiring_status"] == "open"
+    assert api_company["hiring_deadline"] == "2027-01-15"
+    assert api_company["jobs"][0]["title"] == "Engineer"
+
+
+def test_stale_automatic_feed_does_not_publish_open_status_or_jobs(tmp_path, monkeypatch):
+    data_path = tmp_path / "companies.csv"
+    with data_path.open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.DictWriter(handle, fieldnames=[
+            "name", "slug", "track", "company_type", "visible",
+            "fresher_status", "experienced_status", "careers_url",
+        ])
+        writer.writeheader()
+        writer.writerow({
+            "name": "Example",
+            "slug": "example",
+            "track": "core",
+            "company_type": "manufacturing",
+            "visible": "yes",
+            "fresher_status": "unknown",
+            "experienced_status": "unknown",
+            "careers_url": "https://example.com/careers",
+        })
+    old_check = (datetime.now(timezone.utc) - timedelta(hours=49)).isoformat()
+    jobs_path = tmp_path / "jobs.json"
+    jobs_path.write_text(json.dumps({
+        "last_run": old_check,
+        "companies": {
+            "example": {
+                "source_type": "greenhouse",
+                "status": "open",
+                "checked_at": old_check,
+                "jobs": [{
+                    "title": "Engineer",
+                    "location": "Hyderabad/Secunderabad",
+                    "apply_url": "https://example.com/job/1",
+                    "source": "greenhouse",
+                    "entry_level": False,
+                    "first_seen": old_check,
+                    "last_seen": old_check,
+                }],
+            },
+        },
+    }), encoding="utf-8")
+    monkeypatch.setattr(data_loader, "DATA_FILE", data_path)
+    monkeypatch.setattr(data_loader, "JOBS_FILE", jobs_path)
+
+    company = data_loader.load_companies()[0]
+    assert company["hiring_status"] == "unknown"
+    assert company["jobs_current"] is False
+    assert company["jobs"] == []
+
+
+def test_security_headers_and_absolute_sitemap_reference(client):
+    response = client.get("/")
+    assert response.headers["X-Content-Type-Options"] == "nosniff"
+    assert response.headers["X-Frame-Options"] == "DENY"
+    csp = response.headers["Content-Security-Policy"]
+    assert "script-src 'self' https://cdn.jsdelivr.net" in csp
+    assert "'unsafe-inline'" not in csp
+    assert b"theme.js?v=1" in response.data
+    robots = client.get("/robots.txt")
+    assert b"Sitemap: http://localhost/sitemap.xml" in robots.data
+
+
+def test_problem_reporting_is_not_claimed_as_delivered(client):
+    detail = client.get("/companies/amplelogic")
+    assert b"Reports are not available yet" in detail.data
+    assert b"mailto:" not in detail.data
+
+
+@pytest.mark.parametrize(
+    "age,status",
+    [(timedelta(hours=35), 200), (timedelta(hours=37), 503)],
+)
+def test_health_endpoint_expires_last_run_at_36_hours(tmp_path, monkeypatch, age, status):
+    data = tmp_path / "data"
+    data.mkdir()
+    last_run = datetime.now(timezone.utc) - age
+    (data / "sources.json").write_text(json.dumps({
+        "example": {
+            "source_type": "greenhouse",
+            "token": "verified",
+            "verified_from_url": "https://example.com/careers",
+        },
+    }), encoding="utf-8")
+    (data / "jobs.json").write_text(json.dumps({
+        "last_run": last_run.isoformat(),
+        "companies": {
+            "example": {
+                "source_type": "greenhouse",
+                "status": "none",
+                "checked_at": last_run.isoformat(),
+                "jobs": [],
+            },
+        },
+    }), encoding="utf-8")
+    monkeypatch.setattr(app, "root_path", str(tmp_path))
+    with app.test_client() as test_client:
+        assert test_client.get("/health").status_code == status
+
+
+def test_health_requires_a_recent_check_for_every_configured_feed(tmp_path, monkeypatch):
+    data = tmp_path / "data"
+    data.mkdir()
+    recent = datetime.now(timezone.utc)
+    stale = recent - timedelta(hours=37)
+    (data / "sources.json").write_text(json.dumps({
+        "example": {
+            "source_type": "greenhouse",
+            "token": "verified",
+            "verified_from_url": "https://example.com/careers",
+        },
+    }), encoding="utf-8")
+    (data / "jobs.json").write_text(json.dumps({
+        "last_run": recent.isoformat(),
+        "companies": {
+            "example": {
+                "source_type": "greenhouse",
+                "status": "none",
+                "checked_at": stale.isoformat(),
+                "jobs": [],
+            },
+        },
+    }), encoding="utf-8")
+    monkeypatch.setattr(app, "root_path", str(tmp_path))
+
+    with app.test_client() as test_client:
+        response = test_client.get("/health")
+    assert response.status_code == 503
+    assert response.get_json()["status"] == "stale"
+
+
+def test_health_is_not_ok_when_no_automatic_feed_is_configured(tmp_path, monkeypatch):
+    data = tmp_path / "data"
+    data.mkdir()
+    (data / "jobs.json").write_text(json.dumps({
+        "last_run": datetime.now(timezone.utc).isoformat(),
+        "companies": {},
+    }), encoding="utf-8")
+    monkeypatch.setattr(app, "root_path", str(tmp_path))
+
+    with app.test_client() as test_client:
+        response = test_client.get("/health")
+    assert response.status_code == 503
+    assert response.get_json()["status"] == "not_configured"

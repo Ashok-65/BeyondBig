@@ -1,0 +1,57 @@
+# BeyondBig
+
+BeyondBig is a Hyderabad-focused directory for Core and IT companies, official careers pages, and hiring status. It uses Flask, Jinja, plain CSS and JavaScript, CSV company data, and checked job-board feeds.
+
+## Company and hiring data
+
+The public directory shows 251 candidate company records. A listing is not proof that a company still has an office in Hyderabad or is hiring. All records remain `verified=false`; check each company's own website for current details.
+
+Only Zenoti currently has a configured automatic job feed. Its official Greenhouse feed is checked twice a day. The home page shows current open roles separately from confirmed fresher jobs, lists current openings with their last-check date, and names monitored employers only while every configured feed check is fresh. The feed does not provide application deadlines, so the page says when a deadline is not listed rather than guessing. These roles are not automatically classified as fresher jobs. Other companies stay Not confirmed unless a current manual check supports a status.
+
+The careers-link checker has reported broken links and cross-domain redirects that still need review. Blocked requests, timeouts, and robots.txt restrictions are manual checks, not confirmed broken links. See [PRELAUNCH_REPORT.md](./PRELAUNCH_REPORT.md) for launch blockers.
+
+## Pages and features
+
+- Home: company tracks, search suggestions, a top-of-page hiring indicator, current hiring cards with job links and check dates, confirmed fresher openings, live-feed status, company types, and areas.
+- Companies: searchable directory, Core/IT and company-profile filters, advanced filters, removable filter chips, cards/table views, sorting, pagination, and recent searches.
+- Company details: company fields, hiring status and check time, careers link, and similar companies.
+- Saved: browser-local company shortlist and application-stage tracking.
+- About: hiring-check policy, non-affiliation notice, and job-safety guidance.
+- `/health`, `/api/companies`, `/api/hiring-status`, `/robots.txt`, and `/sitemap.xml` provide operational, data, and crawler endpoints. `/health` returns HTTP 200 only when every configured automatic feed has a successful check from the last 36 hours.
+
+## Run locally (PowerShell)
+
+```powershell
+Set-Location "C:\path\to\fresher-guide"
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+python -m flask --app app run --host 127.0.0.1 --port 5000
+```
+
+Open `http://127.0.0.1:5000`. Do not expose Flask's development server to the public internet.
+
+To show the Buy Me a Coffee support link, set `BUY_ME_A_COFFEE_URL` to your public profile URL before starting Flask. For example, in PowerShell:
+
+```powershell
+$env:BUY_ME_A_COFFEE_URL = "https://www.buymeacoffee.com/yourusername"
+python -m flask --app app run --host 127.0.0.1 --port 5000
+```
+
+The link is hidden unless a valid Buy Me a Coffee profile URL is configured.
+
+## Tests and checks
+
+```powershell
+python -m pytest -q
+python scripts\validate.py
+python scripts\check_links.py
+python scripts\jobs_update.py
+python -m pip_audit -r requirements.txt
+```
+
+`check_links.py` makes live requests to careers URLs and can exit nonzero when links are broken or redirect to another domain. Review blocked and redirected entries by hand. The updater uses saved API fixtures in tests. Add a source only after confirming its board link on the company's own careers page. The checked-in `data/sources.json` currently configures Zenoti's verified Greenhouse board.
+
+## Data trust rules
+
+Only rows with `visible=yes` are eligible for public display. A visible candidate is not necessarily verified. Manual hiring statuses need a date and evidence and expire after 14 days. Automatic feed statuses expire after 48 hours. Missing, stale, or invalid status is shown as Not confirmed. Never infer Open from a careers link or use a general job feed to claim a fresher role. Users should apply only on the employer's official site and never pay to apply, register, train, or get placed.

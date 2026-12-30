@@ -1,0 +1,60 @@
+﻿{% macro status_badge(status) -%}
+  {% set status = status or 'unknown' %}
+  <span class="status {{ status }}">
+    {% if status == 'open' %}Open{% elif status == 'none' %}No openings{% else %}Not confirmed{% endif %}
+  </span>
+{%- endmacro %}
+
+{% macro company_card(company) -%}
+{% from "_icons.html" import location_icon %}
+<article class="company-card">
+  <div class="card-heading">
+    <span class="company-avatar {{ company.track }}" aria-hidden="true">{{ (company.name or '?')[:1] }}</span>
+    <div class="company-title">
+      <p class="company-type">{{ company.company_category or company.company_type or 'Company' }}</p>
+      <h3><a href="{{ url_for('company_detail', slug=company.slug) }}">{{ company.name or 'Unknown company' }}</a></h3>
+    </div>
+    <button class="card-expand" type="button" data-card-expand data-company-name="{{ company.name }}" aria-expanded="false" aria-controls="company-extra-{{ company.slug }}" aria-label="Show details for {{ company.name }}">
+      <span class="card-expand-label">More</span><span class="card-expand-icon" aria-hidden="true">+</span>
+    </button>
+  </div>
+  <div class="card-meta">
+    <span class="location">{{ location_icon() }}<span>{{ company.area or company.city or 'Hyderabad' }}</span></span>
+    <span class="company-kind-badge {{ company.company_group }}" data-group="{{ company.company_group }}" title="{{ company.company_category or company.company_type or 'Company type not confirmed' }}">{{ company.company_group_label }}</span>
+    <span class="track-pill {{ company.track }}">{{ company.track|upper }}</span>
+  </div>
+  {% if company.branches %}
+  <div class="branch-chips" aria-label="Branches listed for this company">
+    {% for branch in company.branches.split('|') %}
+      <span{% if loop.index > 4 %} hidden data-extra-branch{% endif %}>{{ branch }}</span>
+    {% endfor %}
+  </div>
+  {% endif %}
+  <div class="hiring-strip">
+    <span>Hiring in Hyderabad</span>
+    {{ status_badge(company.hiring_status) }}
+  </div>
+  <p class="checked-detail">
+    {% if company.hiring_source_type in ["greenhouse", "lever"] %}Live check{% else %}Last checked{% endif %}:
+    {{ (company.hiring_checked_at or company.checked_at or company.checked_on) | ist }}
+  </p>
+  {% if company.fresher_status == "open" and company.fresher_role %}
+  <p class="fresher-role">{{ company.fresher_role }}</p>
+  {% endif %}
+  <div class="card-footer">
+    <button class="save-button" type="button" data-slug="{{ company.slug }}" aria-label="Save {{ company.name }}">Save</button>
+    <div class="card-actions">
+      {% if company.evidence_url %}
+        <a class="card-source-link" href="{{ company.evidence_url }}" target="_blank" rel="noopener noreferrer">Source</a>
+      {% endif %}
+      <a class="careers-link" data-company-name="{{ company.name }}" href="{{ company.careers_url }}" target="_blank" rel="noopener noreferrer">
+        {% if company.fresher_status == "open" and company.fresher_role %}Job for freshers{% else %}Company jobs{% endif %} <span aria-hidden="true">></span>
+      </a>
+    </div>
+  </div>
+  <div class="card-expanded-details" id="company-extra-{{ company.slug }}" hidden>
+    <p>Last checked: {{ (company.checked_at or company.checked_on) | ist }}</p>
+    <a class="card-detail-link" href="{{ url_for('company_detail', slug=company.slug) }}">Details <span aria-hidden="true">></span></a>
+  </div>
+</article>
+{%- endmacro %}

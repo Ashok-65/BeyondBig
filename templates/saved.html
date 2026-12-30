@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+
+{% block title %}Saved companies | BeyondBig{% endblock %}
+
+{% block content %}
+<section class="page-heading">
+  <p class="eyebrow">Saved companies and applications</p>
+  <h1>Your saved companies and applications</h1>
+  <p>Save companies and keep track of your applications on this device.</p>
+  <div class="board-quick-links">
+    <a class="careers-link" href="{{ url_for('companies', status='open', hires='freshers') }}">Find jobs for freshers</a>
+    <a class="board-browse-link" href="{{ url_for('companies') }}">See all companies</a>
+  </div>
+  <p class="application-feedback" data-application-feedback aria-live="polite"></p>
+  <p id="saved-loading" role="status" hidden>Loading saved companies...</p>
+</section>
+<section class="board-section">
+  <div class="board-section-heading">
+    <div><p class="eyebrow">Your applications</p><h2>Applications you track</h2></div>
+    <span class="board-count" id="application-count">0 applications</span>
+  </div>
+  <div id="tracked-applications" class="application-grid"></div>
+  <p id="applications-empty" class="empty-state" hidden>No applications yet. <a href="{{ url_for('companies', status='open', hires='freshers') }}">Find a confirmed job for freshers</a> and choose its status.</p>
+</section>
+<section class="board-section">
+  <div class="board-section-heading">
+    <div><p class="eyebrow">Your saved list</p><h2>Saved companies</h2></div>
+    <span class="board-count" id="saved-count">0 saved</span>
+  </div>
+  <div id="saved-companies" class="company-grid"></div>
+  <p id="saved-empty" class="empty-state" hidden>You have not saved any companies yet. <a href="{{ url_for('companies') }}">See the company list</a> and select Save to add one.</p>
+</section>
+<p class="board-privacy-note">Your saved companies and application statuses stay on this device. Clearing browser data will remove them.</p>
+<noscript><p class="empty-state">Turn on JavaScript to save companies and track applications. You can still view company pages.</p></noscript>
+{% endblock %}

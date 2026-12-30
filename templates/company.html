@@ -1,0 +1,116 @@
+﻿{% extends "base.html" %}
+{% from "_icons.html" import location_icon %}
+
+{% block title %}{{ company.name }} | BeyondBig{% endblock %}
+
+{% block content %}
+<article class="company-detail">
+  <a class="back-link" href="{{ url_for('companies') }}">< Back to companies</a>
+  <header class="detail-header">
+    <span class="company-avatar {{ company.track }}" aria-hidden="true">{{ (company.name or '?')[:1] }}</span>
+    <div>
+      <p class="eyebrow">{{ company.track|upper }}  -  {{ company.company_type or 'Company' }}</p>
+      <h1>{{ company.name }}</h1>
+      <p class="location detail-location">{{ location_icon() }}<span>{{ company.area or company.city or 'Hyderabad' }}</span></p>
+      <div class="detail-badges">
+        <span class="company-kind-badge {{ company.company_group }}" data-group="{{ company.company_group }}">{{ company.company_group_label }}</span>
+        <span class="category-pill">{{ company.company_category or 'Industry not listed' }}</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="detail-layout">
+    <section class="detail-card">
+      <h2>Job status</h2>
+      <div class="detail-statuses">
+        <div><span>Jobs in Hyderabad</span><strong class="status {{ company.hiring_status }}">{% if company.hiring_status == 'open' %}Open{% elif company.hiring_status == 'none' %}No openings{% else %}Not confirmed{% endif %}</strong><small>{% if company.hiring_source_type in ["greenhouse", "lever"] %}Checked live{% else %}Last checked{% endif %}: {{ (company.hiring_checked_at or company.checked_at or company.checked_on) | ist }}</small></div>
+        <div><span>Jobs for freshers</span><strong class="status {{ company.fresher_status }}">{% if company.fresher_status == 'open' %}Open{% elif company.fresher_status == 'none' %}No openings{% else %}Not confirmed{% endif %}</strong><small>Last checked: {{ (company.checked_at or company.checked_on) | ist }}</small></div>
+      </div>
+      {% if company.fresher_status == "open" and company.fresher_role %}<p class="checked-detail">Confirmed job for freshers: {{ company.fresher_role }}</p>{% endif %}
+      {% if company.fresher_status == "open" and company.fresher_deadline %}<p class="checked-detail">Apply by: {{ company.fresher_deadline }}</p>{% endif %}
+    </section>
+
+    <section class="detail-card">
+      <h2>Company details</h2>
+      <dl>
+        <dt>Experience needed</dt><dd>{{ company.hires|title or 'Not listed' }}</dd>
+        <dt>Study fields</dt><dd>{{ company.branches or 'Not listed' }}</dd>
+        <dt>Company website</dt><dd>{% if company.website %}<a href="{{ company.website }}" target="_blank" rel="noopener noreferrer">{{ company.website }}</a>{% else %}Not listed{% endif %}</dd>
+      </dl>
+    </section>
+  </div>
+
+  <div class="detail-actions">
+    <a class="careers-link" href="{{ company.careers_url }}" target="_blank" rel="noopener noreferrer">{% if company.fresher_status == "open" and company.fresher_role %}Job for freshers{% else %}Company jobs{% endif %} ></a>
+    <button class="save-button detail-save" type="button" data-slug="{{ company.slug }}">Save company</button>
+    {% if company.evidence_url %}<a class="source-link" href="{{ company.evidence_url }}" target="_blank" rel="noopener noreferrer">Source</a>{% endif %}
+    {% if company.fresher_status == "open" and company.fresher_evidence_url %}<a class="source-link" href="{{ company.fresher_evidence_url }}" target="_blank" rel="noopener noreferrer">Source for fresher jobs</a>{% endif %}
+    <span class="report-link" aria-label="Reports are not available yet">Reports are not available yet</span>
+  </div>
+
+  {% if company.jobs_current and company.jobs %}
+  <section class="job-list" aria-labelledby="job-list-title">
+    <h2 id="job-list-title">Open jobs</h2>
+    <p class="checked-detail">Application deadline: {{ company.hiring_deadline if company.hiring_deadline else "Not listed in the checked feed" }}</p>
+    <ul>
+      {% for job in company.jobs %}
+      <li>
+        <strong>{{ job.title }}</strong>
+        <span>{{ job.location }}</span>
+        <span>{{ "Entry level" if job.entry_level else "Experience not stated" }}</span>
+        <span>Added: {{ job.first_seen | ist }}</span>
+        <span>Last checked: {{ job.last_seen | ist }}</span>
+        <span>Job source: {{ job.source|title }}</span>
+        <a href="{{ job.apply_url }}" target="_blank" rel="noopener noreferrer">Apply on company site ></a>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% else %}
+  <section class="job-list" aria-labelledby="job-list-title">
+    <h2 id="job-list-title">Job list</h2>
+    {% if company.hiring_source_type in ["greenhouse", "lever"] and company.hiring_status == "none" %}
+    <p>The latest live check found no current jobs in Hyderabad. <a href="{{ company.careers_url }}" target="_blank" rel="noopener noreferrer">Check the company jobs page</a> for other locations and new roles.</p>
+    {% else %}
+    <p>There is no job list here yet. <a href="{{ company.careers_url }}" target="_blank" rel="noopener noreferrer">Check the company jobs page</a>.</p>
+    {% endif %}
+  </section>
+  {% endif %}
+
+  {% if company.fresher_status == "open" and company.fresher_role %}
+  <section class="application-tracker" aria-labelledby="application-tracker-title">
+    <div>
+      <p class="eyebrow">Your next step</p>
+      <h2 id="application-tracker-title">Track this application</h2>
+      <p>This is saved on your device. We do not collect your details.</p>
+    </div>
+    <label for="application-stage-{{ company.slug }}">Application status
+      <select id="application-stage-{{ company.slug }}" data-application-stage="{{ company.slug }}">
+        <option value="">Choose a status</option>
+        <option value="interested">Interested</option>
+        <option value="applied">Applied</option>
+        <option value="assessment">Test</option>
+        <option value="interview">Interview</option>
+        <option value="offer">Offer</option>
+      </select>
+    </label>
+    <span class="application-feedback" data-application-feedback aria-live="polite"></span>
+  </section>
+  {% endif %}
+
+  <section class="similar-section">
+    <h2>Similar companies</h2>
+    <div class="company-grid">
+      {% for item in similar %}
+        {% from "_company_card.html" import company_card %}
+        {{ company_card(item) }}
+      {% endfor %}
+    </div>
+  </section>
+</article>
+
+<section class="safety-note">
+  <span class="safety-icon" aria-hidden="true">!</span>
+  <div><strong>Never pay to get a job</strong><p>Do not pay to apply, register, train, or get a job. Check every offer on the company website.</p></div>
+</section>
+{% endblock %}

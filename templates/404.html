@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block title %}Page not found | BeyondBig{% endblock %}
+
+{% block content %}
+<section class="not-found">
+  <p class="eyebrow">404</p>
+  <h1>Page not found</h1>
+  <p>Check the web address or see the company list.</p>
+  <a class="button button-primary" href="{{ url_for('companies') }}">See companies</a>
+</section>
+{% endblock %}
