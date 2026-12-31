@@ -8,8 +8,13 @@ from pathlib import Path
 from urllib.parse import urljoin, urlparse
 
 import requests
+from playwright.sync_api import Error as PlaywrightError
+from playwright.sync_api import TimeoutError as PlaywrightTimeout
 
-from scripts.jobs_update import greenhouse_jobs, lever_jobs
+try:
+    from scripts.jobs_update import greenhouse_jobs, lever_jobs
+except ModuleNotFoundError:
+    from jobs_update import greenhouse_jobs, lever_jobs
 
 
 USER_AGENT = (
@@ -18,6 +23,18 @@ USER_AGENT = (
 )
 JOB_LINK_RE = re.compile(r"(?:job|career|opening|vacancy|position|apply)", re.I)
 HYDERABAD_RE = re.compile(r"\b(?:hyderabad|secunderabad)\b", re.I)
+JOB_TITLE_RE = re.compile(
+    r"\b(?:engineer|developer|analyst|manager|consultant|architect|specialist|"
+    r"associate|executive|officer|scientist|designer|lead|intern|trainee|graduate|"
+    r"administrator|coordinator|technician|accountant|sales|marketing|recruiter|"
+    r"support|finance|legal|content|writer|editor|research|faculty|professor|"
+    r"software|data|product|project|program|operations|hr|human resources|qa|test)\b",
+    re.I,
+)
+GENERIC_LINK_TEXT = {
+    "apply", "apply now", "careers", "jobs", "openings", "current openings",
+    "vacancies", "view all", "see all", "search jobs", "explore jobs",
+}
 
 
 def location_text(value):
@@ -87,6 +104,61 @@ def jsonld_jobs(html, base_url):
                     if job:
                         jobs.append(job)
                 stack.extend(item.values())
+    return jobs
+
+
+def dom_jobs(page, base_url):
+    try:
+        page_text = page.locator("body").inner_text(timeout=5000)
+    except (PlaywrightTimeout, PlaywrightError):
+        page_text = ""
+    try:
+        links = page.eval_on_selector_all(
+            "a[href]",
+            "elements => elements.map(e => ({"
+            "href:e.href,"
+            "text:(e.innerText || e.textContent || '').trim(),"
+            "parent:(e.parentElement?.innerText || '').trim().slice(0,500)"
+            "}))",
+        )
+    except (PlaywrightTimeout, PlaywrightError):
+        links = []
+    jobs = []
+    seen = set()
+    for item in links:
+        if not isinstance(item, dict):
+            continue
+        href = str(item.get("href") or "").strip()
+        text = " ".join(str(item.get("text") or "").split())
+        parent = " ".join(str(item.get("parent") or "").split())
+        lower_text = text.casefold()
+        if (
+            not href.startswith(("http://", "https://"))
+            or len(text) < 3
+            or len(text) > 120
+            or lower_text in GENERIC_LINK_TEXT
+            or text.casefold().startswith("apply ")
+        ):
+            continue
+        job_like = (
+            JOB_LINK_RE.search(href)
+            or JOB_TITLE_RE.search(text)
+            or JOB_TITLE_RE.search(parent)
+        )
+        if not job_like:
+            continue
+        location = parse_location(f"{text} {parent} {href}")
+        if location is None and HYDERABAD_RE.search(page_text):
+            location = "Hyderabad/Secunderabad"
+        if location is None:
+            continue
+        apply_url = urljoin(base_url, href)
+        if apply_url in seen:
+            continue
+        seen.add(apply_url)
+        job = normalize_job(text, location, apply_url, "browser_dom")
+        if job:
+            jobs.append(job)
     return jobs
 
 
@@ -206,19 +278,32 @@ def ats_jobs(url, session=None):
 
 
 def browser_jobs(url, browser):
-    context = browser.new_context(user_agent=USER_AGENT)
+    context = browser.new_context(
+        user_agent=USER_AGENT,
+        locale="en-IN",
+        timezone_id="Asia/Kolkata",
+        viewport={"width": 1366, "height": 768},
+    )
     page = context.new_page()
+    page.add_init_script(
+        "Object.defineProperty(navigator, 'webdriver', {get: () => undefined});"
+        "window.chrome = window.chrome || { runtime: {} };"
+    )
     jobs = []
     try:
         page.goto(url, wait_until="domcontentloaded", timeout=15000)
         page.wait_for_timeout(1000)
         html = page.content()
         jobs.extend(jsonld_jobs(html, page.url))
+        jobs.extend(dom_jobs(page, page.url))
         links = page.eval_on_selector_all(
             "a[href]",
             "elements => elements.map(element => element.href)",
         )
-        candidates = [link for link in links if JOB_LINK_RE.search(link)]
+        candidates = [
+            link for link in links
+            if isinstance(link, str) and JOB_LINK_RE.search(link)
+        ]
         for candidate in candidates[:20]:
             try:
                 response = requests.get(
@@ -229,9 +314,10 @@ def browser_jobs(url, browser):
                 jobs.extend(jsonld_jobs(response.text, candidate))
             except requests.RequestException:
                 continue
+    except (PlaywrightTimeout, PlaywrightError):
+        pass
     finally:
         context.close()
-        browser.close()
     return jobs
 
 
@@ -291,10 +377,16 @@ def discover_all(companies_csv, output_file, workers=12, browser_fallback=True):
 
         with sync_playwright() as playwright:
             browser = playwright.chromium.launch(headless=True)
-            for slug, result in results.items():
+            for index, (slug, result) in enumerate(results.items(), start=1):
                 if result["open_jobs"]:
                     continue
-                browser_result = browser_jobs(result["careers_url"], browser)
+                if index % 25 == 0:
+                    print(f"Browser fallback progress: {index}/{len(results)}", file=sys.stderr)
+                try:
+                    browser_result = browser_jobs(result["careers_url"], browser)
+                except (PlaywrightTimeout, PlaywrightError, OSError):
+                    result["error"] = "browser_error"
+                    continue
                 if browser_result:
                     result.update(method="browser", open_jobs=browser_result)
                     result["error"] = None

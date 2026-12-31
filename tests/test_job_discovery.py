@@ -1,4 +1,4 @@
-from scripts.job_discovery import jsonld_jobs, normalize_job, parse_location
+from scripts.job_discovery import dom_jobs, jsonld_jobs, normalize_job, parse_location
 
 
 def test_jsonld_jobposting_is_extracted():
@@ -27,3 +27,32 @@ def test_location_parser_recognizes_hyderabad_and_remote_india():
 
 def test_normalize_job_rejects_missing_apply_url():
     assert normalize_job("Engineer", "Hyderabad", "", "json_ld") is None
+
+
+def test_dom_jobs_extracts_visible_job_link_and_nearby_location():
+    class Locator:
+        def inner_text(self, timeout=5000):
+            return "Hyderabad careers"
+
+    class Page:
+        def locator(self, selector):
+            assert selector == "body"
+            return Locator()
+
+        def eval_on_selector_all(self, selector, expression):
+            assert selector == "a[href]"
+            return [{
+                "href": "https://example.com/jobs/1",
+                "text": "Software Engineer",
+                "parent": "Hyderabad/Secunderabad",
+            }]
+
+    jobs = dom_jobs(Page(), "https://example.com/careers")
+
+    assert jobs == [{
+        "title": "Software Engineer",
+        "location": "Hyderabad/Secunderabad",
+        "apply_url": "https://example.com/jobs/1",
+        "source": "browser_dom",
+        "entry_level": False,
+    }]
