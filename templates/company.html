@@ -1,5 +1,5 @@
 ﻿{% extends "base.html" %}
-{% from "_icons.html" import location_icon %}
+{% from "_icons.html" import alert_icon, arrow_icon, external_icon, location_icon %}
 
 {% block title %}{{ company.name }} | BeyondBig{% endblock %}
 
@@ -41,7 +41,7 @@
   </div>
 
   <div class="detail-actions">
-    <a class="careers-link" href="{{ company.careers_url }}" target="_blank" rel="noopener noreferrer">{% if company.fresher_status == "open" and company.fresher_role %}Job for freshers{% else %}Company jobs{% endif %} ></a>
+    <a class="careers-link" href="{{ company.careers_url }}" target="_blank" rel="noopener noreferrer">{% if company.fresher_status == "open" and company.fresher_role %}Job for freshers{% else %}Company jobs{% endif %} {{ external_icon() }}</a>
     <button class="save-button detail-save" type="button" data-slug="{{ company.slug }}">Save company</button>
     {% if company.evidence_url %}<a class="source-link" href="{{ company.evidence_url }}" target="_blank" rel="noopener noreferrer">Source</a>{% endif %}
     {% if company.fresher_status == "open" and company.fresher_evidence_url %}<a class="source-link" href="{{ company.fresher_evidence_url }}" target="_blank" rel="noopener noreferrer">Source for fresher jobs</a>{% endif %}
@@ -61,7 +61,7 @@
         <span>Added: {{ job.first_seen | ist }}</span>
         <span>Last checked: {{ job.last_seen | ist }}</span>
         <span>Job source: {{ job.source|title }}</span>
-        <a href="{{ job.apply_url }}" target="_blank" rel="noopener noreferrer">Apply on company site ></a>
+        <a href="{{ job.apply_url }}" target="_blank" rel="noopener noreferrer">Apply on company site {{ external_icon() }}</a>
       </li>
       {% endfor %}
     </ul>
@@ -110,7 +110,7 @@
 </article>
 
 <section class="safety-note">
-  <span class="safety-icon" aria-hidden="true">!</span>
+  <span class="safety-icon" aria-hidden="true">{{ alert_icon() }}</span>
   <div><strong>Never pay to get a job</strong><p>Do not pay to apply, register, train, or get a job. Check every offer on the company website.</p></div>
 </section>
 {% endblock %}

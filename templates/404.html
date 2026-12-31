@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% from "_icons.html" import arrow_icon %}
 
 {% block title %}Page not found | BeyondBig{% endblock %}
 
@@ -7,6 +8,6 @@
   <p class="eyebrow">404</p>
   <h1>Page not found</h1>
   <p>Check the web address or see the company list.</p>
-  <a class="button button-primary" href="{{ url_for('companies') }}">See companies</a>
+  <a class="button button-primary" href="{{ url_for('companies') }}">See companies {{ arrow_icon() }}</a>
 </section>
 {% endblock %}

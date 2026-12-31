@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% from "_icons.html" import arrow_icon %}
 
 {% block title %}Saved companies | BeyondBig{% endblock %}
 
@@ -9,7 +10,7 @@
   <p>Save companies and keep track of your applications on this device.</p>
   <div class="board-quick-links">
     <a class="careers-link" href="{{ url_for('companies', status='open', hires='freshers') }}">Find jobs for freshers</a>
-    <a class="board-browse-link" href="{{ url_for('companies') }}">See all companies</a>
+    <a class="board-browse-link" href="{{ url_for('companies') }}">See all companies {{ arrow_icon() }}</a>
   </div>
   <p class="application-feedback" data-application-feedback aria-live="polite"></p>
   <p id="saved-loading" role="status" hidden>Loading saved companies...</p>

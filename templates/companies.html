@@ -1,6 +1,6 @@
 ﻿{% extends "base.html" %}
 {% from "_company_card.html" import company_card %}
-{% from "_icons.html" import location_icon %}
+{% from "_icons.html" import arrow_icon, external_icon, location_icon %}
 
 {% block title %}{% if filters.q %}{{ filters.q }} results | BeyondBig{% else %}Companies | BeyondBig{% endif %}{% endblock %}
 
@@ -172,10 +172,10 @@
         <td><span class="location">{{ location_icon() }}<span>{{ company.area or company.city or 'Hyderabad' }}</span></span></td>
         <td>
           {% if company.website %}
-          <a href="{{ company.website }}" target="_blank" rel="noopener noreferrer">Website ></a>
+          <a href="{{ company.website }}" target="_blank" rel="noopener noreferrer">Website {{ external_icon() }}</a>
           {% else %}Not listed{% endif %}
         </td>
-        <td><a class="careers-link" data-company-name="{{ company.name }}" href="{{ company.careers_url }}" target="_blank" rel="noopener noreferrer">{% if company.fresher_role %}Job for freshers{% else %}Company jobs{% endif %} ></a></td>
+        <td><a class="careers-link" data-company-name="{{ company.name }}" href="{{ company.careers_url }}" target="_blank" rel="noopener noreferrer">{% if company.fresher_role %}Job for freshers{% else %}Company jobs{% endif %} {{ arrow_icon() }}</a></td>
       </tr>
       {% else %}
       <tr><td colspan="7" class="table-empty">No companies found. Remove a filter and try again.</td></tr>

@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% from "_icons.html" import external_icon %}
 
 {% block title %}About | BeyondBig{% endblock %}
 
@@ -18,10 +19,10 @@
     <p>We use the company details we can find. “Established / Private” does not tell you when a company started.</p>
     <p>We use company lists from Invest Telangana and HYSEA. They do not list every company in Telangana.</p>
     <ul>
-      <li><a href="https://invest.telangana.gov.in/sectors/it-and-gcc/" target="_blank" rel="noopener noreferrer">Invest Telangana: IT and GCC</a></li>
-      <li><a href="https://invest.telangana.gov.in/sectors/aerospace-and-defence/" target="_blank" rel="noopener noreferrer">Invest Telangana: Aerospace, Defence and Space</a></li>
-      <li><a href="https://it.telangana.gov.in/resources/industry-bodies/" target="_blank" rel="noopener noreferrer">Telangana IT Department: industry groups</a></li>
-      <li><a href="https://hysea.in/existing-members/" target="_blank" rel="noopener noreferrer">HYSEA company list</a></li>
+      <li><a href="https://invest.telangana.gov.in/sectors/it-and-gcc/" target="_blank" rel="noopener noreferrer">Invest Telangana: IT and GCC {{ external_icon() }}</a></li>
+      <li><a href="https://invest.telangana.gov.in/sectors/aerospace-and-defence/" target="_blank" rel="noopener noreferrer">Invest Telangana: Aerospace, Defence and Space {{ external_icon() }}</a></li>
+      <li><a href="https://it.telangana.gov.in/resources/industry-bodies/" target="_blank" rel="noopener noreferrer">Telangana IT Department: industry groups {{ external_icon() }}</a></li>
+      <li><a href="https://hysea.in/existing-members/" target="_blank" rel="noopener noreferrer">HYSEA company list {{ external_icon() }}</a></li>
     </ul>
   </article>
   <article class="text-card">
