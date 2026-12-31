@@ -275,6 +275,7 @@ def test_direct_upi_id_generates_qr_and_app_link(client, monkeypatch):
     assert b"I\xe2\x80\x99m buying the coffee" in response.data
     assert b"Coffee first. Debugging second. Hiring links always." in response.data
     assert b"Current status:" not in response.data
+    assert b"On laptop, scan the QR with your phone or copy the UPI ID." in response.data
 
 
 def test_company_detail_and_saved_routes(client):

@@ -26,6 +26,28 @@
         correctLevel: window.QRCode.CorrectLevel.M,
       });
     }
+    document.querySelectorAll("[data-upi-mobile-link]").forEach((link) => {
+      link.addEventListener("click", (event) => {
+        const isMobile = window.matchMedia("(pointer: coarse), (max-width: 760px)").matches;
+        if (isMobile) return;
+        event.preventDefault();
+        const feedback = donationDialog.querySelector("[data-upi-copy-feedback]");
+        const copyButton = donationDialog.querySelector("[data-copy-upi]");
+        const upiId = copyButton ? copyButton.dataset.copyUpi : "";
+        if (feedback) {
+          feedback.textContent = "Laptop: scan the QR with your phone or copy the UPI ID.";
+        }
+        if (!navigator.clipboard || !upiId) {
+          if (feedback) feedback.textContent = "Laptop: scan the QR or use the UPI ID shown above.";
+          return;
+        }
+        navigator.clipboard.writeText(upiId).then(() => {
+          if (feedback) feedback.textContent = "UPI ID copied. Paste it into your phone UPI app.";
+        }).catch(() => {
+          if (feedback) feedback.textContent = "Could not copy. Use the UPI ID shown above.";
+        });
+      });
+    });
     document.addEventListener("click", (event) => {
       if (event.target.closest("[data-donation-trigger]")) {
         donationDialog.showModal();

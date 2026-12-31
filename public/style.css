@@ -472,9 +472,25 @@ a { color: var(--terracotta-dark); }
   text-decoration-thickness: 2px;
 }
 
+:root[data-theme="dark"] .coffee-link {
+  border-color: #d8b57f;
+  background: #2a302c;
+  color: #ffe6bf !important;
+}
+
+:root[data-theme="dark"] .coffee-link:hover,
+:root[data-theme="dark"] .coffee-link:focus-visible {
+  background: #39423b;
+  color: #fff4df !important;
+}
+
 .coffee-link::after {
   margin-left: 8px;
   content: "→";
+}
+
+:root[data-theme="dark"] .coffee-humor {
+  color: #e2c79f;
 }
 
 @media (max-width: 520px) {

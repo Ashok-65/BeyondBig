@@ -27,7 +27,7 @@
         <small data-upi-copy-feedback aria-live="polite"></small>
       </div>
     </div>
-    <a class="donation-continue donation-upi donation-upi-primary" href="upi://pay?pa={{ upi_id }}&pn={{ upi_payee_name|urlencode }}&cu=INR">
+    <a class="donation-continue donation-upi donation-upi-primary" href="upi://pay?pa={{ upi_id }}&pn={{ upi_payee_name|urlencode }}&cu=INR" data-upi-mobile-link>
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13v7a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8Zm13 2h1.5a2.5 2.5 0 0 1 0 5H17m-9-12v2m4-2v2"/></svg>
       Take me to UPI
     </a>
@@ -35,9 +35,9 @@
     <button class="donation-continue" type="button" disabled>Take me to UPI</button>
     {% endif %}
     <p class="coffee-humor">Coffee first. Debugging second. Hiring links always.</p>
-    <small class="donation-security">UPI opens your installed app. You choose the amount.</small>
+    <small class="donation-security">On mobile, UPI opens your installed app. On laptop, scan the QR with your phone or copy the UPI ID.</small>
     {% if upi_id %}
-    <a class="coffee-link" href="upi://pay?pa={{ upi_id }}&pn={{ upi_payee_name|urlencode }}&cu=INR">
+    <a class="coffee-link" href="upi://pay?pa={{ upi_id }}&pn={{ upi_payee_name|urlencode }}&cu=INR" data-upi-mobile-link>
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13v7a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8Zm13 2h1.5a2.5 2.5 0 0 1 0 5H17m-9-12v2m4-2v2"/></svg>
       <span>I’m buying the coffee — take me to UPI</span>
     </a>
