@@ -9,17 +9,10 @@
     <p class="eyebrow">A tiny coffee, a big boost</p>
     <h2 id="donation-title">Fuel the BeyondBig build ☕</h2>
     <p>While I debug job feeds, chase broken links, and keep Hyderabad job search free, a coffee keeps the ideas brewing.</p>
-    <div class="coffee-joke" aria-label="Coffee joke">
-      <span aria-hidden="true">☕</span>
-      <p><strong>Current status:</strong> 1 human, 1 coffee, 273 companies, and a suspicious amount of tabs.</p>
-    </div>
-    <div class="donation-modes" aria-label="Supported payment modes">
-      <span>UPI</span><span>Cards</span><span>Net Banking</span><span>Wallets</span>
-    </div>
     {% if upi_id %}
     <div class="upi-heading">
-      <span>Choose your coffee amount in the UPI app</span>
-      <strong>Scan the QR or tap the UPI button</strong>
+      <span>One coffee, any amount you choose.</span>
+      <strong>Scan the QR, or tap the big green button to open your UPI app.</strong>
     </div>
     <div class="upi-payment">
       <div class="upi-qr" data-upi-qr data-upi-uri="upi://pay?pa={{ upi_id }}&pn={{ upi_payee_name|urlencode }}&cu=INR" aria-label="QR code for UPI payment"></div>
@@ -30,26 +23,17 @@
         <small data-upi-copy-feedback aria-live="polite"></small>
       </div>
     </div>
-    <a class="donation-continue donation-upi" href="upi://pay?pa={{ upi_id }}&pn={{ upi_payee_name|urlencode }}&cu=INR">
+    <a class="donation-continue donation-upi donation-upi-primary" href="upi://pay?pa={{ upi_id }}&pn={{ upi_payee_name|urlencode }}&cu=INR">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13v7a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8Zm13 2h1.5a2.5 2.5 0 0 1 0 5H17m-9-12v2m4-2v2"/></svg>
-      Buy me a coffee with UPI
+      Take me to UPI
     </a>
     {% else %}
-    <div class="donation-setup" role="status">
-      <strong>Direct UPI setup required</strong>
-      <p>Add your verified public UPI ID to `UPI_ID` and optional payee name to `UPI_PAYEE_NAME`. The QR and UPI app button will then become live.</p>
-    </div>
-    <button class="donation-continue" type="button" disabled>Buy me a coffee with UPI</button>
+    <button class="donation-continue" type="button" disabled>Take me to UPI</button>
     {% endif %}
-    {% if payment_link == "https://rzp.io/l/your-payment-link" %}
-    <div class="donation-setup" role="status">
-      <strong>Payment setup required</strong>
-      <p>The real payment URL has not been added yet. Paste your public Razorpay/Cashfree/Buy Me a Coffee/UPI payment URL in `PAYMENT_LINK` and restart Flask.</p>
+    <div class="coffee-joke" aria-label="Coffee joke">
+      <span aria-hidden="true">☕</span>
+      <p><strong>Current status:</strong> 1 human, 1 coffee, 273 companies, and a suspicious amount of tabs.</p>
     </div>
-    <button class="donation-continue" type="button" disabled>Continue to secure payment</button>
-    {% else %}
-    <a class="donation-continue" href="{{ payment_link }}" target="_blank" rel="noopener noreferrer">Continue to secure payment</a>
-    {% endif %}
     <small class="donation-security">UPI opens your installed app. You choose the amount. No coffee will be delivered; only excellent code will be fueled.</small>
     {% if upi_id %}
     <a class="coffee-link" href="upi://pay?pa={{ upi_id }}&pn={{ upi_payee_name|urlencode }}&cu=INR">☕ I’m buying the coffee — take me to UPI</a>

@@ -3,12 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Find companies and jobs for freshers in Hyderabad, with links to official job pages.">
+  <meta name="description" content="{% block meta_description %}Find Hyderabad companies, fresher jobs, entry-level jobs, IT jobs, core jobs, careers pages, and official company job links on BeyondBig.{% endblock %}">
+  <meta name="robots" content="{% block seo_robots %}{{ seo_robots }}{% endblock %}">
+  <link rel="canonical" href="{% block canonical_url %}{{ canonical_url }}{% endblock %}">
+  <meta property="og:type" content="{% block og_type %}website{% endblock %}">
+  <meta property="og:site_name" content="BeyondBig">
+  <meta property="og:title" content="{% block og_title %}BeyondBig{% endblock %}">
+  <meta property="og:description" content="{% block og_description %}Find Hyderabad companies, fresher jobs, entry-level jobs, IT jobs, core jobs, careers pages, and official company job links on BeyondBig.{% endblock %}">
+  <meta property="og:url" content="{% block og_url %}{{ canonical_url }}{% endblock %}">
+  <meta property="og:image" content="{{ request.url_root.rstrip('/') }}{{ url_for('static', filename='brand-mark.svg') }}">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="{% block twitter_title %}BeyondBig{% endblock %}">
+  <meta name="twitter:description" content="{% block twitter_description %}Find Hyderabad companies, fresher jobs, entry-level jobs, IT jobs, core jobs, careers pages, and official company job links on BeyondBig.{% endblock %}">
   <meta name="theme-color" content="#f4f8f6">
   <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='brand-mark.svg') }}?v=4">
   <title>{% block title %}BeyondBig{% endblock %}</title>
+  {% block structured_data %}{% endblock %}
   <script src="{{ url_for('static', filename='theme.js') }}?v=1"></script>
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=54">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=55">
 </head>
 <body data-page="{{ request.endpoint or 'page' }}">
   {% include "_preloader.html" %}
@@ -98,7 +110,7 @@
   </nav>
   <script src="https://cdn.jsdelivr.net/npm/fuse.js@7.0.0/dist/fuse.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
-  <script src="{{ url_for('static', filename='app.js') }}?v=18"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=19"></script>
   <noscript><style>.site-preloader{display:none!important}</style></noscript>
 </body>
 </html>

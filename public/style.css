@@ -243,7 +243,7 @@ a { color: var(--terracotta-dark); }
   display: flex;
   align-items: center;
   gap: 12px;
-  margin: 18px auto 22px;
+  margin: 18px auto 16px;
   padding: 12px 14px;
   border: 1px dashed #d7ad75;
   border-radius: 16px;
@@ -428,6 +428,21 @@ a { color: var(--terracotta-dark); }
   background: #2f6b45;
 }
 
+.donation-upi-primary {
+  min-height: 58px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #2f6b45, #238263);
+  box-shadow: 0 12px 26px rgba(47, 107, 69, 0.22);
+  font-size: 16px;
+  letter-spacing: 0.01em;
+}
+
+.donation-upi-primary:hover,
+.donation-upi-primary:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 32px rgba(47, 107, 69, 0.28);
+}
+
 .donation-upi svg {
   width: 20px;
   height: 20px;
@@ -440,10 +455,17 @@ a { color: var(--terracotta-dark); }
 }
 
 .coffee-link {
-  display: inline-block;
-  margin-top: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  margin-top: 16px;
+  padding: 0 16px;
+  border: 1px solid #d7ad75;
+  border-radius: 999px;
+  background: #fff8e9;
   color: var(--terracotta-dark);
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 800;
   text-decoration-color: #d7ad75;
   text-underline-offset: 4px;
@@ -451,8 +473,14 @@ a { color: var(--terracotta-dark); }
 
 .coffee-link:hover,
 .coffee-link:focus-visible {
+  background: #ffedce;
   color: var(--terracotta);
   text-decoration-thickness: 2px;
+}
+
+.coffee-link::after {
+  margin-left: 8px;
+  content: "→";
 }
 
 @media (max-width: 520px) {
