@@ -10,7 +10,7 @@ The public directory now shows all 251 company records as candidates, without ma
 - **Page features:** Core/IT browsing; text and fuzzy suggestions; recent searches; company type/group, track, category, area, hiring, hire-type and branch filters; removable filters; card/table views; sorting and pagination; company details and similar companies; browser-local shortlist and application stages; About/trust information. No report-delivery or suggest-a-company form is configured.
 - **Templates:** `base.html`, `home.html`, `companies.html`, `company.html`, `saved.html`, `about.html`, `_company_card.html`, `_icons.html`, `404.html`, `500.html`.
 - **Browser assets:** `app.js`, `theme.js`, `style.css`, `brand-mark.svg`.
-- **Data:** `data/companies.csv`, `data/jobs.json`, and `data/sources.json`. Zenoti is the only configured automatic source; Greenhouse and Lever JSON fixtures are test-only.
+- **Data:** `data/companies.csv`, `data/jobs.json`, and `data/sources.json`. Six Greenhouse sources are configured: Zenoti, Yext, HighRadius, Druva, Turing, and Fulcrum GT; Greenhouse and Lever JSON fixtures are test-only.
 - **Scripts:** `scripts/jobs_update.py`, `scripts/validate.py`, `scripts/check_links.py`. The unused legacy `scripts/check_jobs.py` was removed because it guessed board identifiers from careers URLs and could label “no title match” as “No openings.”
 - **Tests:** `test_app.py`, `test_jobs_update.py`, `test_validate.py`, `test_check_links.py`; saved fixtures `greenhouse_jobs.json` and `lever_postings.json`.
 - **Workflow:** `.github/workflows/check.yml`, with tests, `schedule` twice daily (`17 1,13 * * *` UTC), `workflow_dispatch`, least-privilege job permissions, concurrency control, default-branch gate, and a jobs-data commit step.
@@ -30,7 +30,7 @@ The saved JSON fixtures are sample API responses for offline tests only. They ar
 |---|---|---|
 | Public directory and hiring claims | **PASS / PARTIAL** | All 251 candidates display with unconfirmed company verification. The Zenoti feed supports 30 current Hyderabad jobs, but no confirmed fresher job; the remaining 250 companies are not automatically monitored. |
 | Page/route inventory and basic error pages | **PASS** | Route declarations in `app.py`; `python -m pytest -q`: 86 passed, including live-feed integration, expiry, health and page tests. |
-| Automatic sources and verified board ownership | **PASS / LIMITED** | Zenoti's Greenhouse board is linked from its official careers page. No other source is configured. |
+| Automatic sources and verified board ownership | **PASS / LIMITED** | Zenoti, Yext, HighRadius, Druva, Turing, and Fulcrum GT boards are configured from their official careers pages. Other companies remain manual or unverified. |
 | Status age, deadlines, location and entry-level rules | **PASS** | Offline tests cover automatic 47/49-hour and manual 14/15-day boundaries, deadline expiry, Hyderabad/remote classification, “Internal” vs “Intern”, and senior-graduate exclusions. |
 | Failure handling and preserving good data | **PASS** | Offline tests cover timeout, 403/404/429/500, HTML/invalid JSON/changed structure, malformed manual dates, duplicate/removed jobs, retained `first_seen`, updated `last_seen`, single-source failure, mass source failure and mass job drop. |
 | `/health` | **PASS** | Health now requires every configured feed and the last run to be fresh within 36 hours. Tests cover stale feed records even when `last_run` itself is recent. |
@@ -77,7 +77,7 @@ npm exec --yes --package=lighthouse@13.9.1 -- lighthouse "http://127.0.0.1:5003/
 ## Manual checks required before launch
 
 1. Verify each candidate's Hyderabad presence and official careers link; review the 30 confirmed broken links and 20 cross-domain redirects.
-2. Recheck the Zenoti Greenhouse link on the official careers page, then test scheduled and manually dispatched default-branch runs. Add other feeds only after confirming their board links on the companies' own careers pages.
+2. Recheck all six Greenhouse links on the official careers pages, then test scheduled and manually dispatched default-branch runs. Add other feeds only after confirming their board links on the companies' own careers pages.
 3. Prove the workflow commit is deployed by Vercel; verify `/health` on that deployment.
 4. Configure and test a real problem-report recipient if reporting is required.
 5. Test touch, JavaScript-disabled states, full keyboard navigation, and screen-reader behavior.

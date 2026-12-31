@@ -6,7 +6,7 @@ BeyondBig is a Hyderabad-focused directory for Core and IT companies, official c
 
 The public directory shows 273 candidate company records. A listing is not proof that a company still has an office in Hyderabad or is hiring. All records remain `verified=false`; check each company's own website for current details.
 
-Only Zenoti currently has a configured automatic job feed. Its official Greenhouse feed is checked twice a day. The home page shows current open roles separately from confirmed fresher jobs, lists current openings with their last-check date, and names monitored employers only while every configured feed check is fresh. The feed does not provide application deadlines, so the page says when a deadline is not listed rather than guessing. These roles are not automatically classified as fresher jobs. Other companies stay Not confirmed unless a current manual check supports a status.
+Six official Greenhouse feeds are configured: Zenoti, Yext, HighRadius, Druva, Turing, and Fulcrum GT. They are checked twice a day. The home page shows current open roles separately from confirmed fresher jobs, lists current openings with their last-check date, and names monitored employers only while every configured feed check is fresh. A feed does not provide application deadlines, so the page says when a deadline is not listed rather than guessing. These roles are not automatically classified as fresher jobs. Other companies stay Not confirmed unless a current manual check supports a status.
 
 The careers-link checker has reported broken links and cross-domain redirects that still need review. Blocked requests, timeouts, and robots.txt restrictions are manual checks, not confirmed broken links. See [PRELAUNCH_REPORT.md](./PRELAUNCH_REPORT.md) for launch blockers.
 
@@ -52,7 +52,7 @@ python scripts\jobs_update.py
 python -m pip_audit -r requirements.txt
 ```
 
-`check_links.py` makes live requests to careers URLs and can exit nonzero when links are broken or redirect to another domain. Review blocked and redirected entries by hand. The updater uses saved API fixtures in tests. Add a source only after confirming its board link on the company's own careers page. The checked-in `data/sources.json` currently configures Zenoti's verified Greenhouse board.
+`check_links.py` makes live requests to careers URLs and can exit nonzero when links are broken or redirect to another domain. Review blocked and redirected entries by hand. The updater uses saved API fixtures in tests. Add a source only after confirming its board link on the company's own careers page. The checked-in `data/sources.json` currently configures verified Greenhouse boards for Zenoti, Yext, HighRadius, Druva, Turing, and Fulcrum GT.
 
 ## Data trust rules
 

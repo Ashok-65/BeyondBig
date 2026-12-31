@@ -2,7 +2,7 @@
 
 ## Current operating state
 
-The public directory shows 251 candidate records. All remain `verified=false`, and a company listing does not mean the details or hiring are confirmed. Only Zenoti has an automatic Greenhouse feed configured; check `data/sources.json` before changing monitor coverage.
+The public directory shows 273 candidate records. All remain `verified=false`, and a company listing does not mean the details or hiring are confirmed. Six automatic Greenhouse feeds are configured: Zenoti, Yext, HighRadius, Druva, Turing, and Fulcrum GT; check `data/sources.json` before changing monitor coverage.
 
 ## Daily
 

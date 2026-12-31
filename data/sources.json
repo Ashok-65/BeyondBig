@@ -3,5 +3,30 @@
     "source_type": "greenhouse",
     "token": "zenoti",
     "verified_from_url": "https://www.zenoti.com/company/careers"
+  },
+  "yext": {
+    "source_type": "greenhouse",
+    "token": "yext",
+    "verified_from_url": "https://yext.com/careers"
+  },
+  "highradius": {
+    "source_type": "greenhouse",
+    "token": "highradius",
+    "verified_from_url": "https://highradius.com/careers"
+  },
+  "druva": {
+    "source_type": "greenhouse",
+    "token": "druva",
+    "verified_from_url": "https://druva.com/careers"
+  },
+  "turing": {
+    "source_type": "greenhouse",
+    "token": "turing",
+    "verified_from_url": "https://turing.com/careers"
+  },
+  "fulcrum-gt": {
+    "source_type": "greenhouse",
+    "token": "fulcrumglobaltechnologies",
+    "verified_from_url": "https://fulcrumgt.com/careers"
   }
 }
