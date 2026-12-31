@@ -65,9 +65,9 @@ def test_home_shows_open_roles_separately_from_fresher_jobs(client, monkeypatch)
     assert b'<span class="stat-overline">OPEN JOBS</span>' in response.data
     assert b'<span class="stat-number">30</span>' in response.data
     assert b"open jobs in Hyderabad" in response.data
-    assert b"0 fresher jobs confirmed" in response.data
-    assert b"Confirmed fresher jobs open now" in response.data
-    assert b"See all 0 confirmed fresher jobs" in response.data
+    assert b"No jobs for freshers are confirmed right now." in response.data
+    assert b"Companies hiring freshers" in response.data
+    assert b"See all 0 companies" in response.data
     assert b"See all 0 open jobs" not in response.data
 
 
@@ -107,7 +107,7 @@ def test_home_links_to_currently_hiring_company(monkeypatch):
     assert b"scheduled to refresh twice daily" in response.data
     assert b'href="/companies/zenoti">Zenoti: 1 open Hyderabad job</a>' in response.data
     assert b'class="hero-hiring-indicator" role="status" aria-label="Companies hiring now"' in response.data
-    assert b"<strong>Hiring now:</strong>" in response.data
+    assert b"<strong>Hiring companies (" in response.data
     assert b'<a href="/companies/zenoti">Zenoti</a>' in response.data
     assert zenoti["fresher_status"] == "unknown"
     assert b"Companies hiring now" in response.data
@@ -143,7 +143,7 @@ def test_home_does_not_call_stale_feed_results_active(monkeypatch):
     assert b"results may be out of date" in response.data
     assert b'href="/companies/zenoti">Zenoti: 1 open Hyderabad job</a>' not in response.data
     assert b"Hiring now" not in response.data
-    assert b'<span class="stat-number">\xe2\x80\x94</span>' in response.data
+    assert b'<span class="stat-number">-</span>' in response.data
     assert b"count unavailable" in response.data
 
 
@@ -222,7 +222,7 @@ def test_about_route(client):
 def test_footer_contains_owner_handle_and_safe_actions(client):
     response = client.get("/")
     assert response.status_code == 200
-    assert b"Companies and jobs in Hyderabad" in response.data
+    assert b"Find companies and jobs in Hyderabad." in response.data
     assert b"Ashok" in response.data
     assert b"@Ashokk_65" in response.data
     assert b"By Ashok" in response.data
@@ -301,7 +301,7 @@ def test_fresher_role_tracker_and_saved_board_markup(client):
     assert b'id="tracked-applications"' in saved.data
     assert b'id="saved-companies"' in saved.data
     assert b"data-application-feedback" in saved.data
-    assert b"Find confirmed jobs for freshers" in saved.data
+    assert b"Find a confirmed job for freshers" in saved.data
 
 
 def test_company_api_includes_fields_needed_for_saved_board(client):
@@ -526,7 +526,7 @@ def test_candidate_directory_is_public_without_claiming_verified_hiring():
         amplelogic = next(item for item in payload if item["slug"] == "amplelogic")
         assert amplelogic["hiring_status"] == "unknown"
         assert amplelogic["fresher_status"] == "unknown"
-        assert b"A company listing does not mean it is hiring" in public_client.get("/").data
+        assert b"Being on this list does not mean a company is hiring." in public_client.get("/").data
         assert b"273" in public_client.get("/").data
 
 
