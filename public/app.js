@@ -1,4 +1,18 @@
 ﻿(() => {
+  const preloader = document.querySelector(".site-preloader");
+  let preloaderHidden = false;
+  function hidePreloader() {
+    if (!preloader || preloaderHidden) return;
+    preloaderHidden = true;
+    preloader.classList.add("is-hidden");
+    preloader.setAttribute("aria-hidden", "true");
+    window.setTimeout(() => {
+      preloader.hidden = true;
+    }, 320);
+  }
+  window.addEventListener("load", () => window.setTimeout(hidePreloader, 180), { once: true });
+  window.setTimeout(hidePreloader, 3000);
+
   const savedKey = "beyondbig-saved";
   const recentKey = "beyondbig-recent-searches";
   const applicationKey = "beyondbig-applications";
@@ -127,7 +141,11 @@
     const label = button.querySelector(".card-expand-label");
     const icon = button.querySelector(".card-expand-icon");
     if (label) label.textContent = expanded ? "Less" : "More";
-    if (icon) icon.textContent = expanded ? "-" : "+";
+    if (icon) {
+      icon.innerHTML = expanded
+        ? '<svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg>'
+        : '<svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>';
+    }
     card.querySelectorAll("[data-extra-branch]").forEach((branch) => { branch.hidden = !expanded; });
   }
 
@@ -505,9 +523,11 @@
       expandButton.setAttribute("aria-label", `Show details for ${item.name}`);
       expandButton.append(
         makeElement("span", "card-expand-label", "More"),
-        makeElement("span", "card-expand-icon", "+")
+        makeElement("span", "card-expand-icon")
       );
-      expandButton.querySelector(".card-expand-icon").setAttribute("aria-hidden", "true");
+      const expandIcon = expandButton.querySelector(".card-expand-icon");
+      expandIcon.setAttribute("aria-hidden", "true");
+      expandIcon.innerHTML = '<svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>';
       heading.append(avatar, title, expandButton);
 
       const meta = makeElement("div", "card-meta");

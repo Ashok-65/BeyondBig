@@ -4,7 +4,7 @@ BeyondBig is a Hyderabad-focused directory for Core and IT companies, official c
 
 ## Company and hiring data
 
-The public directory shows 251 candidate company records. A listing is not proof that a company still has an office in Hyderabad or is hiring. All records remain `verified=false`; check each company's own website for current details.
+The public directory shows 273 candidate company records. A listing is not proof that a company still has an office in Hyderabad or is hiring. All records remain `verified=false`; check each company's own website for current details.
 
 Only Zenoti currently has a configured automatic job feed. Its official Greenhouse feed is checked twice a day. The home page shows current open roles separately from confirmed fresher jobs, lists current openings with their last-check date, and names monitored employers only while every configured feed check is fresh. The feed does not provide application deadlines, so the page says when a deadline is not listed rather than guessing. These roles are not automatically classified as fresher jobs. Other companies stay Not confirmed unless a current manual check supports a status.
 
@@ -31,14 +31,14 @@ python -m flask --app app run --host 127.0.0.1 --port 5000
 
 Open `http://127.0.0.1:5000`. Do not expose Flask's development server to the public internet.
 
-To show the Buy Me a Coffee support link, set `BUY_ME_A_COFFEE_URL` to your public profile URL before starting Flask. For example, in PowerShell:
+To show the support button, set `PAYMENT_LINK` to a secure HTTPS payment page before starting Flask. Razorpay Payment Links, Cashfree payment pages, Buy Me a Coffee, or another gateway can use this setting. The footer button opens the link in a new tab. For example, in PowerShell:
 
 ```powershell
-$env:BUY_ME_A_COFFEE_URL = "https://www.buymeacoffee.com/yourusername"
+$env:PAYMENT_LINK = "https://rzp.io/l/your-payment-link"
 python -m flask --app app run --host 127.0.0.1 --port 5000
 ```
 
-The link is hidden unless a valid Buy Me a Coffee profile URL is configured.
+`PAYMENT_LINK` is preferred. If it is empty, `BUY_ME_A_COFFEE_URL` can be set to a public profile URL such as `https://www.buymeacoffee.com/yourusername`; that fallback is validated as a Buy Me a Coffee profile. When no `PAYMENT_LINK` is set, the footer shows a discoverable placeholder link (`https://rzp.io/l/your-payment-link`) so the button remains visible during setup. Replace it with your real payment link before publishing. Copy `.env.example` as a reference for the variable names; Flask reads these variables from the process environment.
 
 ## Tests and checks
 

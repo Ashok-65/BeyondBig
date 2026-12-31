@@ -18,12 +18,27 @@ from data_loader import (
 
 app = Flask(__name__, static_folder="public", static_url_path="")
 app.config["BUY_ME_A_COFFEE_URL"] = os.environ.get("BUY_ME_A_COFFEE_URL", "")
+DEFAULT_PAYMENT_LINK = "https://rzp.io/l/your-payment-link"
+app.config["PAYMENT_LINK"] = os.environ.get(
+    "PAYMENT_LINK",
+    DEFAULT_PAYMENT_LINK,
+)
 
 
 @app.context_processor
 def support_links():
-    url = str(app.config.get("BUY_ME_A_COFFEE_URL", "")).strip()
-    parsed = urlsplit(url)
+    payment_url = str(app.config.get("PAYMENT_LINK", "")).strip()
+    parsed = urlsplit(payment_url)
+    if (
+        parsed.scheme != "https"
+        or not parsed.hostname
+        or parsed.username
+        or parsed.password
+    ):
+        payment_url = ""
+
+    buy_me_a_coffee_url = str(app.config.get("BUY_ME_A_COFFEE_URL", "")).strip()
+    parsed = urlsplit(buy_me_a_coffee_url)
     if (
         parsed.scheme != "https"
         or parsed.hostname not in {"buymeacoffee.com", "www.buymeacoffee.com"}
@@ -34,8 +49,16 @@ def support_links():
         or not parsed.path.strip("/")
         or "/" in parsed.path.strip("/")
     ):
-        url = ""
-    return {"buy_me_a_coffee_url": url}
+        buy_me_a_coffee_url = ""
+
+    payment_link = payment_url or buy_me_a_coffee_url
+    if payment_url == DEFAULT_PAYMENT_LINK and buy_me_a_coffee_url:
+        payment_link = buy_me_a_coffee_url
+    return {
+        "buy_me_a_coffee_url": buy_me_a_coffee_url,
+        "payment_link": payment_link,
+        "directory_count": get_company_count(load_companies()),
+    }
 
 
 @app.after_request

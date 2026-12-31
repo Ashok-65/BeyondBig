@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-29T19:28:50.232055Z",
+  "last_run": "2026-12-31T11:30:54.415305Z",
   "companies": {
     "mtar-technologies": {
       "source_type": "manual",
@@ -553,6 +553,182 @@
       "deadline": null,
       "jobs": []
     },
+    "lotus-microwave-technologies": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-31",
+      "evidence_url": "https://www.google.com/search?q=%22Lotus+Microwave+Technologies+Pvt+Ltd%22+Hyderabad",
+      "deadline": null,
+      "jobs": []
+    },
+    "ats-india": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-31",
+      "evidence_url": "https://www.google.com/search?q=%22ATS+India+Pvt+Ltd%22+Hyderabad",
+      "deadline": null,
+      "jobs": []
+    },
+    "anjana-engineering-works": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-31",
+      "evidence_url": "https://www.google.com/search?q=%22Anjana+Engineering+Works%22+Hyderabad",
+      "deadline": null,
+      "jobs": []
+    },
+    "dynamake-engineering": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-31",
+      "evidence_url": "https://www.google.com/search?q=%22Dynamake+Engineering%22+Hyderabad",
+      "deadline": null,
+      "jobs": []
+    },
+    "dreamzeal-technologies": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-31",
+      "evidence_url": "https://www.google.com/search?q=%22Dreamzeal+Technologies+Pvt+Ltd%22+Hyderabad",
+      "deadline": null,
+      "jobs": []
+    },
+    "micron-engineering-enterprises": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-31",
+      "evidence_url": "https://www.google.com/search?q=%22Micron+Engineering+Enterprises%22+Patancheru",
+      "deadline": null,
+      "jobs": []
+    },
+    "balaji-precision-engineering": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-31",
+      "evidence_url": "https://www.google.com/search?q=%22Balaji+Precision+Engineering%22+Hyderabad",
+      "deadline": null,
+      "jobs": []
+    },
+    "jm-engineering": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-31",
+      "evidence_url": "https://www.google.com/search?q=%22JM+Engineering%22+Borampet",
+      "deadline": null,
+      "jobs": []
+    },
+    "geometric-precision-manufacturing": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-31",
+      "evidence_url": "https://www.google.com/search?q=%22Geometric+Precision+Manufacturing+Private+Limited%22+Hyderabad",
+      "deadline": null,
+      "jobs": []
+    },
+    "maker-global": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-31",
+      "evidence_url": "https://www.google.com/search?q=%22Maker+Global%22+Hyderabad+3D+printing",
+      "deadline": null,
+      "jobs": []
+    },
+    "exodrone-systems": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-31",
+      "evidence_url": "https://www.google.com/search?q=%22Exodrone+Systems%22+Hyderabad",
+      "deadline": null,
+      "jobs": []
+    },
+    "majik-medical-solutions": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-31",
+      "evidence_url": "https://www.google.com/search?q=%22MAJiK+Medical+Solutions+Pvt+Ltd%22+Patancheru",
+      "deadline": null,
+      "jobs": []
+    },
+    "gate-manufacturing": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-31",
+      "evidence_url": "https://www.google.com/search?q=%22Gate+Manufacturing+Pvt+Ltd%22+Hyderabad",
+      "deadline": null,
+      "jobs": []
+    },
+    "unistring-tech-solutions": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-31",
+      "evidence_url": "https://www.google.com/search?q=%22Unistring+Tech+Solutions+Pvt+Ltd%22+Hyderabad",
+      "deadline": null,
+      "jobs": []
+    },
+    "aseiro-industries": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-31",
+      "evidence_url": "https://www.google.com/search?q=%22Aseiro+Industries+Private+Limited%22+Hyderabad",
+      "deadline": null,
+      "jobs": []
+    },
+    "frizair": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-31",
+      "evidence_url": "https://www.google.com/search?q=%22Frizair+Private+Limited%22+Hyderabad",
+      "deadline": null,
+      "jobs": []
+    },
+    "r-and-d-engineers": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-31",
+      "evidence_url": "https://www.google.com/search?q=%22R+%26+D+Engineers%22+Kukatpally",
+      "deadline": null,
+      "jobs": []
+    },
+    "sttellar-dawanag-automation": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-31",
+      "evidence_url": "https://www.google.com/search?q=%22Sttellar+Dawanag+Automation+Pvt+Ltd%22+Hyderabad",
+      "deadline": null,
+      "jobs": []
+    },
+    "raghu-vamsi-aerospace-group": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-31",
+      "evidence_url": "https://www.google.com/search?q=%22Raghu+Vamsi+Aerospace+Group%22+Hyderabad",
+      "deadline": null,
+      "jobs": []
+    },
+    "san-engineering-locomotive": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-31",
+      "evidence_url": "https://www.google.com/search?q=%22SAN+Engineering+and+Locomotive%22+Patancheru",
+      "deadline": null,
+      "jobs": []
+    },
+    "thermosystems": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-31",
+      "evidence_url": "https://www.google.com/search?q=%22Thermosystems+Private+Limited%22+Hyderabad",
+      "deadline": null,
+      "jobs": []
+    },
+    "lokesh-machines": {
+      "source_type": "manual",
+      "status": "unknown",
+      "checked_at": "2026-12-31",
+      "evidence_url": "https://www.google.com/search?q=%22Lokesh+Machines+Limited%22+Hyderabad",
+      "deadline": null,
+      "jobs": []
+    },
     "medha-servo-drives": {
       "source_type": "manual",
       "status": "unknown",
@@ -804,7 +980,7 @@
     "zenoti": {
       "source_type": "greenhouse",
       "status": "open",
-      "checked_at": "2026-12-29T19:28:50.232055Z",
+      "checked_at": "2026-12-31T11:30:54.415305Z",
       "evidence_url": "https://www.zenoti.com/company/careers",
       "deadline": null,
       "jobs": [
@@ -815,7 +991,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-29T19:28:50.232055Z"
+          "last_seen": "2026-12-31T11:30:54.415305Z"
         },
         {
           "title": "Director -  Product Management (Payments/Fintech)",
@@ -824,7 +1000,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-29T19:28:50.232055Z"
+          "last_seen": "2026-12-31T11:30:54.415305Z"
         },
         {
           "title": "Implementation Consultant",
@@ -833,7 +1009,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-29T19:28:50.232055Z"
+          "last_seen": "2026-12-31T11:30:54.415305Z"
         },
         {
           "title": "IT Engineer",
@@ -842,7 +1018,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-29T19:28:50.232055Z"
+          "last_seen": "2026-12-31T11:30:54.415305Z"
         },
         {
           "title": "Lead - AI Data Intelligence (ETL,Azure, SQL, Python, Spark, Data Lakehouse) 7 - 11 years exp from SaaS companies",
@@ -851,7 +1027,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-29T19:28:50.232055Z"
+          "last_seen": "2026-12-31T11:30:54.415305Z"
         },
         {
           "title": "Lead Engineer - Full Stack (AI)",
@@ -860,7 +1036,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-29T19:28:50.232055Z"
+          "last_seen": "2026-12-31T11:30:54.415305Z"
         },
         {
           "title": "Lead Product Manager (Market + Billing)",
@@ -869,7 +1045,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-29T19:28:50.232055Z"
+          "last_seen": "2026-12-31T11:30:54.415305Z"
         },
         {
           "title": "Lead Product Manager(SaaS + AI)",
@@ -878,7 +1054,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-29T19:28:50.232055Z"
+          "last_seen": "2026-12-31T11:30:54.415305Z"
         },
         {
           "title": "Lead - Product Specialist",
@@ -887,7 +1063,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-29T19:28:50.232055Z"
+          "last_seen": "2026-12-31T11:30:54.415305Z"
         },
         {
           "title": "Lead Reliability Engineer - Network and Security",
@@ -896,7 +1072,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-29T19:28:50.232055Z"
+          "last_seen": "2026-12-31T11:30:54.415305Z"
         },
         {
           "title": "Lead Site Reliability Engineer  -   Platform Engineering / SRE",
@@ -905,7 +1081,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-29T19:28:50.232055Z"
+          "last_seen": "2026-12-31T11:30:54.415305Z"
         },
         {
           "title": "Manager, Product Management (SaaS B2B)",
@@ -914,7 +1090,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-29T19:28:50.232055Z"
+          "last_seen": "2026-12-31T11:30:54.415305Z"
         },
         {
           "title": "Project Manager",
@@ -923,7 +1099,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-29T19:28:50.232055Z"
+          "last_seen": "2026-12-31T11:30:54.415305Z"
         },
         {
           "title": "Sales Operations Analyst",
@@ -932,7 +1108,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-29T19:28:50.232055Z"
+          "last_seen": "2026-12-31T11:30:54.415305Z"
         },
         {
           "title": "Senior Gainsight Administrator",
@@ -941,25 +1117,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-29T19:28:50.232055Z"
-        },
-        {
-          "title": "Senior Implementation Consultant",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/7821167003",
-          "source": "greenhouse",
-          "entry_level": false,
-          "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-29T19:28:50.232055Z"
-        },
-        {
-          "title": "Senior Implementation Consultant",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/7958272003",
-          "source": "greenhouse",
-          "entry_level": false,
-          "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-29T19:28:50.232055Z"
+          "last_seen": "2026-12-31T11:30:54.415305Z"
         },
         {
           "title": "Senior Implementation Consultant",
@@ -968,7 +1126,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-29T19:28:50.232055Z"
+          "last_seen": "2026-12-31T11:30:54.415305Z"
         },
         {
           "title": "Senior Implementation Consultant",
@@ -977,7 +1135,25 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-29T19:28:50.232055Z"
+          "last_seen": "2026-12-31T11:30:54.415305Z"
+        },
+        {
+          "title": "Senior Implementation Consultant",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/7821167003",
+          "source": "greenhouse",
+          "entry_level": false,
+          "first_seen": "2026-12-29T19:28:50.232055Z",
+          "last_seen": "2026-12-31T11:30:54.415305Z"
+        },
+        {
+          "title": "Senior Implementation Consultant",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/7958272003",
+          "source": "greenhouse",
+          "entry_level": false,
+          "first_seen": "2026-12-29T19:28:50.232055Z",
+          "last_seen": "2026-12-31T11:30:54.415305Z"
         },
         {
           "title": "Senior Manager -  Product Management (Payments/Fintech)",
@@ -986,7 +1162,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-29T19:28:50.232055Z"
+          "last_seen": "2026-12-31T11:30:54.415305Z"
         },
         {
           "title": "Senior Manager -  Product Marketing",
@@ -995,7 +1171,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-29T19:28:50.232055Z"
+          "last_seen": "2026-12-31T11:30:54.415305Z"
         },
         {
           "title": "Senior Product Specialist - Customer Onboarding",
@@ -1004,16 +1180,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-29T19:28:50.232055Z"
-        },
-        {
-          "title": "Senior Product Specialist - Implementation/Onboarding",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/7990656003",
-          "source": "greenhouse",
-          "entry_level": false,
-          "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-29T19:28:50.232055Z"
+          "last_seen": "2026-12-31T11:30:54.415305Z"
         },
         {
           "title": "Senior Product Specialist (Implementation) - SaaS",
@@ -1022,7 +1189,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-29T19:28:50.232055Z"
+          "last_seen": "2026-12-31T11:30:54.415305Z"
         },
         {
           "title": "Senior Product Specialist - SaaS Implementation",
@@ -1031,7 +1198,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-29T19:28:50.232055Z"
+          "last_seen": "2026-12-31T11:30:54.415305Z"
         },
         {
           "title": "Senior Product Specialist (SaaS Implementation and Onboarding)",
@@ -1040,7 +1207,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-29T19:28:50.232055Z"
+          "last_seen": "2026-12-31T11:30:54.415305Z"
         },
         {
           "title": "Senior Software Engineer - .NET + AI",
@@ -1049,7 +1216,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-29T19:28:50.232055Z"
+          "last_seen": "2026-12-31T11:30:54.415305Z"
         },
         {
           "title": "Senior Software Engineer - Python, Data Engineering, AI",
@@ -1058,7 +1225,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-29T19:28:50.232055Z"
+          "last_seen": "2026-12-31T11:30:54.415305Z"
         },
         {
           "title": "Technical Project Manager (AI Enabled Initiaives)",
@@ -1067,7 +1234,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-29T19:28:50.232055Z"
+          "last_seen": "2026-12-31T11:30:54.415305Z"
         },
         {
           "title": "Vice President, Product Marketing",
@@ -1076,7 +1243,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-29T19:28:50.232055Z"
+          "last_seen": "2026-12-31T11:30:54.415305Z"
         }
       ]
     },

@@ -1,6 +1,6 @@
 ﻿{% extends "base.html" %}
 {% from "_company_card.html" import company_card %}
-{% from "_icons.html" import location_icon %}
+{% from "_icons.html" import alert_icon, arrow_icon, building_icon, check_icon, location_icon, search_icon %}
 
 {% block title %}Fresher jobs in Hyderabad | BeyondBig{% endblock %}
 
@@ -25,12 +25,16 @@
     <form class="home-search" action="{{ url_for('companies') }}" method="get" role="search">
       <label class="sr-only" for="home-search">Search companies</label>
       <input id="home-search" name="q" type="search" autocomplete="off" placeholder="Company, job, or area">
-      <button type="submit">Search <span aria-hidden="true">></span></button>
+      <button type="submit"><span>Search</span>{{ search_icon() }}</button>
       <div class="suggestions-dropdown" aria-live="polite"></div>
     </form>
     <p>Find companies, new jobs, and links to apply on company websites.</p>
+    <p class="hero-directory-count">
+      {{ building_icon() }}
+      <strong>{{ total_company_count }}</strong> companies in the directory
+    </p>
     <div class="hero-actions">
-      <a class="button button-light" href="{{ url_for('companies', status='open') }}">View open jobs <span aria-hidden="true">></span></a>
+      <a class="button button-light" href="{{ url_for('companies', status='open') }}">View open jobs {{ arrow_icon() }}</a>
       <a class="text-link" href="#explore">Browse companies</a>
     </div>
   </div>
@@ -56,15 +60,15 @@
 
 <section class="trust-strip" aria-label="How job information is shown">
   <div class="trust-item">
-    <span class="trust-icon" aria-hidden="true">></span>
+    <span class="trust-icon" aria-hidden="true">{{ arrow_icon() }}</span>
     <span><strong>Company job links</strong><small>Apply on the company website</small></span>
   </div>
   <div class="trust-item">
-    <span class="trust-icon" aria-hidden="true">OK</span>
+    <span class="trust-icon" aria-hidden="true">{{ check_icon() }}</span>
     <span><strong>Clear job status</strong><small>Unconfirmed jobs say Not confirmed</small></span>
   </div>
   <div class="trust-item">
-    <span class="trust-icon trust-days" aria-hidden="true">{{ "OK" if monitor_status.active else "!" }}</span>
+    <span class="trust-icon trust-days" aria-hidden="true">{{ check_icon() if monitor_status.active else alert_icon() }}</span>
     <span>
       <strong>{{ "Live checks active" if monitor_status.active else "Live checks need attention" }}</strong>
       <small>
@@ -95,7 +99,7 @@
       <h2 id="live-hiring-title">Companies hiring now ({{ active_hiring_companies|length }})</h2>
       <p>Companies with open jobs in Hyderabad. Jobs may need experience or may be open to freshers.</p>
     </div>
-    <a class="section-link" href="{{ url_for('companies', status='open') }}">View open companies <span aria-hidden="true">></span></a>
+    <a class="section-link" href="{{ url_for('companies', status='open') }}">View open companies {{ arrow_icon() }}</a>
   </div>
   {% if monitor_status.active and active_hiring_companies %}
   <div class="role-grid live-hiring-grid">
@@ -120,7 +124,7 @@
         <p><strong>Last checked:</strong> {{ company.hiring_checked_at | ist }}</p>
       </div>
       <div class="role-card-actions">
-        <a class="role-apply-link" href="{{ company.careers_url }}" target="_blank" rel="noopener noreferrer">Company jobs <span aria-hidden="true">></span></a>
+        <a class="role-apply-link" href="{{ company.careers_url }}" target="_blank" rel="noopener noreferrer">Company jobs {{ arrow_icon() }}</a>
         <a class="role-detail-link" href="{{ url_for('company_detail', slug=company.slug) }}">See all jobs</a>
       </div>
     </article>
@@ -128,12 +132,12 @@
   </div>
   {% elif monitor_status.active %}
   <div class="role-empty">
-    <span aria-hidden="true">*</span>
+    <span aria-hidden="true">{{ building_icon() }}</span>
     <div><strong>No open Hyderabad jobs were found in the latest checks.</strong><p>The monitored feeds were checked {{ monitor_status.last_run | ist }}.</p></div>
   </div>
   {% else %}
   <div class="role-empty">
-    <span aria-hidden="true">!</span>
+    <span aria-hidden="true">{{ alert_icon() }}</span>
     <div><strong>Current hiring data is not available.</strong><p>We do not show old listings as open. Check again after the next successful feed update.</p></div>
   </div>
   {% endif %}
@@ -151,7 +155,7 @@
       <h2 id="role-radar-title">Companies hiring freshers</h2>
       <p>Only companies with a checked job for freshers appear here. The section above also includes jobs that need experience.</p>
     </div>
-    <a class="section-link" href="{{ url_for('companies', status='open', hires='freshers') }}">See all {{ fresher_company_count }} {{ "company" if fresher_company_count == 1 else "companies" }} <span aria-hidden="true">></span></a>
+    <a class="section-link" href="{{ url_for('companies', status='open', hires='freshers') }}">See all {{ fresher_company_count }} {{ "company" if fresher_company_count == 1 else "companies" }} {{ arrow_icon() }}</a>
   </div>
   {% if freshers_roles %}
   <div class="role-grid">
@@ -170,7 +174,7 @@
       {% endif %}
       <p class="checked-detail">Last checked: {{ (company.checked_at or company.checked_on) | ist }}</p>
       <div class="role-card-actions">
-        <a class="role-apply-link" href="{{ company.careers_url }}" target="_blank" rel="noopener noreferrer">View job <span aria-hidden="true">></span></a>
+        <a class="role-apply-link" href="{{ company.careers_url }}" target="_blank" rel="noopener noreferrer">View job {{ arrow_icon() }}</a>
         <a class="role-detail-link" href="{{ url_for('company_detail', slug=company.slug) }}">Company page</a>
       </div>
     </article>
@@ -178,7 +182,7 @@
   </div>
   {% else %}
   <div class="role-empty">
-    <span aria-hidden="true">*</span>
+    <span aria-hidden="true">{{ building_icon() }}</span>
     <div><strong>No jobs for freshers are confirmed right now.</strong><p>We list only jobs we have checked. Check the company list again later.</p></div>
   </div>
   {% endif %}
@@ -191,7 +195,7 @@
       <p class="eyebrow">Apply safely</p>
       <h2 id="freshers-quickstart-title">Before you apply</h2>
     </div>
-    <a href="{{ url_for('about') }}">How we check jobs <span aria-hidden="true">></span></a>
+    <a href="{{ url_for('about') }}">How we check jobs {{ arrow_icon() }}</a>
   </div>
   <div class="quickstart-grid">
     <article><span>01</span><h3>Check the job details</h3><p>Check the location, degree, branch, experience, and deadline on the company website.</p></article>
@@ -241,7 +245,7 @@
       <p class="empty-state">No companies are listed for this field yet.</p>
     {% endfor %}
   </div>
-  <a class="browse-all-link" href="{{ url_for('companies', track=track) }}">See all {{ company_count }} {{ track|upper }} companies <span aria-hidden="true">></span></a>
+  <a class="browse-all-link" href="{{ url_for('companies', track=track) }}">See all {{ company_count }} {{ track|upper }} companies {{ arrow_icon() }}</a>
 </section>
 
 <section class="area-section">
@@ -259,7 +263,7 @@
 </section>
 
 <section class="safety-note">
-  <span class="safety-icon" aria-hidden="true">!</span>
+  <span class="safety-icon" aria-hidden="true">{{ alert_icon() }}</span>
   <div>
     <strong>Stay safe</strong>
     <p>Never pay to apply, register, train, or get a job. Apply on the company website and check every offer with the company.</p>

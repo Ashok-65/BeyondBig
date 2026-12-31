@@ -189,7 +189,7 @@ def test_company_directory_table_and_page_size(client):
     response = client.get("/companies?view=table&page_size=50")
     assert response.status_code == 200
     assert response.data.count(b'class="directory-row"') == 50
-    assert b"Showing <strong>1-50</strong> of <strong>251</strong>" in response.data
+    assert b"Showing <strong>1-50</strong> of <strong>273</strong>" in response.data
     assert b"page_size=50" in response.data
     assert b"company_group=" in response.data
     assert b'Area</th>' in response.data
@@ -208,8 +208,8 @@ def test_advanced_filters_are_collapsed_until_needed(client):
 def test_company_directory_all_page_size_and_invalid_view(client):
     response = client.get("/companies?view=invalid&page_size=all")
     assert response.status_code == 200
-    assert response.data.count(b'class="company-card"') == 251
-    assert b"Showing <strong>1-251</strong> of <strong>251</strong>" in response.data
+    assert response.data.count(b'class="company-card"') == 273
+    assert b"Showing <strong>1-273</strong> of <strong>273</strong>" in response.data
 
 
 def test_about_route(client):
@@ -240,7 +240,23 @@ def test_buy_me_a_coffee_link_requires_a_valid_profile_url(client, monkeypatch):
 
     monkeypatch.setitem(app.config, "BUY_ME_A_COFFEE_URL", "javascript:alert(1)")
     response = client.get("/")
-    assert b"Buy me a coffee" not in response.data
+    assert b'href="https://rzp.io/l/your-payment-link"' in response.data
+    assert b"Buy me a coffee" in response.data
+    assert b'href="javascript:alert(1)"' not in response.data
+
+
+def test_payment_link_accepts_a_secure_https_gateway(client, monkeypatch):
+    monkeypatch.setitem(app.config, "PAYMENT_LINK", "https://rzp.io/l/example")
+    response = client.get("/")
+    assert b'href="https://rzp.io/l/example"' in response.data
+    assert b"UPI, cards, wallets &amp; more" in response.data
+
+
+def test_support_button_is_visible_with_the_placeholder(client, monkeypatch):
+    monkeypatch.setitem(app.config, "PAYMENT_LINK", "https://rzp.io/l/your-payment-link")
+    response = client.get("/")
+    assert b'href="https://rzp.io/l/your-payment-link"' in response.data
+    assert b"Buy me a coffee" in response.data
 
 
 def test_company_detail_and_saved_routes(client):
@@ -412,12 +428,12 @@ def test_fresher_status_expires_after_application_deadline():
 
 
 def test_directory_entries_have_source_and_conservative_hiring_status():
-    assert len(load_companies()) == 251
+    assert len(load_companies()) == 273
     companies = load_companies(include_hidden=True)
-    assert len(companies) == 251
+    assert len(companies) == 273
     assert all(company["careers_url"].startswith("https://") for company in companies)
     assert all(company["evidence_url"].startswith("https://") for company in companies)
-    assert all(company["checked_on"] in {"2026-12-27", "2026-12-28", "2026-12-29", ""} for company in companies)
+    assert all(company["checked_on"] in {"2026-12-27", "2026-12-28", "2026-12-29", "2026-12-31", ""} for company in companies)
     assert all(
         not company["fresher_role"] or company["fresher_evidence_url"].startswith("https://")
         for company in companies
@@ -481,12 +497,12 @@ def test_candidate_directory_is_public_without_claiming_verified_hiring():
         response = public_client.get("/api/companies")
         assert response.status_code == 200
         payload = response.get_json()
-        assert len(payload) == 251
+        assert len(payload) == 273
         amplelogic = next(item for item in payload if item["slug"] == "amplelogic")
         assert amplelogic["hiring_status"] == "unknown"
         assert amplelogic["fresher_status"] == "unknown"
         assert b"A company listing does not mean it is hiring" in public_client.get("/").data
-        assert b"251" in public_client.get("/").data
+        assert b"273" in public_client.get("/").data
 
 
 def test_candidate_company_detail_is_public_with_unconfirmed_status():

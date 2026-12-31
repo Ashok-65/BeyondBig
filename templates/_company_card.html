@@ -6,7 +6,7 @@
 {%- endmacro %}
 
 {% macro company_card(company) -%}
-{% from "_icons.html" import location_icon %}
+{% from "_icons.html" import arrow_icon, location_icon, minus_icon, plus_icon %}
 <article class="company-card">
   <div class="card-heading">
     <span class="company-avatar {{ company.track }}" aria-hidden="true">{{ (company.name or '?')[:1] }}</span>
@@ -15,7 +15,7 @@
       <h3><a href="{{ url_for('company_detail', slug=company.slug) }}">{{ company.name or 'Unknown company' }}</a></h3>
     </div>
     <button class="card-expand" type="button" data-card-expand data-company-name="{{ company.name }}" aria-expanded="false" aria-controls="company-extra-{{ company.slug }}" aria-label="Show details for {{ company.name }}">
-      <span class="card-expand-label">More</span><span class="card-expand-icon" aria-hidden="true">+</span>
+      <span class="card-expand-label">More</span><span class="card-expand-icon" aria-hidden="true">{{ plus_icon() }}</span>
     </button>
   </div>
   <div class="card-meta">
@@ -48,13 +48,13 @@
         <a class="card-source-link" href="{{ company.evidence_url }}" target="_blank" rel="noopener noreferrer">Source</a>
       {% endif %}
       <a class="careers-link" data-company-name="{{ company.name }}" href="{{ company.careers_url }}" target="_blank" rel="noopener noreferrer">
-        {% if company.fresher_status == "open" and company.fresher_role %}Job for freshers{% else %}Company jobs{% endif %} <span aria-hidden="true">></span>
+        {% if company.fresher_status == "open" and company.fresher_role %}Job for freshers{% else %}Company jobs{% endif %} {{ arrow_icon() }}
       </a>
     </div>
   </div>
   <div class="card-expanded-details" id="company-extra-{{ company.slug }}" hidden>
     <p>Last checked: {{ (company.checked_at or company.checked_on) | ist }}</p>
-    <a class="card-detail-link" href="{{ url_for('company_detail', slug=company.slug) }}">Details <span aria-hidden="true">></span></a>
+    <a class="card-detail-link" href="{{ url_for('company_detail', slug=company.slug) }}">Details {{ arrow_icon() }}</a>
   </div>
 </article>
 {%- endmacro %}
