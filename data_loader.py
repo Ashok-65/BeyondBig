@@ -8,6 +8,7 @@ from zoneinfo import ZoneInfo
 
 DATA_FILE = Path(__file__).resolve().parent / "data" / "companies.csv"
 JOBS_FILE = Path(__file__).resolve().parent / "data" / "jobs.json"
+DISCOVERED_FILE = Path(__file__).resolve().parent / "data" / "discovered_jobs.json"
 AUTOMATIC_STATUS_MAX_AGE_HOURS = 48
 MONITOR_HEALTH_MAX_AGE_HOURS = 36
 MANUAL_STATUS_MAX_AGE_DAYS = 14
@@ -149,6 +150,8 @@ def load_companies(include_hidden=False):
 
     jobs_document = _read_jobs_document(JOBS_FILE)
     monitored_companies = jobs_document["companies"]
+    discovered_document = _read_jobs_document(DISCOVERED_FILE)
+    discovered_companies = discovered_document["companies"]
     with DATA_FILE.open("r", encoding="utf-8-sig", newline="") as handle:
         companies = [
             dict(row) for row in csv.DictReader(handle)
@@ -200,6 +203,24 @@ def load_companies(include_hidden=False):
                 company["hiring_status"] = UNKNOWN_STATUS
                 company["jobs_current"] = False
             company["jobs"] = jobs if company["jobs_current"] else []
+        discovered = discovered_companies.get(company.get("slug"))
+        if (
+            not company["jobs_current"]
+            and isinstance(discovered, dict)
+            and isinstance(discovered.get("open_jobs"), list)
+        ):
+            jobs = discovered["open_jobs"]
+            local_jobs = [
+                job for job in jobs
+                if isinstance(job, dict) and job.get("location") == "Hyderabad/Secunderabad"
+            ]
+            if local_jobs:
+                company["hiring_source_type"] = "discovered"
+                company["hiring_checked_at"] = discovered.get("checked_at") or ""
+                company["hiring_status"] = "open"
+                company["jobs_current"] = True
+                company["jobs"] = local_jobs
+                company["hiring_status"] = get_status(company, "hiring")
         if not company.get("slug"):
             company["slug"] = re.sub(r"[^a-z0-9]+", "-", company["name"].lower()).strip("-")
         company.setdefault("website", "")
@@ -266,7 +287,7 @@ def get_status(company, kind="fresher", today=None):
     source_type_key = "hiring_source_type" if kind == "hiring" else "source_type"
     source_type = (company.get(source_type_key) or company.get("source_type") or "greenhouse").strip().lower()
     age = now - checked
-    if source_type in {"greenhouse", "lever"}:
+    if source_type in {"greenhouse", "lever", "discovered"}:
         if age > timedelta(hours=AUTOMATIC_STATUS_MAX_AGE_HOURS):
             return "unknown"
     else:
