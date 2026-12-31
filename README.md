@@ -38,7 +38,7 @@ $env:PAYMENT_LINK = "https://rzp.io/l/your-payment-link"
 python -m flask --app app run --host 127.0.0.1 --port 5000
 ```
 
-`PAYMENT_LINK` is preferred. If it is empty, `BUY_ME_A_COFFEE_URL` can be set to a public profile URL such as `https://www.buymeacoffee.com/yourusername`; that fallback is validated as a Buy Me a Coffee profile. When no `PAYMENT_LINK` is set, the footer shows a discoverable placeholder link (`https://rzp.io/l/your-payment-link`) so the button remains visible during setup. Replace it with your real payment link before publishing. Copy `.env.example` as a reference for the variable names; Flask reads these variables from the process environment.
+`PAYMENT_LINK` is preferred. If it is empty, `BUY_ME_A_COFFEE_URL` can be set to a public profile URL such as `https://www.buymeacoffee.com/yourusername`; that fallback is validated as a Buy Me a Coffee profile. When no `PAYMENT_LINK` is set, the support button opens a setup modal instead of sending users to a dead placeholder. Replace the placeholder with your real public payment URL before publishing. Secret API keys/passwords are not required by this site. Copy `.env.example` as a reference for the variable names; Flask reads these variables from the process environment.
 
 ## Tests and checks
 

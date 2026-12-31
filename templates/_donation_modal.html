@@ -1,0 +1,26 @@
+<dialog class="donation-dialog" data-donation-dialog aria-labelledby="donation-title">
+  <div class="donation-dialog-inner">
+    <button class="donation-close" type="button" data-donation-close aria-label="Close support dialog">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <div class="donation-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" focusable="false"><path d="M4 8h13v7a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8Zm13 2h1.5a2.5 2.5 0 0 1 0 5H17m-9-12v2m4-2v2"/></svg>
+    </div>
+    <p class="eyebrow">Support BeyondBig</p>
+    <h2 id="donation-title">Keep Hyderabad job search free</h2>
+    <p>Your support helps maintain company data, official job links, and live hiring checks for freshers.</p>
+    <div class="donation-modes" aria-label="Supported payment modes">
+      <span>UPI</span><span>Cards</span><span>Net Banking</span><span>Wallets</span>
+    </div>
+    {% if payment_link == "https://rzp.io/l/your-payment-link" %}
+    <div class="donation-setup" role="status">
+      <strong>Payment setup required</strong>
+      <p>The real payment URL has not been added yet. Paste your public Razorpay/Cashfree/Buy Me a Coffee/UPI payment URL in `PAYMENT_LINK` and restart Flask.</p>
+    </div>
+    <button class="donation-continue" type="button" disabled>Continue to secure payment</button>
+    {% else %}
+    <a class="donation-continue" href="{{ payment_link }}" target="_blank" rel="noopener noreferrer">Continue to secure payment</a>
+    {% endif %}
+    <small class="donation-security">You will complete payment on the provider's secure page.</small>
+  </div>
+</dialog>

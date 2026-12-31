@@ -13,6 +13,19 @@
   window.addEventListener("load", () => window.setTimeout(hidePreloader, 180), { once: true });
   window.setTimeout(hidePreloader, 3000);
 
+  const donationDialog = document.querySelector("[data-donation-dialog]");
+  if (donationDialog) {
+    document.addEventListener("click", (event) => {
+      if (event.target.closest("[data-donation-trigger]")) {
+        donationDialog.showModal();
+        return;
+      }
+      if (event.target.closest("[data-donation-close]") || event.target === donationDialog) {
+        donationDialog.close();
+      }
+    });
+  }
+
   const savedKey = "beyondbig-saved";
   const recentKey = "beyondbig-recent-searches";
   const applicationKey = "beyondbig-applications";

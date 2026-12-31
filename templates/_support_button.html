@@ -1,12 +1,12 @@
 {% macro support_button(payment_link, variant="footer") -%}
 {% if payment_link %}
-<a class="{{ 'header-coffee' if variant == 'header' else 'footer-coffee' }}" href="{{ payment_link }}" target="_blank" rel="noopener noreferrer" aria-label="Support BeyondBig with a secure payment">
+<button class="{{ 'header-coffee' if variant == 'header' else 'footer-coffee' }}" type="button" data-donation-trigger aria-label="Support BeyondBig with a secure payment">
   <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h13v7a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8Zm13 2h1.5a2.5 2.5 0 0 1 0 5H17m-9-12v2m4-2v2"/></svg>
   {% if variant == "header" %}
   <span><strong>Support</strong><small>Buy me a coffee</small></span>
   {% else %}
   <span><strong>Buy me a coffee</strong><small>UPI, cards, wallets &amp; more</small></span>
   {% endif %}
-</a>
+</button>
 {% endif %}
 {%- endmacro %}
