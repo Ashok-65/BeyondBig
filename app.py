@@ -67,8 +67,17 @@ def support_links():
         "directory_count": get_company_count(load_companies()),
         "upi_id": upi_id,
         "upi_payee_name": upi_payee_name,
-      "canonical_url": canonical_url,
-      "seo_robots": seo_robots,
+    }
+
+
+@app.context_processor
+def seo_metadata():
+    path = request.path or "/"
+    canonical_url = request.url_root.rstrip("/") + path
+    seo_robots = "noindex, nofollow" if path == "/saved" else "index, follow"
+    return {
+        "canonical_url": canonical_url,
+        "seo_robots": seo_robots,
     }
 
 
@@ -346,8 +355,6 @@ def hiring_status_api(slug):
         "checked_at": company.get("hiring_checked_at") or company.get("checked_at") or company.get("checked_on") or None,
         "source_type": company.get("hiring_source_type") or "manual",
     })
-  canonical_url = request.url_root.rstrip("/") + request.path
-seo_robots = "noindex, nofollow" if request.endpoint in {"saved", "health", "companies_api", "hiring_status_api", "not_found", "server_error"} else "index, follow"
 
 
 @app.errorhandler(404)

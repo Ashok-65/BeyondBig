@@ -1,4 +1,4 @@
-from scripts.job_discovery import dom_jobs, jsonld_jobs, normalize_job, parse_location
+from scripts.job_discovery import dom_jobs, jsonld_jobs, normalize_job, parse_location, sitemap_jobs
 
 
 def test_jsonld_jobposting_is_extracted():
@@ -56,3 +56,35 @@ def test_dom_jobs_extracts_visible_job_link_and_nearby_location():
         "source": "browser_dom",
         "entry_level": False,
     }]
+
+
+def test_sitemap_jobs_reads_job_url_and_json_ld():
+    class Response:
+        status_code = 200
+        url = ""
+        text = ""
+
+    class Session:
+        def get(self, url, **_kwargs):
+            response = Response()
+            response.url = url
+            if url.endswith("/robots.txt"):
+                response.text = "Sitemap: https://example.com/sitemap.xml"
+            elif url.endswith("/sitemap.xml"):
+                response.text = (
+                    '<urlset><url><loc>https://example.com/jobs/1</loc></url></urlset>'
+                )
+            else:
+                response.text = (
+                    '<script type="application/ld+json">'
+                    '{"@type":"JobPosting","title":"Engineer",'
+                    '"jobLocation":{"addressLocality":"Hyderabad"},'
+                    '"url":"https://example.com/jobs/1"}'
+                    '</script>'
+                )
+            return response
+
+    jobs = sitemap_jobs("https://example.com/careers", session=Session(), limit=5)
+
+    assert jobs[0]["title"] == "Engineer"
+    assert jobs[0]["location"] == "Hyderabad/Secunderabad"

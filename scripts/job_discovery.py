@@ -2,6 +2,7 @@ import csv
 import json
 import re
 import sys
+import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from pathlib import Path
@@ -277,6 +278,80 @@ def ats_jobs(url, session=None):
     return []
 
 
+def sitemap_jobs(url, session=None, limit=50):
+    client = session or requests
+    parsed = urlparse(url)
+    origin = f"{parsed.scheme}://{parsed.netloc}"
+    sitemap_urls = set()
+    try:
+        robots = client.get(
+            f"{origin}/robots.txt",
+            timeout=8,
+            headers={"User-Agent": USER_AGENT},
+        )
+        if robots.status_code < 400:
+            sitemap_urls.update(
+                line.split(":", 1)[1].strip()
+                for line in robots.text.splitlines()
+                if line.lower().startswith("sitemap:")
+            )
+    except requests.RequestException:
+        pass
+    sitemap_urls.update(
+        f"{origin}{path}" for path in (
+            "/sitemap.xml",
+            "/sitemap_index.xml",
+            "/jobs-sitemap.xml",
+            "/careers-sitemap.xml",
+        )
+    )
+    job_urls = set()
+    visited_sitemaps = set()
+    queue = list(sitemap_urls)
+    while queue and len(visited_sitemaps) < 20:
+        sitemap_url = queue.pop(0)
+        if sitemap_url in visited_sitemaps:
+            continue
+        visited_sitemaps.add(sitemap_url)
+        try:
+            response = client.get(
+                sitemap_url,
+                timeout=8,
+                headers={"User-Agent": USER_AGENT, "Accept": "application/xml,text/xml,*/*"},
+            )
+            if response.status_code >= 400:
+                continue
+            root = ET.fromstring(response.text)
+        except (requests.RequestException, ET.ParseError):
+            continue
+        for element in root.iter():
+            if element.tag.lower().endswith("loc") and element.text:
+                loc = element.text.strip()
+                if JOB_LINK_RE.search(loc):
+                    job_urls.add(loc)
+                elif loc.lower().endswith((".xml", ".xml.gz")):
+                    queue.append(loc)
+    jobs = []
+    seen = set()
+    for job_url in list(job_urls)[:limit]:
+        try:
+            response = client.get(
+                job_url,
+                timeout=8,
+                headers={"User-Agent": USER_AGENT, "Accept": "text/html,*/*;q=0.8"},
+            )
+            if response.status_code >= 400:
+                continue
+            for job in jsonld_jobs(response.text, response.url):
+                apply_url = job["apply_url"]
+                if apply_url not in seen:
+                    seen.add(apply_url)
+                    jobs.append(job)
+        except requests.RequestException:
+            continue
+    return jobs
+
+
 def browser_jobs(url, browser):
     context = browser.new_context(
         user_agent=USER_AGENT,
@@ -348,6 +423,10 @@ def discover_company(slug, url, session=None, browser=None):
         ats = ats_jobs(url, session=client)
         if ats:
             result.update(method="ats_api", open_jobs=ats)
+            return result
+        sitemap = sitemap_jobs(url, session=client)
+        if sitemap:
+            result.update(method="sitemap", open_jobs=sitemap)
             return result
         if browser:
             browser_result = browser_jobs(url, browser)
