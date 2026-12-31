@@ -170,6 +170,75 @@ a { color: var(--terracotta-dark); }
   box-shadow: 0 28px 80px rgba(0, 0, 0, 0.28);
 }
 
+.mobile-view-popup {
+  position: fixed;
+  right: 14px;
+  bottom: 14px;
+  z-index: 1000;
+  width: min(310px, calc(100% - 28px));
+  padding: 15px 46px 15px 17px;
+  border: 1px solid rgba(168, 78, 47, 0.18);
+  border-radius: 16px;
+  background: var(--paper);
+  color: var(--text);
+  box-shadow: 0 14px 38px rgba(40, 37, 32, 0.22);
+  animation: mobile-view-popup-in 220ms ease-out;
+}
+
+.mobile-view-popup[hidden] {
+  display: none;
+}
+
+.mobile-view-popup strong {
+  display: block;
+  margin-bottom: 3px;
+  color: var(--terracotta-dark);
+  font-size: 14px;
+}
+
+.mobile-view-popup p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.mobile-view-popup-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--clay);
+  color: var(--terracotta-dark);
+  cursor: pointer;
+}
+
+.mobile-view-popup-close svg {
+  width: 17px;
+  height: 17px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-width: 2;
+}
+
+@keyframes mobile-view-popup-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 .donation-dialog-inner {
   background:
     radial-gradient(circle at 15% 8%, rgba(244, 196, 125, 0.22), transparent 110px),

@@ -13,6 +13,37 @@
   window.addEventListener("load", () => window.setTimeout(hidePreloader, 180), { once: true });
   window.setTimeout(hidePreloader, 3000);
 
+  const mobileViewPopup = document.querySelector("[data-mobile-view-popup]");
+  if (mobileViewPopup) {
+    const mobileViewMedia = window.matchMedia("(pointer: coarse) and (max-width: 760px)");
+    const popupSessionKey = "beyondbig-mobile-view-popup-seen";
+    let popupTimer;
+    const closeMobileViewPopup = () => {
+      window.clearTimeout(popupTimer);
+      mobileViewPopup.hidden = true;
+      try {
+        sessionStorage.setItem(popupSessionKey, "1");
+      } catch (_) {
+        // The popup still closes when session storage is unavailable.
+      }
+    };
+
+    let popupSeen = false;
+    try {
+      popupSeen = sessionStorage.getItem(popupSessionKey) === "1";
+    } catch (_) {
+      popupSeen = false;
+    }
+
+    if (mobileViewMedia.matches && !popupSeen) {
+      window.setTimeout(() => {
+        mobileViewPopup.hidden = false;
+        popupTimer = window.setTimeout(closeMobileViewPopup, 8000);
+      }, 500);
+      mobileViewPopup.querySelector("[data-mobile-view-popup-close]").addEventListener("click", closeMobileViewPopup);
+    }
+  }
+
   const donationDialog = document.querySelector("[data-donation-dialog]");
   if (donationDialog) {
     const upiQr = donationDialog.querySelector("[data-upi-qr]");
