@@ -15,6 +15,17 @@
 
   const donationDialog = document.querySelector("[data-donation-dialog]");
   if (donationDialog) {
+    const upiQr = donationDialog.querySelector("[data-upi-qr]");
+    if (upiQr && window.QRCode) {
+      new window.QRCode(upiQr, {
+        text: upiQr.dataset.upiUri,
+        width: 146,
+        height: 146,
+        colorDark: "#282520",
+        colorLight: "#ffffff",
+        correctLevel: window.QRCode.CorrectLevel.M,
+      });
+    }
     document.addEventListener("click", (event) => {
       if (event.target.closest("[data-donation-trigger]")) {
         donationDialog.showModal();
@@ -22,6 +33,15 @@
       }
       if (event.target.closest("[data-donation-close]") || event.target === donationDialog) {
         donationDialog.close();
+      }
+      const copyUpi = event.target.closest("[data-copy-upi]");
+      if (copyUpi) {
+        const feedback = donationDialog.querySelector("[data-upi-copy-feedback]");
+        navigator.clipboard.writeText(copyUpi.dataset.copyUpi).then(() => {
+          feedback.textContent = "UPI ID copied.";
+        }).catch(() => {
+          feedback.textContent = "Could not copy. Select the UPI ID manually.";
+        });
       }
     });
   }

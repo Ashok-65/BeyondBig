@@ -1,6 +1,7 @@
 from flask import Flask, render_template, request, jsonify
 import math
 import os
+import re
 from datetime import datetime
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -23,6 +24,8 @@ app.config["PAYMENT_LINK"] = os.environ.get(
     "PAYMENT_LINK",
     DEFAULT_PAYMENT_LINK,
 )
+app.config["UPI_ID"] = os.environ.get("UPI_ID", "")
+app.config["UPI_PAYEE_NAME"] = os.environ.get("UPI_PAYEE_NAME", "Ashok")
 
 
 @app.context_processor
@@ -54,10 +57,16 @@ def support_links():
     payment_link = payment_url or buy_me_a_coffee_url
     if payment_url == DEFAULT_PAYMENT_LINK and buy_me_a_coffee_url:
         payment_link = buy_me_a_coffee_url
+    upi_id = str(app.config.get("UPI_ID", "")).strip()
+    if not re.fullmatch(r"[A-Za-z0-9._-]+@[A-Za-z0-9.-]+", upi_id):
+        upi_id = ""
+    upi_payee_name = str(app.config.get("UPI_PAYEE_NAME", "Ashok")).strip() or "Ashok"
     return {
         "buy_me_a_coffee_url": buy_me_a_coffee_url,
         "payment_link": payment_link,
         "directory_count": get_company_count(load_companies()),
+        "upi_id": upi_id,
+        "upi_payee_name": upi_payee_name,
     }
 
 

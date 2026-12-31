@@ -40,6 +40,8 @@ python -m flask --app app run --host 127.0.0.1 --port 5000
 
 `PAYMENT_LINK` is preferred. If it is empty, `BUY_ME_A_COFFEE_URL` can be set to a public profile URL such as `https://www.buymeacoffee.com/yourusername`; that fallback is validated as a Buy Me a Coffee profile. When no `PAYMENT_LINK` is set, the support button opens a setup modal instead of sending users to a dead placeholder. Replace the placeholder with your real public payment URL before publishing. Secret API keys/passwords are not required by this site. Copy `.env.example` as a reference for the variable names; Flask reads these variables from the process environment.
 
+For direct UPI, set `UPI_ID` to your verified public UPI ID (for example `yourname@okaxis`) and optional `UPI_PAYEE_NAME`. The donation modal generates the QR and mobile UPI intent automatically. Direct UPI is UPI-only; cards/net banking/wallets require Razorpay/Cashfree.
+
 ## Tests and checks
 
 ```powershell

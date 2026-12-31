@@ -12,6 +12,24 @@
     <div class="donation-modes" aria-label="Supported payment modes">
       <span>UPI</span><span>Cards</span><span>Net Banking</span><span>Wallets</span>
     </div>
+    {% if upi_id %}
+    <div class="upi-payment">
+      <div class="upi-qr" data-upi-qr data-upi-uri="upi://pay?pa={{ upi_id }}&pn={{ upi_payee_name|urlencode }}&cu=INR" aria-label="QR code for UPI payment"></div>
+      <div class="upi-details">
+        <span>UPI ID</span>
+        <strong>{{ upi_id }}</strong>
+        <button type="button" data-copy-upi="{{ upi_id }}">Copy UPI ID</button>
+        <small data-upi-copy-feedback aria-live="polite"></small>
+      </div>
+    </div>
+    <a class="donation-continue donation-upi" href="upi://pay?pa={{ upi_id }}&pn={{ upi_payee_name|urlencode }}&cu=INR">Pay with UPI app</a>
+    {% else %}
+    <div class="donation-setup" role="status">
+      <strong>Direct UPI setup required</strong>
+      <p>Add your verified public UPI ID to `UPI_ID` and optional payee name to `UPI_PAYEE_NAME`. The QR and UPI app button will then become live.</p>
+    </div>
+    <button class="donation-continue" type="button" disabled>Pay with UPI app</button>
+    {% endif %}
     {% if payment_link == "https://rzp.io/l/your-payment-link" %}
     <div class="donation-setup" role="status">
       <strong>Payment setup required</strong>
@@ -21,6 +39,6 @@
     {% else %}
     <a class="donation-continue" href="{{ payment_link }}" target="_blank" rel="noopener noreferrer">Continue to secure payment</a>
     {% endif %}
-    <small class="donation-security">You will complete payment on the provider's secure page.</small>
+    <small class="donation-security">Direct UPI opens your installed UPI app. Other providers open their secure payment page.</small>
   </div>
 </dialog>
