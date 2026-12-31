@@ -8,7 +8,7 @@
   <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='brand-mark.svg') }}?v=4">
   <title>{% block title %}BeyondBig{% endblock %}</title>
   <script src="{{ url_for('static', filename='theme.js') }}?v=1"></script>
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=53">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=54">
 </head>
 <body data-page="{{ request.endpoint or 'page' }}">
   {% include "_preloader.html" %}
@@ -98,7 +98,7 @@
   </nav>
   <script src="https://cdn.jsdelivr.net/npm/fuse.js@7.0.0/dist/fuse.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
-  <script src="{{ url_for('static', filename='app.js') }}?v=17"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=18"></script>
   <noscript><style>.site-preloader{display:none!important}</style></noscript>
 </body>
 </html>

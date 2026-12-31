@@ -266,8 +266,11 @@ def test_direct_upi_id_generates_qr_and_app_link(client, monkeypatch):
     monkeypatch.setitem(app.config, "UPI_PAYEE_NAME", "BeyondBig")
     response = client.get("/")
     assert b'data-upi-uri="upi://pay?pa=beyongbig@axl&pn=BeyondBig&cu=INR"' in response.data
-    assert b"Pay with UPI app" in response.data
+    assert b"Buy me a coffee with UPI" in response.data
     assert b"beyongbig@axl" in response.data
+    assert b"Fuel the BeyondBig build" in response.data
+    assert b"Buy me a coffee with UPI" in response.data
+    assert b"I\xe2\x80\x99m buying the coffee" in response.data
 
 
 def test_company_detail_and_saved_routes(client):

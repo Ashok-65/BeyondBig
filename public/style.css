@@ -170,6 +170,12 @@ a { color: var(--terracotta-dark); }
   box-shadow: 0 28px 80px rgba(0, 0, 0, 0.28);
 }
 
+.donation-dialog-inner {
+  background:
+    radial-gradient(circle at 15% 8%, rgba(244, 196, 125, 0.22), transparent 110px),
+    radial-gradient(circle at 92% 92%, rgba(168, 78, 47, 0.09), transparent 130px);
+}
+
 .donation-dialog::backdrop {
   background: rgba(10, 20, 26, 0.72);
   backdrop-filter: blur(8px);
@@ -231,6 +237,37 @@ a { color: var(--terracotta-dark); }
   margin: 8px 0 12px;
   font-size: clamp(28px, 5vw, 38px);
   line-height: 1.05;
+}
+
+.coffee-joke {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 18px auto 22px;
+  padding: 12px 14px;
+  border: 1px dashed #d7ad75;
+  border-radius: 16px;
+  background: #fff8e9;
+  color: #583b1d;
+  text-align: left;
+}
+
+.coffee-joke > span {
+  font-size: 27px;
+  animation: coffeeWiggle 2.8s ease-in-out infinite;
+}
+
+.coffee-joke p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+@keyframes coffeeWiggle {
+  0%, 70%, 100% { transform: rotate(0); }
+  78% { transform: rotate(-8deg); }
+  86% { transform: rotate(8deg); }
+  94% { transform: rotate(-4deg); }
 }
 
 .donation-dialog-inner > p:not(.eyebrow) {
@@ -320,6 +357,19 @@ a { color: var(--terracotta-dark); }
   text-align: left;
 }
 
+.upi-heading {
+  display: grid;
+  gap: 3px;
+  margin: 4px 0 12px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.upi-heading strong {
+  color: var(--text);
+  font-size: 13px;
+}
+
 .upi-qr {
   width: 146px;
   height: 146px;
@@ -378,11 +428,44 @@ a { color: var(--terracotta-dark); }
   background: #2f6b45;
 }
 
+.donation-upi svg {
+  width: 20px;
+  height: 20px;
+  margin-right: 8px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
+.coffee-link {
+  display: inline-block;
+  margin-top: 14px;
+  color: var(--terracotta-dark);
+  font-size: 12px;
+  font-weight: 800;
+  text-decoration-color: #d7ad75;
+  text-underline-offset: 4px;
+}
+
+.coffee-link:hover,
+.coffee-link:focus-visible {
+  color: var(--terracotta);
+  text-decoration-thickness: 2px;
+}
+
 @media (max-width: 520px) {
   .upi-payment {
     grid-template-columns: 1fr;
     justify-items: center;
     text-align: center;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .coffee-joke > span {
+      animation: none;
+    }
   }
   .upi-details {
     justify-items: center;
