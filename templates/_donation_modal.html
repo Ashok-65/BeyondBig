@@ -4,7 +4,11 @@
       <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg>
     </button>
     <div class="donation-icon" aria-hidden="true">
-      <svg viewBox="0 0 24 24" focusable="false"><path d="M4 8h13v7a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8Zm13 2h1.5a2.5 2.5 0 0 1 0 5H17m-9-12v2m4-2v2"/></svg>
+      <svg viewBox="0 0 24 24" focusable="false">
+        <path d="M8.2 3.7c2.7-1.7 6.2.2 7.1 3.1.8 2.7-.8 5.8-3.7 6.7-2.9.9-6.1-.8-6.8-3.6-.6-2.4.8-5 3.4-6.2Z"/>
+        <path d="M6.3 10.7c2.2-1.2 4.3-3.2 6.2-5.8M13.4 13.3c1.2-.5 2.3-1.2 3.2-2.1"/>
+        <path d="M17.7 4.2c1.2.7 1.8 1.8 1.7 3"/>
+      </svg>
     </div>
     <p class="eyebrow">A tiny coffee, a big boost</p>
     <h2 id="donation-title">Fuel the BeyondBig build ☕</h2>
@@ -30,13 +34,13 @@
     {% else %}
     <button class="donation-continue" type="button" disabled>Take me to UPI</button>
     {% endif %}
-    <div class="coffee-joke" aria-label="Coffee joke">
-      <span aria-hidden="true">☕</span>
-      <p><strong>Current status:</strong> 1 human, 1 coffee, 273 companies, and a suspicious amount of tabs.</p>
-    </div>
-    <small class="donation-security">UPI opens your installed app. You choose the amount. No coffee will be delivered; only excellent code will be fueled.</small>
+    <p class="coffee-humor">Coffee first. Debugging second. Hiring links always.</p>
+    <small class="donation-security">UPI opens your installed app. You choose the amount.</small>
     {% if upi_id %}
-    <a class="coffee-link" href="upi://pay?pa={{ upi_id }}&pn={{ upi_payee_name|urlencode }}&cu=INR">☕ I’m buying the coffee — take me to UPI</a>
+    <a class="coffee-link" href="upi://pay?pa={{ upi_id }}&pn={{ upi_payee_name|urlencode }}&cu=INR">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13v7a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8Zm13 2h1.5a2.5 2.5 0 0 1 0 5H17m-9-12v2m4-2v2"/></svg>
+      <span>I’m buying the coffee — take me to UPI</span>
+    </a>
     {% endif %}
   </div>
 </dialog>

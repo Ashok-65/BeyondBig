@@ -233,41 +233,24 @@ a { color: var(--terracotta-dark); }
   stroke-width: 1.7;
 }
 
+.donation-icon svg path:first-child {
+  fill: currentColor;
+  stroke: none;
+}
+
 .donation-dialog h2 {
   margin: 8px 0 12px;
   font-size: clamp(28px, 5vw, 38px);
   line-height: 1.05;
 }
 
-.coffee-joke {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  margin: 18px auto 16px;
-  padding: 12px 14px;
-  border: 1px dashed #d7ad75;
-  border-radius: 16px;
-  background: #fff8e9;
-  color: #583b1d;
-  text-align: left;
-}
-
-.coffee-joke > span {
-  font-size: 27px;
-  animation: coffeeWiggle 2.8s ease-in-out infinite;
-}
-
-.coffee-joke p {
-  margin: 0;
-  font-size: 12px;
-  line-height: 1.45;
-}
-
-@keyframes coffeeWiggle {
-  0%, 70%, 100% { transform: rotate(0); }
-  78% { transform: rotate(-8deg); }
-  86% { transform: rotate(8deg); }
-  94% { transform: rotate(-4deg); }
+.coffee-humor {
+  margin: 14px auto 0;
+  color: #775d3e;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 13px;
+  font-style: italic;
+  line-height: 1.4;
 }
 
 .donation-dialog-inner > p:not(.eyebrow) {
@@ -471,6 +454,17 @@ a { color: var(--terracotta-dark); }
   text-underline-offset: 4px;
 }
 
+.coffee-link svg {
+  width: 21px;
+  height: 21px;
+  margin-right: 8px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
 .coffee-link:hover,
 .coffee-link:focus-visible {
   background: #ffedce;
@@ -491,9 +485,6 @@ a { color: var(--terracotta-dark); }
   }
 
   @media (prefers-reduced-motion: reduce) {
-    .coffee-joke > span {
-      animation: none;
-    }
   }
   .upi-details {
     justify-items: center;
