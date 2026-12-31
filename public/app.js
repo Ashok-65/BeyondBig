@@ -16,26 +16,13 @@
   const mobileViewPopup = document.querySelector("[data-mobile-view-popup]");
   if (mobileViewPopup) {
     const mobileViewMedia = window.matchMedia("(pointer: coarse) and (max-width: 760px)");
-    const popupSessionKey = "beyondbig-mobile-view-popup-seen";
     let popupTimer;
     const closeMobileViewPopup = () => {
       window.clearTimeout(popupTimer);
       mobileViewPopup.hidden = true;
-      try {
-        sessionStorage.setItem(popupSessionKey, "1");
-      } catch (_) {
-        // The popup still closes when session storage is unavailable.
-      }
     };
 
-    let popupSeen = false;
-    try {
-      popupSeen = sessionStorage.getItem(popupSessionKey) === "1";
-    } catch (_) {
-      popupSeen = false;
-    }
-
-    if (mobileViewMedia.matches && !popupSeen) {
+    if (mobileViewMedia.matches) {
       window.setTimeout(() => {
         mobileViewPopup.hidden = false;
         popupTimer = window.setTimeout(closeMobileViewPopup, 8000);

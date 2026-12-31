@@ -172,8 +172,9 @@ a { color: var(--terracotta-dark); }
 
 .mobile-view-popup {
   position: fixed;
+  top: 14px;
   right: 14px;
-  bottom: 14px;
+  bottom: auto;
   z-index: 1000;
   width: min(310px, calc(100% - 28px));
   padding: 15px 46px 15px 17px;
@@ -231,7 +232,7 @@ a { color: var(--terracotta-dark); }
 @keyframes mobile-view-popup-in {
   from {
     opacity: 0;
-    transform: translateY(10px);
+    transform: translateY(-10px);
   }
   to {
     opacity: 1;
