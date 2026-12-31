@@ -7,6 +7,7 @@
 
 {% macro company_card(company) -%}
 {% from "_icons.html" import arrow_icon, location_icon, minus_icon, plus_icon %}
+{% set direct_apply_url = company.jobs[0].apply_url if company.jobs and company.jobs[0].apply_url else company.careers_url %}
 <article class="company-card">
   <div class="card-heading">
     <span class="company-avatar {{ company.track }}" aria-hidden="true">{{ (company.name or '?')[:1] }}</span>
@@ -47,8 +48,8 @@
       {% if company.evidence_url %}
         <a class="card-source-link" href="{{ company.evidence_url }}" target="_blank" rel="noopener noreferrer">Source</a>
       {% endif %}
-      <a class="careers-link" data-company-name="{{ company.name }}" href="{{ company.careers_url }}" target="_blank" rel="noopener noreferrer">
-        {% if company.fresher_status == "open" and company.fresher_role %}Job for freshers{% else %}Company jobs{% endif %} {{ arrow_icon() }}
+      <a class="careers-link" data-company-name="{{ company.name }}" href="{{ direct_apply_url }}" target="_blank" rel="noopener noreferrer">
+        {% if direct_apply_url != company.careers_url %}Apply now{% elif company.fresher_status == "open" and company.fresher_role %}Job for freshers{% else %}Company jobs{% endif %} {{ arrow_icon() }}
       </a>
     </div>
   </div>

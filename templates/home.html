@@ -42,10 +42,10 @@
       <div class="suggestions-dropdown" aria-live="polite"></div>
     </form>
     <p>Find companies, new jobs, and links to apply on company websites.</p>
-    <p class="hero-directory-count">
+    <a class="hero-directory-count" href="{{ url_for('companies') }}" aria-label="Open the directory with {{ total_company_count }} companies">
       {{ building_icon() }}
       <strong>{{ total_company_count }}</strong> companies in the directory
-    </p>
+    </a>
     <div class="hero-actions">
       <a class="button button-light" href="{{ url_for('companies', status='open') }}">View open jobs {{ arrow_icon() }}</a>
       <a class="text-link" href="#explore">Browse companies</a>

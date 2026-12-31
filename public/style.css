@@ -498,6 +498,18 @@ a { color: var(--terracotta-dark); }
   background: rgba(255, 255, 255, 0.1);
   color: #fff !important;
   font-size: 13px;
+  text-decoration: none;
+}
+
+.hero-directory-count:hover,
+.hero-directory-count:focus-visible {
+  background: rgba(255, 255, 255, 0.18);
+  border-color: rgba(255, 255, 255, 0.42);
+}
+
+.hero-directory-count:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
 }
 
 .hero-directory-count svg {
@@ -508,6 +520,31 @@ a { color: var(--terracotta-dark); }
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: 1.8;
+}
+
+.directory-tabs {
+  display: flex;
+  gap: 8px;
+  margin: 22px 0 14px;
+  border-bottom: 1px solid #d9dfeb;
+}
+
+.directory-tabs a {
+  padding: 10px 18px;
+  border-bottom: 3px solid transparent;
+  color: #526075;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.directory-tabs a:hover,
+.directory-tabs a:focus-visible {
+  color: #0d5e58;
+}
+
+.directory-tabs a.active {
+  border-bottom-color: #0d5e58;
+  color: #0d5e58;
 }
 
 .ui-icon {

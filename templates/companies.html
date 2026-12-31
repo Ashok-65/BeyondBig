@@ -24,6 +24,12 @@
   <button type="button" data-clear-recent>Clear</button>
 </div>
 
+<nav class="directory-tabs" aria-label="Company field">
+  <a class="{{ 'active' if not filters.track else '' }}" href="{{ url_for('companies', q=filters.q, type=filters.company_type, category=filters.category, company_group=filters.company_group, area=filters.area, status=filters.hiring_status, hires=filters.hires, branch=filters.branch, sort=filters.sort, page_size=page_size, view=view_mode) }}">All companies</a>
+  <a class="{{ 'active' if filters.track == 'core' else '' }}" href="{{ url_for('companies', q=filters.q, track='core', type=filters.company_type, category=filters.category, company_group=filters.company_group, area=filters.area, status=filters.hiring_status, hires=filters.hires, branch=filters.branch, sort=filters.sort, page_size=page_size, view=view_mode) }}">Core</a>
+  <a class="{{ 'active' if filters.track == 'it' else '' }}" href="{{ url_for('companies', q=filters.q, track='it', type=filters.company_type, category=filters.category, company_group=filters.company_group, area=filters.area, status=filters.hiring_status, hires=filters.hires, branch=filters.branch, sort=filters.sort, page_size=page_size, view=view_mode) }}">IT</a>
+</nav>
+
 <form class="filters" method="get" action="{{ url_for('companies') }}">
   {% set advanced_count = [filters.company_type, filters.category, filters.area, filters.hiring_status, filters.hires, filters.branch] | select | list | length %}
   <label>
@@ -164,6 +170,7 @@
     </thead>
     <tbody>
       {% for company in companies %}
+      {% set direct_apply_url = company.jobs[0].apply_url if company.jobs and company.jobs[0].apply_url else company.careers_url %}
       <tr class="directory-row">
         <th scope="row"><a href="{{ url_for('company_detail', slug=company.slug) }}">{{ company.name }}</a></th>
         <td><span class="track-pill {{ company.track }}">{{ company.track|upper }}</span></td>
@@ -175,7 +182,7 @@
           <a href="{{ company.website }}" target="_blank" rel="noopener noreferrer">Website {{ external_icon() }}</a>
           {% else %}Not listed{% endif %}
         </td>
-        <td><a class="careers-link" data-company-name="{{ company.name }}" href="{{ company.careers_url }}" target="_blank" rel="noopener noreferrer">{% if company.fresher_role %}Job for freshers{% else %}Company jobs{% endif %} {{ arrow_icon() }}</a></td>
+        <td><a class="careers-link" data-company-name="{{ company.name }}" href="{{ direct_apply_url }}" target="_blank" rel="noopener noreferrer">{% if direct_apply_url != company.careers_url %}Apply now{% elif company.fresher_role %}Job for freshers{% else %}Company jobs{% endif %} {{ arrow_icon() }}</a></td>
       </tr>
       {% else %}
       <tr><td colspan="7" class="table-empty">No companies found. Remove a filter and try again.</td></tr>
