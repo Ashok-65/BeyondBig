@@ -690,6 +690,7 @@ def test_security_headers_and_absolute_sitemap_reference(client):
     assert "'unsafe-inline'" not in csp
     assert b"theme.js?v=1" in response.data
     assert b"/_vercel/insights/script.js" in response.data
+    assert b"/_vercel/speed-insights/script.js" in response.data
     robots = client.get("/robots.txt")
     assert b"Sitemap: http://localhost/sitemap.xml" in robots.data
 
