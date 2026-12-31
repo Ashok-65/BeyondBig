@@ -1,0 +1,2462 @@
+{
+  "last_run": "2026-12-31T21:21:00.107645Z",
+  "companies": {
+    "abb": {
+      "careers_url": "https://global.abb/careers",
+      "http_status": 404,
+      "final_url": "https://global.abb/careers",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "accenture": {
+      "careers_url": "https://accenture.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.accenture.com/in-en/careers?country=IN",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "access-healthcare": {
+      "careers_url": "https://www.accesshealthcare.com/careers/",
+      "http_status": 200,
+      "final_url": "https://www.accesshealthcare.com/careers/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "adani-defence-aerospace": {
+      "careers_url": "https://www.adani.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.adani.com/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "adp": {
+      "careers_url": "https://adp.com/careers",
+      "http_status": 403,
+      "final_url": "https://www.adp.com/careers",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "blocked",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "aes": {
+      "careers_url": "https://aes.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.aes.com/about-us/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "agnikul-cosmos": {
+      "careers_url": "https://agnikul.in/careers",
+      "http_status": 200,
+      "final_url": "https://agnikul.in/careers/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "amara-raja-group": {
+      "careers_url": "https://www.amararaja.com/careers",
+      "http_status": 200,
+      "final_url": "https://amararaja.com/careers/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "amazon": {
+      "careers_url": "https://www.amazon.jobs/en/location/hyderabad-india",
+      "http_status": 200,
+      "final_url": "https://atoz.amazon/en-us/jobs/locations/india/hyderabad#origurl=https%3A%2F%2Fwww.amazon.jobs%2Fen%2Flocation%2Fhyderabad-india",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "amd": {
+      "careers_url": "https://amd.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.amd.com/en/corporate/careers.html?utm_campaign=careers&utm_medium=redirect&utm_source=301",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "amgen": {
+      "careers_url": "https://careers.amgen.com/en/location/hyderabad-jobs/87/1269750-1254788-1269843/4/2271924200",
+      "http_status": 200,
+      "final_url": "https://careers.amgen.com/en/location/hyderabad-jobs/87/1269750-1254788-1269843/4/2271924200",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "amplelogic": {
+      "careers_url": "https://www.amplelogic.com/careers#job/applied-ai-llm-engineer",
+      "http_status": 403,
+      "final_url": "https://www.amplelogic.com/careers#job/applied-ai-llm-engineer",
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "blocked",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "ananth-technologies": {
+      "careers_url": "https://ananthtechnologies.com/careers/",
+      "http_status": null,
+      "final_url": null,
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "request_error:ConnectionError",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "anjana-engineering-works": {
+      "careers_url": "https://www.google.com/search?q=%22Anjana+Engineering+Works%22+Hyderabad+careers",
+      "http_status": 200,
+      "final_url": "https://www.google.com/search?q=%22Anjana+Engineering+Works%22+Hyderabad+careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "apcin": {
+      "careers_url": "https://apcin.com/careers",
+      "http_status": 403,
+      "final_url": "https://www.hugedomains.com/domain_profile.cfm?d=apcin.com",
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "blocked",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "apple": {
+      "careers_url": "https://apple.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.apple.com/careers/us/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "aragen-life-sciences": {
+      "careers_url": "https://www.aragen.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.aragen.com/careers/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "arcesium": {
+      "careers_url": "https://arcesium.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.arcesium.com/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "aseiro-industries": {
+      "careers_url": "https://www.google.com/search?q=%22Aseiro+Industries+Private+Limited%22+Hyderabad+careers",
+      "http_status": 200,
+      "final_url": "https://www.google.com/search?q=%22Aseiro+Industries+Private+Limited%22+Hyderabad+careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "astra-microwave-products": {
+      "careers_url": "https://astramwp.com/careers",
+      "http_status": 307,
+      "final_url": "https://astramwp.com/careers",
+      "accessible": true,
+      "job_page_signal": false,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "astrazeneca": {
+      "careers_url": "https://astrazeneca.com/careers",
+      "http_status": null,
+      "final_url": null,
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "request_error:ConnectionError",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "ats-india": {
+      "careers_url": "https://www.google.com/search?q=%22ATS+India+Pvt+Ltd%22+Hyderabad+careers",
+      "http_status": 200,
+      "final_url": "https://www.google.com/search?q=%22ATS+India+Pvt+Ltd%22+Hyderabad+careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "aurigene-pharmaceutical-services": {
+      "careers_url": "https://www.aurigeneservices.com/careers",
+      "http_status": 404,
+      "final_url": "https://www.aurigeneservices.com/careers",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "aurobindo-pharma": {
+      "careers_url": "https://www.aurobindo.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.aurobindo.com/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "avantel": {
+      "careers_url": "https://www.avantel.in/careers",
+      "http_status": 200,
+      "final_url": "https://www.avantel.in/careers",
+      "accessible": true,
+      "job_page_signal": false,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "axis-bank": {
+      "careers_url": "https://www.axisbank.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.axis.bank.in/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "azad-engineering": {
+      "careers_url": "https://azad.in/careers/",
+      "http_status": 200,
+      "final_url": "https://azad.in/careers/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "balaji-precision-engineering": {
+      "careers_url": "https://www.google.com/search?q=%22Balaji+Precision+Engineering%22+Hyderabad+careers",
+      "http_status": 200,
+      "final_url": "https://www.google.com/search?q=%22Balaji+Precision+Engineering%22+Hyderabad+careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "bandhan-bank": {
+      "careers_url": "https://bandhanbank.com/careers",
+      "http_status": 200,
+      "final_url": "https://bandhanbank.com/careers",
+      "accessible": true,
+      "job_page_signal": false,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "bank-of-america": {
+      "careers_url": "https://bankofamerica.com/careers",
+      "http_status": 200,
+      "final_url": "https://careers.bankofamerica.com/en-us",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "bec-fertilisers": {
+      "careers_url": "https://becfertilisers.com/careers",
+      "http_status": null,
+      "final_url": null,
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "request_error:ConnectionError",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "bharat-biotech": {
+      "careers_url": "https://www.bharatbiotech.com/careers",
+      "http_status": 404,
+      "final_url": "https://www.bharatbiotech.com/careers",
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "bharat-dynamics": {
+      "careers_url": "https://bdl-india.in/careers",
+      "http_status": 404,
+      "final_url": "https://bdl-india.in/careers",
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "bharat-dynamics-limited": {
+      "careers_url": "https://bdl-india.in/recruitments",
+      "http_status": 200,
+      "final_url": "https://bdl-india.in/recruitments",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "bharat-heavy-electricals-limited": {
+      "careers_url": "https://careers.bhel.in/index.jsp",
+      "http_status": 200,
+      "final_url": "https://careers.bhel.in/index.jsp",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "bhel-hyderabad": {
+      "careers_url": "https://careers.bhel.in/careers",
+      "http_status": 200,
+      "final_url": "https://careers.bhel.in/careers",
+      "accessible": true,
+      "job_page_signal": false,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "biological-e": {
+      "careers_url": "https://biological-e.com/careers",
+      "http_status": 403,
+      "final_url": "https://www.hugedomains.com/domain_profile.cfm?d=biological-e.com",
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "blocked",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "birlasoft": {
+      "careers_url": "https://birlasoft.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.birlasoft.com/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "bmc-software": {
+      "careers_url": "https://www.bmc.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.bmc.com/careers/careers.html?vu=careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "boeing-tata-boeing-aerospace": {
+      "careers_url": "https://jobs.boeing.com/",
+      "http_status": 200,
+      "final_url": "https://jobs.boeing.com/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "bristol-myers-squibb": {
+      "careers_url": "https://bms.com/careers",
+      "http_status": 404,
+      "final_url": "https://www.bms.com/careers.html",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "broadridge": {
+      "careers_url": "https://broadridge.wd5.myworkdayjobs.com/Careers",
+      "http_status": 429,
+      "final_url": "https://broadridge.wd5.myworkdayjobs.com/Careers",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "blocked",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "byteridge": {
+      "careers_url": "https://byteridge.turbohire.co/job/publicjobs/OMaaK6bKJGP76%2FRu1HsCq1bYjMQtZbC_UXSY5vRGUR_d7FaGcxUFdt9u7YSA42RX",
+      "http_status": 200,
+      "final_url": "https://byteridge.turbohire.co/job/publicjobs/OMaaK6bKJGP76%2FRu1HsCq1bYjMQtZbC_UXSY5vRGUR_d7FaGcxUFdt9u7YSA42RX",
+      "accessible": true,
+      "job_page_signal": false,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "capgemini": {
+      "careers_url": "https://www.capgemini.com/careers/",
+      "http_status": 200,
+      "final_url": "https://www.capgemini.com/careers/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "carrier": {
+      "careers_url": "https://carrier.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.carrier.com/carrier/en/worldwide/error-404.html",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "carrier-global": {
+      "careers_url": "https://carrier.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.carrier.com/carrier/en/worldwide/error-404.html",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "centific": {
+      "careers_url": "https://centific.wd1.myworkdayjobs.com/Centific_Global/job/India-Office---Hyderabad/Associate-Software-Engineer_JR108807-1",
+      "http_status": 429,
+      "final_url": "https://centific.wd1.myworkdayjobs.com/Centific_Global/job/India-Office---Hyderabad/Associate-Software-Engineer_JR108807-1",
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "blocked",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "chubb": {
+      "careers_url": "https://careers.chubb.com/",
+      "http_status": 200,
+      "final_url": "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "cibc": {
+      "careers_url": "https://www.cibc.com/en/about-cibc/careers.html",
+      "http_status": 200,
+      "final_url": "https://www.cibc.com/en/about-cibc/careers.html",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "cigniti": {
+      "careers_url": "https://cigniti.com/careers",
+      "http_status": 404,
+      "final_url": "https://www.cigniti.com/careers",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "cisco": {
+      "careers_url": "https://cisco.com/careers",
+      "http_status": 403,
+      "final_url": "https://www.cisco.com/careers",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "blocked",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "citi": {
+      "careers_url": "https://citi.com/careers",
+      "http_status": 200,
+      "final_url": "https://jobs.citi.com",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "cloud4c": {
+      "careers_url": "https://cloud4c.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.cloud4c.com/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "cognizant": {
+      "careers_url": "https://careers.cognizant.com/india-en/",
+      "http_status": 200,
+      "final_url": "https://careers.cognizant.com/india-en/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "collins-aerospace": {
+      "careers_url": "https://www.rtx.com/careers/careers",
+      "http_status": 200,
+      "final_url": "https://careers.rtx.com/global/en",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "concentrix": {
+      "careers_url": "https://concentrix.com/careers",
+      "http_status": 200,
+      "final_url": "https://jobs.concentrix.com/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "coreel-technologies": {
+      "careers_url": "https://coreel.com/careers",
+      "http_status": 200,
+      "final_url": "https://coreel.com/careers/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "ctrls": {
+      "careers_url": "https://www.ctrls.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.ctrls.com/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "cyfuture": {
+      "careers_url": "https://cyfuture.com/careers",
+      "http_status": null,
+      "final_url": null,
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "timeout",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "cyient": {
+      "careers_url": "https://www.cyient.careers/",
+      "http_status": 200,
+      "final_url": "https://www.cyient.careers/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "cyient-dlm": {
+      "careers_url": "https://careers.cyientdlm.com/jobs/Careers",
+      "http_status": 200,
+      "final_url": "https://careers.cyientdlm.com/jobs/Careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "darwinbox": {
+      "careers_url": "https://darwinbox.com/careers",
+      "http_status": 200,
+      "final_url": "https://darwinbox.com/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "data-patterns": {
+      "careers_url": "https://www.datapatternsindia.com/careers",
+      "http_status": 403,
+      "final_url": "https://www.datapatternsindia.com/careers/",
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "blocked",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "dazeworks": {
+      "careers_url": "https://dazeworks.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.dazeworks.com/careers/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "dell-technologies": {
+      "careers_url": "https://dell.com/careers",
+      "http_status": 200,
+      "final_url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "deloitte": {
+      "careers_url": "https://www.deloitte.com/in/en/careers.html",
+      "http_status": 200,
+      "final_url": "https://www.deloitte.com/in/en/careers.html",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "deutsche-bank": {
+      "careers_url": "https://db.com/careers",
+      "http_status": 200,
+      "final_url": "https://careers.db.com/index?kid=careers.redirect-en.shortcut&language_id=1",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "dhruva-space": {
+      "careers_url": "https://www.dhruvaspace.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.dhruvaspace.com/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "diebold-nixdorf": {
+      "careers_url": "https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20888",
+      "http_status": 200,
+      "final_url": "https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20888",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "digilogic-systems": {
+      "careers_url": "https://digilogicsystems.com/careers",
+      "http_status": 200,
+      "final_url": "https://digilogicsystems.com/careers-opportunities/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "digitals-ai": {
+      "careers_url": "https://apply.workable.com/digitals/j/DFC5FDEFE5/",
+      "http_status": 200,
+      "final_url": "https://apply.workable.com/digitals/j/DFC5FDEFE5/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "divi-s-laboratories": {
+      "careers_url": "https://www.divislabs.com/careers",
+      "http_status": 404,
+      "final_url": "https://www.divislabs.com/careers",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "dr-reddy-s-laboratories": {
+      "careers_url": "https://www.drreddys.com/careers",
+      "http_status": 404,
+      "final_url": "https://www.drreddys.com/careers",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "dreamzeal-technologies": {
+      "careers_url": "https://www.google.com/search?q=%22Dreamzeal+Technologies+Pvt+Ltd%22+Hyderabad+careers",
+      "http_status": 200,
+      "final_url": "https://www.google.com/search?q=%22Dreamzeal+Technologies+Pvt+Ltd%22+Hyderabad+careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "druva": {
+      "careers_url": "https://druva.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.druva.com/why-druva/explore/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "dupont": {
+      "careers_url": "https://dupont.com/careers",
+      "http_status": 404,
+      "final_url": "https://dupont.com/careers",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "dynamake-engineering": {
+      "careers_url": "https://www.google.com/search?q=%22Dynamake+Engineering%22+Hyderabad+careers",
+      "http_status": 200,
+      "final_url": "https://www.google.com/search?q=%22Dynamake+Engineering%22+Hyderabad+careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "elbit-systems": {
+      "careers_url": "https://elbitsystemscareer.com/",
+      "http_status": 200,
+      "final_url": "https://elbitsystemscareer.com/",
+      "accessible": true,
+      "job_page_signal": false,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "electro-magnetic-works": {
+      "careers_url": "https://emwindia.com/careers",
+      "http_status": null,
+      "final_url": null,
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "request_error:SSLError",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "epam": {
+      "careers_url": "https://epam.com/careers",
+      "http_status": 403,
+      "final_url": "https://epam.com/careers",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "blocked",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "epig": {
+      "careers_url": "https://epiginfra.com/careers",
+      "http_status": null,
+      "final_url": null,
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "request_error:ConnectionError",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "equifax": {
+      "careers_url": "https://equifax.com/careers",
+      "http_status": 404,
+      "final_url": "https://www.equifax.com/careers",
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "eurofins-advinus": {
+      "careers_url": "https://www.eurofins.in/careers",
+      "http_status": 404,
+      "final_url": "https://www.eurofins.com/en-in/careers",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "exodrone-systems": {
+      "careers_url": "https://www.google.com/search?q=%22Exodrone+Systems%22+Hyderabad+careers",
+      "http_status": 200,
+      "final_url": "https://www.google.com/search?q=%22Exodrone+Systems%22+Hyderabad+careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "experian": {
+      "careers_url": "https://experian.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.experian.com/careers/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "ey": {
+      "careers_url": "https://ey.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.ey.com/en_gl/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "firstsource": {
+      "careers_url": "https://www.firstsource.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.firstsource.com/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "fis": {
+      "careers_url": "https://fisglobal.com/careers",
+      "http_status": null,
+      "final_url": null,
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "request_error:ConnectionError",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "fiserv": {
+      "careers_url": "https://fiserv.com/careers",
+      "http_status": 200,
+      "final_url": "https://careers.fiserv.com/us/en",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "franklin-templeton": {
+      "careers_url": "https://franklintempletonindia.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.franklintempletonindia.com",
+      "accessible": true,
+      "job_page_signal": false,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "freshworks": {
+      "careers_url": "https://freshworks.com/careers",
+      "http_status": 404,
+      "final_url": "https://www.freshworks.com/careers/",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "frizair": {
+      "careers_url": "https://www.google.com/search?q=%22Frizair+Private+Limited%22+Hyderabad+careers",
+      "http_status": 200,
+      "final_url": "https://www.google.com/search?q=%22Frizair+Private+Limited%22+Hyderabad+careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "fulcrum-gt": {
+      "careers_url": "https://fulcrumgt.com/careers",
+      "http_status": 200,
+      "final_url": "https://fulcrumgt.com/careers/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "gate-manufacturing": {
+      "careers_url": "https://www.google.com/search?q=%22Gate+Manufacturing+Pvt+Ltd%22+Hyderabad+careers",
+      "http_status": 200,
+      "final_url": "https://www.google.com/search?q=%22Gate+Manufacturing+Pvt+Ltd%22+Hyderabad+careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "ge-aerospace": {
+      "careers_url": "https://careers.geaerospace.com/global/en",
+      "http_status": 200,
+      "final_url": "https://careers.geaerospace.com/global/en",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "genpact": {
+      "careers_url": "https://genpact.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.genpact.com/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "geometric-precision-manufacturing": {
+      "careers_url": "https://www.google.com/search?q=%22Geometric+Precision+Manufacturing+Private+Limited%22+Hyderabad+careers",
+      "http_status": 200,
+      "final_url": "https://www.google.com/search?q=%22Geometric+Precision+Manufacturing+Private+Limited%22+Hyderabad+careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "gland-pharma": {
+      "careers_url": "https://www.glandpharma.com/careers",
+      "http_status": 200,
+      "final_url": "https://glandpharma.com/careers",
+      "accessible": true,
+      "job_page_signal": false,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "globaldata": {
+      "careers_url": "https://www.globaldata.com/careers",
+      "http_status": 404,
+      "final_url": "https://www.globaldata.com/careers",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "glory": {
+      "careers_url": "https://gloryglobal.pinpointhq.com/postings/0c24169c-4083-42ae-9143-97cf017a2189",
+      "http_status": 404,
+      "final_url": "https://gloryglobal.pinpointhq.com/postings/0c24169c-4083-42ae-9143-97cf017a2189",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "gmr-aero-technic": {
+      "careers_url": "https://careers.gmrgroup.in/",
+      "http_status": 200,
+      "final_url": "https://careers.gmrgroup.in/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "goldman-sachs": {
+      "careers_url": "https://www.goldmansachs.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.goldmansachs.com/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "google": {
+      "careers_url": "https://www.google.com/about/careers/applications/locations/hyderabad/",
+      "http_status": 200,
+      "final_url": "https://www.google.com/about/careers/applications/locations/hyderabad/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "gridlex": {
+      "careers_url": "https://gridlex.com/careers",
+      "http_status": 404,
+      "final_url": "https://gridlex.com/careers",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "guidehouse": {
+      "careers_url": "https://guidehouse.wd1.myworkdayjobs.com/External/job/IN---Hyderabad/ITGICIT1---IT-Cyber-Security--India--T2_47028",
+      "http_status": 429,
+      "final_url": "https://guidehouse.wd1.myworkdayjobs.com/External/job/IN---Hyderabad/ITGICIT1---IT-Cyber-Security--India--T2_47028",
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "blocked",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "hbl-engineering": {
+      "careers_url": "https://hbl.in/careers",
+      "http_status": 404,
+      "final_url": "https://hbl.in/careers",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "hcltech": {
+      "careers_url": "https://www.hcltech.com/careers",
+      "http_status": 200,
+      "final_url": "https://careers.hcltech.com/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "hdfc-bank": {
+      "careers_url": "https://www.hdfcbank.com/careers",
+      "http_status": 403,
+      "final_url": "https://www.hdfcbank.com/careers",
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "blocked",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "heineken": {
+      "careers_url": "https://careers.theheinekencompany.com/heineken-business-services-india",
+      "http_status": 200,
+      "final_url": "https://careers.theheinekencompany.com/heineken-business-services-india",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "hetero-labs": {
+      "careers_url": "https://heteroworld.com/careers",
+      "http_status": null,
+      "final_url": null,
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "request_error:ConnectionError",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "highradius": {
+      "careers_url": "https://highradius.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.highradius.com",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "hindustan-aeronautics-limited": {
+      "careers_url": "https://hal-india.co.in/career",
+      "http_status": null,
+      "final_url": null,
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "timeout",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "hitachi": {
+      "careers_url": "https://hitachi.com/careers",
+      "http_status": null,
+      "final_url": null,
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "request_error:SSLError",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "honeywell": {
+      "careers_url": "https://honeywell.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.honeywell.com/us/en/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "hsbc": {
+      "careers_url": "https://www.hsbc.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.hsbc.com/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "ibm": {
+      "careers_url": "https://ibm.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.ibm.com/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "icici-bank": {
+      "careers_url": "https://www.icicicareers.com/careers",
+      "http_status": 200,
+      "final_url": "https://careers.icici.bank.in/CareerApplicant/Career/Home/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "idfc-first-bank": {
+      "careers_url": "https://www.idfcbank.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.idfcfirst.bank.in/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "incepto": {
+      "careers_url": "https://incepto.com/careers",
+      "http_status": 404,
+      "final_url": "https://inceptoexecutive.no/careers",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "indian-immunologicals": {
+      "careers_url": "https://www.indimmune.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.indimmune.com/careers/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "infor": {
+      "careers_url": "https://careers.infor.com/",
+      "http_status": 200,
+      "final_url": "https://careers.infor.com/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "infosys": {
+      "careers_url": "https://www.infosys.com/careers/",
+      "http_status": 403,
+      "final_url": "https://www.infosys.com/careers/",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "blocked",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "innominds": {
+      "careers_url": "https://innominds.com/careers",
+      "http_status": null,
+      "final_url": null,
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "request_error:SSLError",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "intel": {
+      "careers_url": "https://jobs.intel.com/en/locations/india",
+      "http_status": 403,
+      "final_url": "https://corpredirect.intel.com/Redirector/404Redirector.aspx?404;https://jobs.intel.com/en/locations/india",
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "blocked",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "invenio-solutions": {
+      "careers_url": "https://invenio-solutions.com/careers",
+      "http_status": 200,
+      "final_url": "https://invenio-solutions.com/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "jeh-aerospace": {
+      "careers_url": "https://jehaero.com/careers",
+      "http_status": null,
+      "final_url": null,
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "request_error:ConnectionError",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "jll": {
+      "careers_url": "https://www.us.jll.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.jll.com/en-us/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "jm-engineering": {
+      "careers_url": "https://www.google.com/search?q=%22JM+Engineering%22+Borampet+careers",
+      "http_status": 200,
+      "final_url": "https://www.google.com/search?q=%22JM+Engineering%22+Borampet+careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "johnson-johnson": {
+      "careers_url": "https://jnj.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.jnj.com/careers",
+      "accessible": true,
+      "job_page_signal": false,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "jp-morgan-chase": {
+      "careers_url": "https://jpmorgan.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.jpmorganchase.com/careers?redirect=careers_jpm",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "kalyani-rafael-advanced-systems": {
+      "careers_url": "https://krazy.in/careers",
+      "http_status": null,
+      "final_url": null,
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "timeout",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "kalyani-strategic-systems": {
+      "careers_url": "https://www.bharatforge.com/careers",
+      "http_status": 404,
+      "final_url": "https://www.bharatforge.com/careers",
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "keka": {
+      "careers_url": "https://keka.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.keka.com/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "kia-india-hyderabad": {
+      "careers_url": "https://www.kia.com/careers",
+      "http_status": 404,
+      "final_url": "https://www.kia.com/careers",
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "kirby-building-systems": {
+      "careers_url": "https://www.kirby-india.com/careers",
+      "http_status": null,
+      "final_url": null,
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "timeout",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "kotak-mahindra-bank": {
+      "careers_url": "https://www.kotak.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.kotak.bank.in/error/err.html",
+      "accessible": true,
+      "job_page_signal": false,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "kpmg": {
+      "careers_url": "https://kpmg.com/careers",
+      "http_status": 200,
+      "final_url": "https://kpmg.com/xx/en/careers.html",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "lanco-infratech": {
+      "careers_url": "https://www.lancogroup.com/careers",
+      "http_status": null,
+      "final_url": null,
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "request_error:ConnectionError",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "larsen-toubro-hyderabad": {
+      "careers_url": "https://www.larsentoubro.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.larsentoubro.com/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "laurus-labs": {
+      "careers_url": "https://www.lauruslabs.com/careers",
+      "http_status": 404,
+      "final_url": "https://www.lauruslabs.com/careers",
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "lockheed-martin-tata-lockheed-martin-aerostructures": {
+      "careers_url": "https://www.lockheedmartin.com/en-us/careers/index.html",
+      "http_status": 200,
+      "final_url": "https://www.lockheedmartin.com/en-us/careers/index.html",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "lokesh-machines": {
+      "careers_url": "https://www.google.com/search?q=%22Lokesh+Machines+Limited%22+Hyderabad+careers",
+      "http_status": 200,
+      "final_url": "https://www.google.com/search?q=%22Lokesh+Machines+Limited%22+Hyderabad+careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "lotus-microwave-technologies": {
+      "careers_url": "https://www.google.com/search?q=%22Lotus+Microwave+Technologies+Pvt+Ltd%22+Hyderabad+careers",
+      "http_status": 200,
+      "final_url": "https://www.google.com/search?q=%22Lotus+Microwave+Technologies+Pvt+Ltd%22+Hyderabad+careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "lpl-financial": {
+      "careers_url": "https://careers.lplfinancial.in/in/en/search-results?s=1",
+      "http_status": 200,
+      "final_url": "https://careers.lplfinancial.in/in/en/search-results?s=1",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "ltimindtree": {
+      "careers_url": "https://ltimindtree.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.ltm.com/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "majik-medical-solutions": {
+      "careers_url": "https://www.google.com/search?q=%22MAJiK+Medical+Solutions+Pvt+Ltd%22+Patancheru+careers",
+      "http_status": 200,
+      "final_url": "https://www.google.com/search?q=%22MAJiK+Medical+Solutions+Pvt+Ltd%22+Patancheru+careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "maker-global": {
+      "careers_url": "https://www.google.com/search?q=%22Maker+Global%22+Hyderabad+3D+printing+careers",
+      "http_status": 200,
+      "final_url": "https://www.google.com/search?q=%22Maker+Global%22+Hyderabad+3D+printing+careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "mastercard": {
+      "careers_url": "https://mastercard.com/careers",
+      "http_status": 403,
+      "final_url": "https://www.mastercard.com/careers",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "blocked",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "mcdonald-s-india": {
+      "careers_url": "https://mcdonalds.com/careers",
+      "http_status": 403,
+      "final_url": "https://www.mcdonalds.com/careers",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "blocked",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "medha-servo-drives": {
+      "careers_url": "https://medhaindia.com/careers",
+      "http_status": 404,
+      "final_url": "https://medhaindia.com/careers",
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "medtronic": {
+      "careers_url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers",
+      "http_status": 429,
+      "final_url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "blocked",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "meil": {
+      "careers_url": "https://meil.in/careers",
+      "http_status": 200,
+      "final_url": "https://meil.in/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "meta": {
+      "careers_url": "https://www.metacareers.com/",
+      "http_status": 400,
+      "final_url": "https://www.metacareers.com/",
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "micron": {
+      "careers_url": "https://careers.micron.com/careers",
+      "http_status": 200,
+      "final_url": "https://careers.micron.com/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "micron-engineering-enterprises": {
+      "careers_url": "https://www.google.com/search?q=%22Micron+Engineering+Enterprises%22+Patancheru+careers",
+      "http_status": 200,
+      "final_url": "https://www.google.com/search?q=%22Micron+Engineering+Enterprises%22+Patancheru+careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "microsoft": {
+      "careers_url": "https://careers.microsoft.com/v2/global/en/locations/hyderabad.html",
+      "http_status": 200,
+      "final_url": "https://careers.microsoft.com/v2/global/en/locations/hyderabad.html",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "miracle-electronic-devices": {
+      "careers_url": "https://www.miracle.net.in/careers",
+      "http_status": 200,
+      "final_url": "https://www.miracle.net.in/careers/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "morgan-stanley": {
+      "careers_url": "https://morganstanley.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.morganstanley.com/people",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "mphasis": {
+      "careers_url": "https://mphasis.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.mphasis.com/home.html",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "msci": {
+      "careers_url": "https://msci.com/careers",
+      "http_status": 200,
+      "final_url": "https://msci.com/careers",
+      "accessible": true,
+      "job_page_signal": false,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "msn-laboratories": {
+      "careers_url": "https://www.msnlabs.com/careers",
+      "http_status": 404,
+      "final_url": "https://msnlabs.com/careers/",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "mtar-technologies": {
+      "careers_url": "https://mtar.in/career/",
+      "http_status": 200,
+      "final_url": "https://mtar.in/career/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "murf": {
+      "careers_url": "https://murf.ai/careers",
+      "http_status": 404,
+      "final_url": "https://murf.ai/careers",
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "ncl-industries": {
+      "careers_url": "https://www.nclind.com/careers",
+      "http_status": 200,
+      "final_url": "https://nclind.com/careers/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "ncr-atleos": {
+      "careers_url": "https://ncratleos.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.ncratleos.com/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "neoteric": {
+      "careers_url": "https://neoteric.eu/careers",
+      "http_status": 404,
+      "final_url": "https://neoteric.eu/careers",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "netapp": {
+      "careers_url": "https://netapp.com/careers",
+      "http_status": 403,
+      "final_url": "https://www.netapp.com/careers",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "blocked",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "netflix": {
+      "careers_url": "https://netflix.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.netflix.com/NotFound?prev=https%3A%2F%2Fwww.netflix.com%2Fcareers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "nielseniq": {
+      "careers_url": "https://nielseniq.com/careers",
+      "http_status": 200,
+      "final_url": "https://nielseniq.com/global/en/careers/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "notion": {
+      "careers_url": "https://notion.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.notion.com/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "novartis": {
+      "careers_url": "https://www.novartis.com/careers",
+      "http_status": 403,
+      "final_url": "https://www.novartis.com/careers",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "blocked",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "nucon-aerospace": {
+      "careers_url": "https://nuconaerospace.com/careers",
+      "http_status": 404,
+      "final_url": "https://nuconaerospace.com/careers",
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "nvidia": {
+      "careers_url": "https://nvidia.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.nvidia.com/en-us/about-nvidia/careers/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "o9-solutions": {
+      "careers_url": "https://o9solutions.com/careers",
+      "http_status": 200,
+      "final_url": "https://o9solutions.com/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "olectra-greentech": {
+      "careers_url": "https://olectra.com/careers",
+      "http_status": 404,
+      "final_url": "https://www.olectra.com/careers",
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "openfinancial": {
+      "careers_url": "https://ofbusiness.com/careers",
+      "http_status": 410,
+      "final_url": "https://www.ofbusiness.com/careers",
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "opentext": {
+      "careers_url": "https://careers.opentext.com/",
+      "http_status": 200,
+      "final_url": "https://careers.opentext.com/us/en",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "oracle": {
+      "careers_url": "https://oracle.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.oracle.com/careers/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "osi-digital": {
+      "careers_url": "https://osidigital.com/careers/",
+      "http_status": 200,
+      "final_url": "https://osidigital.com/careers/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "ozonetel": {
+      "careers_url": "https://ozonetel.com/careers",
+      "http_status": 200,
+      "final_url": "https://ozonetel.com/careers/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "paypal": {
+      "careers_url": "https://paypal.com/careers",
+      "http_status": 403,
+      "final_url": "https://www.paypal.com/webapps/mpp/paypal-jobs",
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "blocked",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "penna-cement-industries": {
+      "careers_url": "https://pennacement.com/careers",
+      "http_status": null,
+      "final_url": null,
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "request_error:ConnectionError",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "pepsico": {
+      "careers_url": "https://pepjobs.mypepsico.com/india?lang=en-US",
+      "http_status": null,
+      "final_url": null,
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "timeout",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "persistent-systems": {
+      "careers_url": "https://persistent.com/careers",
+      "http_status": 200,
+      "final_url": "https://validate.perfdrive.com/?ssa=42303ba1-40a1-4932-83f0-22214c9fc09e&ssb=09939236522&ssc=https%3A%2F%2Fpersistent.com%2Fcareers&ssi=aea29a8d-d452-47d5-96e3-075de2bd778b&ssk=botmanager_support@radware.com&ssm=29105552702773712108200146835570&ssn=c909eb3fb36052982e0ff5cc48cde2f5306a234b8c6a-9bd8-4236-addd31&sso=c49a3743-92e1a60fbab02a7a93f6438766c51da95e1f799d41eaa61d&ssp=65273485581798743863179879143651187&ssq=42530895207145869203652071177016896303335&ssr=MTAzLjE1Ny4xMi4yMjc=&sst=Mozilla/5.0%20(X11;%20Linux%20x86_64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/131.0%20Safari/537.36&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAyMzRiOGM2YS05YmQ4LTQyMzYtYTc0My05MmUxYTYwZmJhYjAxLTE3OTg3NTIwNzE0NzUwLTAwNjAyMmNmMTRjNGEzZjE2OWMxMCJ9",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "philips": {
+      "careers_url": "https://philips.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.careers.philips.com/in/en/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "pragma-edge": {
+      "careers_url": "https://jobs.pragmaedge.com/jobs/Careers/27074000051616463/Jr-Quality-Analyst-with-AI---Hyd?source=CareerSite",
+      "http_status": 200,
+      "final_url": "https://jobs.pragmaedge.com/jobs/Careers/27074000051616463/Jr-Quality-Analyst-with-AI---Hyd?source=CareerSite",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "premier-explosives": {
+      "careers_url": "https://premierexplosives.com/careers",
+      "http_status": null,
+      "final_url": null,
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "request_error:ConnectionError",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "proarch": {
+      "careers_url": "https://apply.workable.com/proarch-3/j/79BDD471DA/",
+      "http_status": 200,
+      "final_url": "https://apply.workable.com/proarch-3/j/79BDD471DA/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "prodiscover": {
+      "careers_url": "https://prodiscover.com/careers",
+      "http_status": 404,
+      "final_url": "https://prodiscover.com/careers",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "pwc": {
+      "careers_url": "https://pwc.com/careers",
+      "http_status": 403,
+      "final_url": "https://www.pwc.com/careers",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "blocked",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "qualcomm": {
+      "careers_url": "https://careers.qualcomm.com/careers",
+      "http_status": 200,
+      "final_url": "https://careers.qualcomm.com/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "quantela": {
+      "careers_url": "https://quantela.com/careers",
+      "http_status": 200,
+      "final_url": "https://quantela.com/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "r-and-d-engineers": {
+      "careers_url": "https://www.google.com/search?q=%22R+%26+D+Engineers%22+Kukatpally+careers",
+      "http_status": 200,
+      "final_url": "https://www.google.com/search?q=%22R+%26+D+Engineers%22+Kukatpally+careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "raghu-vamsi-aerospace-group": {
+      "careers_url": "https://www.google.com/search?q=%22Raghu+Vamsi+Aerospace+Group%22+Hyderabad+careers",
+      "http_status": 200,
+      "final_url": "https://www.google.com/search?q=%22Raghu+Vamsi+Aerospace+Group%22+Hyderabad+careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "raghu-vamsi-machine-tools": {
+      "careers_url": "https://raghuvamsi.com/careers/search",
+      "http_status": 200,
+      "final_url": "https://raghuvamsi.com/careers/search",
+      "accessible": true,
+      "job_page_signal": false,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "ramky-infrastructure": {
+      "careers_url": "https://www.ramkyinfrastructure.com/careers",
+      "http_status": 404,
+      "final_url": "https://ramkyinfrastructure.com/careers",
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "rane-holdings": {
+      "careers_url": "https://www.rane.co.in/careers",
+      "http_status": 404,
+      "final_url": "https://www.rane.co.in/careers",
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "red-hat": {
+      "careers_url": "https://www.redhat.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.redhat.com/en/jobs",
+      "accessible": true,
+      "job_page_signal": false,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "redbus": {
+      "careers_url": "https://redbus.in/careers",
+      "http_status": null,
+      "final_url": null,
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "request_error:ConnectionError",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "refroid": {
+      "careers_url": "https://www.refroid.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.refroid.com/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "relx": {
+      "careers_url": "https://relx.com/careers",
+      "http_status": null,
+      "final_url": null,
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "request_error:ConnectionError",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "roche": {
+      "careers_url": "https://roche.com/careers",
+      "http_status": 200,
+      "final_url": "https://careers.roche.com/global/en",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "rudra-ecovation": {
+      "careers_url": "https://rudraecovation.com/careers",
+      "http_status": 404,
+      "final_url": "https://rudraecovation.com/careers",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "s-p-global": {
+      "careers_url": "https://spglobal.com/careers",
+      "http_status": 403,
+      "final_url": "https://spglobal.com/careers",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "blocked",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "s-p-global-mobility": {
+      "careers_url": "https://spglobal.com/careers",
+      "http_status": 403,
+      "final_url": "https://spglobal.com/careers",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "blocked",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "safran": {
+      "careers_url": "https://www.safran-group.com/jobs/india/hyderabad",
+      "http_status": 403,
+      "final_url": "https://www.safran-group.com/jobs/india/hyderabad",
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "blocked",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "sagility": {
+      "careers_url": "https://www.sagilityhealth.com/careers",
+      "http_status": 200,
+      "final_url": "https://career.sagilityhealth.com/us/en/usa-career",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "sai-life-sciences": {
+      "careers_url": "https://www.sailife.com/careers",
+      "http_status": 200,
+      "final_url": "https://sailife.com/careers/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "salesforce": {
+      "careers_url": "https://www.salesforce.com/company/careers/locations/india/",
+      "http_status": 200,
+      "final_url": "https://www.salesforce.com/company/careers/locations/india/?bc=OTH",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "san-engineering-locomotive": {
+      "careers_url": "https://www.google.com/search?q=%22SAN+Engineering+and+Locomotive%22+Patancheru+careers",
+      "http_status": 200,
+      "final_url": "https://www.google.com/search?q=%22SAN+Engineering+and+Locomotive%22+Patancheru+careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "sanofi": {
+      "careers_url": "https://sanofi.com/careers",
+      "http_status": 200,
+      "final_url": "https://jobs.sanofi.com/en",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "sap": {
+      "careers_url": "https://www.sap.com/careers",
+      "http_status": 403,
+      "final_url": "https://www.sap.com/careers",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "blocked",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "schneider-electric": {
+      "careers_url": "https://se.com/careers",
+      "http_status": 403,
+      "final_url": "https://www.se.com/ww/en/about-us/careers/overview.jsp",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "blocked",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "servicenow": {
+      "careers_url": "https://careers.servicenow.com/",
+      "http_status": 200,
+      "final_url": "https://careers.servicenow.com/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "siemens": {
+      "careers_url": "https://siemens.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.siemens.com/en-us/company/jobs/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "sikorsky-tata-sikorsky-aerospace": {
+      "careers_url": "https://www.lockheedmartin.com/en-us/careers/index.html",
+      "http_status": 200,
+      "final_url": "https://www.lockheedmartin.com/en-us/careers/index.html",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "silicon-labs": {
+      "careers_url": "https://www.silabs.com/careers",
+      "http_status": 403,
+      "final_url": "https://www.silabs.com/careers",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "blocked",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "skillsoft": {
+      "careers_url": "https://skillsoft.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.skillsoft.com/about/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "sky-industries": {
+      "careers_url": "https://skyindustries.com/careers",
+      "http_status": 404,
+      "final_url": "http://www.skyindustries.com/careers",
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "skyroot-aerospace": {
+      "careers_url": "https://www.skyroot.in/careers",
+      "http_status": 200,
+      "final_url": "https://www.skyroot.in/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "smartdocs": {
+      "careers_url": "https://www.smartdocs.ai/about/careers/associate-developer-early-careers/",
+      "http_status": 200,
+      "final_url": "https://www.smartdocs.ai/about/careers/associate-developer-early-careers/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "smartrecon": {
+      "careers_url": "https://smartrecon.com/careers",
+      "http_status": 200,
+      "final_url": "https://smartrecon.com/careers",
+      "accessible": true,
+      "job_page_signal": false,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "solar-industries": {
+      "careers_url": "https://solargroup.com/careers",
+      "http_status": 404,
+      "final_url": "https://solargroup.com/careers",
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "southwest-airlines": {
+      "careers_url": "https://careers.southwestair.com/us/en/",
+      "http_status": 200,
+      "final_url": "https://careers.southwestair.com/us/en/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "sreenidhi-engineering-works": {
+      "careers_url": "https://sreenidhi.edu.in/careers",
+      "http_status": 200,
+      "final_url": "https://sreenidhi.edu.in/careers-development-center/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "state-street": {
+      "careers_url": "https://careers.statestreet.com/global/en",
+      "http_status": 200,
+      "final_url": "https://careers.statestreet.com/global/en",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "statwig": {
+      "careers_url": "https://statwig.com/careers",
+      "http_status": 200,
+      "final_url": "https://statwig.com/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "sttellar-dawanag-automation": {
+      "careers_url": "https://www.google.com/search?q=%22Sttellar+Dawanag+Automation+Pvt+Ltd%22+Hyderabad+careers",
+      "http_status": 200,
+      "final_url": "https://www.google.com/search?q=%22Sttellar+Dawanag+Automation+Pvt+Ltd%22+Hyderabad+careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "swipe": {
+      "careers_url": "https://getswipe.in/careers",
+      "http_status": 404,
+      "final_url": "https://getswipe.in/careers",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "synamedia": {
+      "careers_url": "https://synamedia.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.synamedia.com/careers/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "synchrony": {
+      "careers_url": "https://www.synchronycareers.com/",
+      "http_status": 200,
+      "final_url": "https://www.synchronycareers.com/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "syngene-international": {
+      "careers_url": "https://www.syngeneintl.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.syngeneintl.com/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "synopsys": {
+      "careers_url": "https://careers.synopsys.com/location/hyderabad-jobs/44408/1269750-1254788-1269843/4",
+      "http_status": 200,
+      "final_url": "https://careers.synopsys.com/location/hyderabad-jobs/44408/1269750-1254788-1269843/4",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "t-mobile": {
+      "careers_url": "https://careers.t-mobile.com/",
+      "http_status": 403,
+      "final_url": "https://careers.t-mobile.com/",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "blocked",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "tanla-platforms": {
+      "careers_url": "https://tanla.com/careers",
+      "http_status": 200,
+      "final_url": "https://tanla.com/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "tata-advanced-systems": {
+      "careers_url": "https://www.tataadvancedsystems.com/public/careers",
+      "http_status": 200,
+      "final_url": "https://www.tataadvancedsystems.com/public/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "tata-consultancy-services": {
+      "careers_url": "https://www.tcs.com/careers",
+      "http_status": 403,
+      "final_url": "https://www.tcs.com/careers",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "blocked",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "tata-elxsi": {
+      "careers_url": "https://tataelxsi.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.tataelxsi.com/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "tech-mahindra": {
+      "careers_url": "https://careers.techmahindra.com/",
+      "http_status": 200,
+      "final_url": "https://careers.techmahindra.com/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "techwave": {
+      "careers_url": "https://techwave.net/careers",
+      "http_status": 404,
+      "final_url": "https://techwave.net/careers",
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "teksystems": {
+      "careers_url": "https://www.teksystems.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.teksystems.com/en/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "thermo-fisher-scientific": {
+      "careers_url": "https://www.thermofisher.com/careers",
+      "http_status": 200,
+      "final_url": "https://jobs.thermofisher.com/global/en",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "thermosystems": {
+      "careers_url": "https://www.google.com/search?q=%22Thermosystems+Private+Limited%22+Hyderabad+careers",
+      "http_status": 200,
+      "final_url": "https://www.google.com/search?q=%22Thermosystems+Private+Limited%22+Hyderabad+careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "thomson-reuters": {
+      "careers_url": "https://thomsonreuters.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.thomsonreuters.com/en/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "torry-harris": {
+      "careers_url": "https://torryharris.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.torryharris.com:443/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "transunion": {
+      "careers_url": "https://transunion.com/careers",
+      "http_status": 403,
+      "final_url": "https://transunion.com/careers",
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "blocked",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "trimble": {
+      "careers_url": "https://trimble.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.trimble.com/en/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "turbohire": {
+      "careers_url": "https://www.turbohire.co/careers",
+      "http_status": 404,
+      "final_url": "https://turbohire.co/careers",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "turing": {
+      "careers_url": "https://turing.com/careers",
+      "http_status": 404,
+      "final_url": "https://www.turing.com/careers",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "http_error",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "uber": {
+      "careers_url": "https://uber.com/careers",
+      "http_status": 200,
+      "final_url": "https://jobs.uber.com/en/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "ubs": {
+      "careers_url": "https://www.ubs.com/global/en/careers.html",
+      "http_status": 403,
+      "final_url": "https://www.ubs.com/global/en/careers.html",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "blocked",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "unistring-tech-solutions": {
+      "careers_url": "https://www.google.com/search?q=%22Unistring+Tech+Solutions+Pvt+Ltd%22+Hyderabad+careers",
+      "http_status": 200,
+      "final_url": "https://www.google.com/search?q=%22Unistring+Tech+Solutions+Pvt+Ltd%22+Hyderabad+careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "ust": {
+      "careers_url": "https://www.ust.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.ust.com/en/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "valuelabs": {
+      "careers_url": "https://www.valuelabs.com/careers/",
+      "http_status": 200,
+      "final_url": "https://www.valuelabs.com/careers/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "valuemomentum": {
+      "careers_url": "https://www.valuemomentum.com/careers/",
+      "http_status": 200,
+      "final_url": "https://www.valuemomentum.com/careers/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "vem-technologies": {
+      "careers_url": "https://vem-technologies.com/careers",
+      "http_status": null,
+      "final_url": null,
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "request_error:ConnectionError",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "vertiv": {
+      "careers_url": "https://vertiv.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.vertiv.com/en-us/about/career-center/?utm_source=careers+launch&utm_campaign=careers&utm_medium=print",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "vimta-labs": {
+      "careers_url": "https://www.vimta.com/careers",
+      "http_status": 200,
+      "final_url": "https://vimta.com/careers/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "virtusa": {
+      "careers_url": "https://virtusa.com/careers",
+      "http_status": 403,
+      "final_url": "https://www.virtusa.com/careers",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "blocked",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "visa": {
+      "careers_url": "https://visa.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.visa.co.in/careers.html",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "vistex": {
+      "careers_url": "https://recruiting2.ultipro.com/VIS1012VISX/JobBoard/23e64b4e-ff01-4579-9e5a-835480ac7a51/OpportunityDetail?opportunityId=b659cf37-16a2-401a-87c6-64cecae6fb2a",
+      "http_status": 200,
+      "final_url": "https://recruiting2.ultipro.com/VIS1012VISX/JobBoard/23e64b4e-ff01-4579-9e5a-835480ac7a51/OpportunityDetail?opportunityId=b659cf37-16a2-401a-87c6-64cecae6fb2a",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "vmware": {
+      "careers_url": "https://www.vmware.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.vmware.com/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "voya-india": {
+      "careers_url": "https://voyaplans.com/careers",
+      "http_status": null,
+      "final_url": null,
+      "accessible": false,
+      "job_page_signal": false,
+      "error": "request_error:ConnectionError",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "warburg-pincus": {
+      "careers_url": "https://warburgpincus.com/careers",
+      "http_status": 403,
+      "final_url": "https://warburgpincus.com/careers",
+      "accessible": false,
+      "job_page_signal": true,
+      "error": "blocked",
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "wells-fargo": {
+      "careers_url": "https://www.wellsfargojobs.com/en/jobs/?country=India&location=HYDERABAD",
+      "http_status": 200,
+      "final_url": "https://www.wellsfargojobs.com/en/jobs/?country=India&location=HYDERABAD",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "wipro": {
+      "careers_url": "https://careers.wipro.com/",
+      "http_status": 200,
+      "final_url": "https://careers.wipro.com/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "xerago": {
+      "careers_url": "https://xerago.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.xerago.ai/career",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "yext": {
+      "careers_url": "https://yext.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.yext.com/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "zaggle": {
+      "careers_url": "https://zaggle.in/careers",
+      "http_status": 200,
+      "final_url": "https://www.zaggle.in:443/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "zen-technologies": {
+      "careers_url": "https://zentechnologies.zohorecruit.in/jobs/Careers",
+      "http_status": 200,
+      "final_url": "https://zentechnologies.zohorecruit.in/jobs/Careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "zenoti": {
+      "careers_url": "https://zenoti.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.zenoti.com/company/careers",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "zf": {
+      "careers_url": "https://jobs.zf.com/",
+      "http_status": 200,
+      "final_url": "https://jobs.zf.com/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    },
+    "zoho": {
+      "careers_url": "https://zoho.com/careers",
+      "http_status": 200,
+      "final_url": "https://www.zoho.com/careers/",
+      "accessible": true,
+      "job_page_signal": true,
+      "error": null,
+      "checked_at": "2026-12-31T21:21:00.107645Z"
+    }
+  }
+}

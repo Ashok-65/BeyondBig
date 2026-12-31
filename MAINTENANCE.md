@@ -12,7 +12,7 @@ The public directory shows 273 candidate records. All remain `verified=false`, a
 
 ## Weekly
 
-- Run `python -m pytest -q`, `python scripts\validate.py`, and `python scripts\check_links.py`.
+- Run `python -m pytest -q`, `python scripts\validate.py`, `python scripts\check_links.py`, and `python scripts\careers_check.py`.
 - Review confirmed broken links and redirects to different domains. Check blocked, timed-out, rate-limited, or robots-disallowed URLs manually; do not call those broken based on the automated check.
 - Review candidate rows before changing verification or hiring fields. Do not mark a hiring status Open based only on the presence of a careers page.
 
@@ -29,5 +29,5 @@ The public directory shows 273 candidate records. All remain `verified=false`, a
 2. Read the workflow log and the updater's explicit rejection reason.
 3. Check source ownership, timeouts, HTTP status, content type, response structure, date values, failure ratio, and total-job drop. A failed company must not turn into No openings.
 4. Fix or remove only a source that has been rechecked from the company's official site; never guess a board token.
-5. Re-run `python -m pytest -q`, `python scripts\validate.py`, and `python scripts\jobs_update.py` with verified configuration before allowing another publish.
+5. Re-run `python -m pytest -q`, `python scripts\validate.py`, `python scripts\jobs_update.py`, and `python scripts\careers_check.py` with verified configuration before allowing another publish.
 6. If a valid update cannot be produced, leave the prior file in place and let stale statuses become Not confirmed.
