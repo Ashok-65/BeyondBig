@@ -262,12 +262,12 @@ def test_support_button_is_visible_with_the_placeholder(client, monkeypatch):
 
 
 def test_direct_upi_id_generates_qr_and_app_link(client, monkeypatch):
-    monkeypatch.setitem(app.config, "UPI_ID", "ashok@okaxis")
-    monkeypatch.setitem(app.config, "UPI_PAYEE_NAME", "Ashok")
+    monkeypatch.setitem(app.config, "UPI_ID", "beyongbig@axl")
+    monkeypatch.setitem(app.config, "UPI_PAYEE_NAME", "BeyondBig")
     response = client.get("/")
-    assert b'data-upi-uri="upi://pay?pa=ashok@okaxis&pn=Ashok&cu=INR"' in response.data
+    assert b'data-upi-uri="upi://pay?pa=beyongbig@axl&pn=BeyondBig&cu=INR"' in response.data
     assert b"Pay with UPI app" in response.data
-    assert b"ashok@okaxis" in response.data
+    assert b"beyongbig@axl" in response.data
 
 
 def test_company_detail_and_saved_routes(client):

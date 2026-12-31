@@ -24,8 +24,8 @@ app.config["PAYMENT_LINK"] = os.environ.get(
     "PAYMENT_LINK",
     DEFAULT_PAYMENT_LINK,
 )
-app.config["UPI_ID"] = os.environ.get("UPI_ID", "")
-app.config["UPI_PAYEE_NAME"] = os.environ.get("UPI_PAYEE_NAME", "Ashok")
+app.config["UPI_ID"] = os.environ.get("UPI_ID", "beyongbig@axl")
+app.config["UPI_PAYEE_NAME"] = os.environ.get("UPI_PAYEE_NAME", "BeyondBig")
 
 
 @app.context_processor
