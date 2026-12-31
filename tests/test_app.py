@@ -272,10 +272,16 @@ def test_direct_upi_id_generates_qr_and_app_link(client, monkeypatch):
     assert b"beyongbig@axl" in response.data
     assert b"Fuel the BeyondBig build" in response.data
     assert b"Take me to UPI" in response.data
-    assert b"I\xe2\x80\x99m buying the coffee" in response.data
+    assert b"I\xe2\x80\x99m buying the coffee" not in response.data
     assert b"Coffee first. Debugging second. Hiring links always." in response.data
     assert b"Current status:" not in response.data
     assert b"On laptop, scan the QR with your phone or copy the UPI ID." in response.data
+
+
+def test_core_it_switch_keeps_explore_section(client):
+    response = client.get("/")
+    assert b'href="/?track=core#explore"' in response.data
+    assert b'href="/?track=it#explore"' in response.data
 
 
 def test_company_detail_and_saved_routes(client):

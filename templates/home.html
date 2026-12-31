@@ -3,6 +3,19 @@
 {% from "_icons.html" import alert_icon, arrow_icon, building_icon, check_icon, location_icon, search_icon %}
 
 {% block title %}Fresher jobs in Hyderabad | BeyondBig{% endblock %}
+{% block meta_description %}Find fresher jobs in Hyderabad, entry-level IT jobs, core jobs, graduate jobs, internships, company careers pages, and official applications through the BeyondBig Hyderabad company directory.{% endblock %}
+{% block og_title %}Fresher jobs in Hyderabad | BeyondBig{% endblock %}
+{% block og_description %}Explore Hyderabad companies, fresher jobs, graduate jobs, entry-level IT and core openings, and official careers pages on BeyondBig.{% endblock %}
+{% block twitter_title %}Fresher jobs in Hyderabad | BeyondBig{% endblock %}
+{% block twitter_description %}Explore Hyderabad companies, fresher jobs, graduate jobs, entry-level IT and core openings, and official careers pages on BeyondBig.{% endblock %}
+{% block structured_data %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"WebSite","@id":"{{ canonical_url }}#website","url":"{{ canonical_url }}","name":"BeyondBig","description":"Hyderabad company directory and fresher job search","inLanguage":"en","potentialAction":{"@type":"SearchAction","target":"{{ canonical_url }}companies?q={search_term_string}","query-input":"required name=search_term_string"}},
+ {"@type":"Organization","@id":"{{ canonical_url }}#organization","name":"BeyondBig","url":"{{ canonical_url }}","description":"Hyderabad-focused directory for companies, official careers pages, and fresher job information"}
+]}
+</script>
+{% endblock %}
 
 {% block content %}
 <section class="hero">
@@ -224,8 +237,8 @@
       <p>Choose a field to find companies.</p>
     </div>
     <div class="track-switch" aria-label="Choose company track">
-      <a class="{{ 'active' if track == 'core' else '' }}" href="{{ url_for('home', track='core') }}">Core</a>
-      <a class="{{ 'active' if track == 'it' else '' }}" href="{{ url_for('home', track='it') }}">IT &amp; Software</a>
+      <a class="{{ 'active' if track == 'core' else '' }}" href="{{ url_for('home', track='core') }}#explore">Core</a>
+      <a class="{{ 'active' if track == 'it' else '' }}" href="{{ url_for('home', track='it') }}#explore">IT &amp; Software</a>
     </div>
   </div>
 

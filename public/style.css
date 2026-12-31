@@ -233,10 +233,6 @@ a { color: var(--terracotta-dark); }
   stroke-width: 1.7;
 }
 
-.donation-icon svg path:first-child {
-  fill: currentColor;
-  stroke: none;
-}
 
 .donation-dialog h2 {
   margin: 8px 0 12px;
@@ -342,15 +338,26 @@ a { color: var(--terracotta-dark); }
 
 .upi-heading {
   display: grid;
-  gap: 3px;
+  gap: 5px;
   margin: 4px 0 12px;
+  padding: 13px 15px;
+  border: 1px solid #e4b879;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #fff7e7, #ffe4b6);
   color: var(--muted);
   font-size: 12px;
 }
 
+.upi-heading span {
+  color: #71341f;
+  font-size: 15px;
+  font-weight: 900;
+  letter-spacing: 0.01em;
+}
+
 .upi-heading strong {
   color: var(--text);
-  font-size: 13px;
+  font-size: 12px;
 }
 
 .upi-qr {
@@ -437,60 +444,17 @@ a { color: var(--terracotta-dark); }
   stroke-width: 1.8;
 }
 
-.coffee-link {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 48px;
-  margin-top: 16px;
-  padding: 0 16px;
-  border: 1px solid #d7ad75;
-  border-radius: 999px;
-  background: #fff8e9;
-  color: var(--terracotta-dark);
-  font-size: 13px;
-  font-weight: 800;
-  text-decoration-color: #d7ad75;
-  text-underline-offset: 4px;
-}
-
-.coffee-link svg {
-  width: 21px;
-  height: 21px;
-  margin-right: 8px;
-  fill: none;
-  stroke: currentColor;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  stroke-width: 1.8;
-}
-
-.coffee-link:hover,
-.coffee-link:focus-visible {
-  background: #ffedce;
-  color: var(--terracotta);
-  text-decoration-thickness: 2px;
-}
-
-:root[data-theme="dark"] .coffee-link {
-  border-color: #d8b57f;
-  background: #2a302c;
-  color: #ffe6bf !important;
-}
-
-:root[data-theme="dark"] .coffee-link:hover,
-:root[data-theme="dark"] .coffee-link:focus-visible {
-  background: #39423b;
-  color: #fff4df !important;
-}
-
-.coffee-link::after {
-  margin-left: 8px;
-  content: "→";
-}
-
 :root[data-theme="dark"] .coffee-humor {
   color: #e2c79f;
+}
+
+:root[data-theme="dark"] .upi-heading {
+  border-color: #8d6a3f;
+  background: linear-gradient(135deg, #30291f, #3a3023);
+}
+
+:root[data-theme="dark"] .upi-heading span {
+  color: #ffd99a;
 }
 
 @media (max-width: 520px) {
