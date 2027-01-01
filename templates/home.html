@@ -33,9 +33,6 @@
     <div class="hero-hiring-indicator" role="status" aria-label="Companies hiring now">
       <span class="hero-hiring-dot" aria-hidden="true"></span>
       <strong>Hiring companies ({{ active_hiring_companies|length }}):</strong>
-      {% for company in active_hiring_companies %}
-        <a href="{{ url_for('company_detail', slug=company.slug) }}">{{ company.name }} ({{ company.live_open_roles }} open {{ "job" if company.live_open_roles == 1 else "jobs" }})</a>{% if not loop.last %}<span aria-hidden="true"> - </span>{% endif %}
-      {% endfor %}
     </div>
     {% elif monitor_status.active %}
     <div class="hero-hiring-indicator hero-hiring-muted" role="status">No monitored company has open jobs now</div>
@@ -70,10 +67,8 @@
         Hiring checks are stale or unavailable. Check again later.
       {% endif %}
     </span>
-    {% if active_hiring_companies|length == 1 %}
-    <a class="stat-cta" href="{{ url_for('company_detail', slug=active_hiring_companies[0].slug) }}">See {{ active_hiring_companies[0].name }} jobs</a>
-    {% elif active_hiring_companies %}
-    <a class="stat-cta" href="{{ url_for('companies', status='open') }}">See hiring companies</a>
+    {% if active_hiring_companies %}
+    <a class="stat-cta" href="{{ url_for('companies', status='open') }}">See all open jobs</a>
     {% endif %}
     <span class="stat-orbit" aria-hidden="true"><i></i><i></i><i></i></span>
   </div>
@@ -94,11 +89,9 @@
       <strong>{{ "Live checks active" if monitor_status.active else "Live checks need attention" }}</strong>
       <small>
         {% if monitor_status.active %}
-          Monitoring {{ monitor_status.source_count }} {{ "company" if monitor_status.source_count == 1 else "companies" }}  -  scheduled to refresh twice daily  - 
+          Monitoring {{ monitor_status.source_count }} {{ "company" if monitor_status.source_count == 1 else "companies" }}  -  scheduled to refresh twice daily  -
           {% if active_hiring_companies %}
-            {% for company in active_hiring_companies %}
-              <a href="{{ url_for('company_detail', slug=company.slug) }}">{{ company.name }}: {{ company.live_open_roles }} open Hyderabad {{ "job" if company.live_open_roles == 1 else "jobs" }}</a>{% if not loop.last %}  -  {% endif %}
-            {% endfor %}
+            {{ active_hiring_companies|length }} {{ "company" if active_hiring_companies|length == 1 else "companies" }} currently hiring
           {% else %}
             No open Hyderabad jobs found in checked feeds
           {% endif %}

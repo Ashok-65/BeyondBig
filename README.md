@@ -6,13 +6,13 @@ BeyondBig is a Hyderabad-focused directory for Core and IT companies, official c
 
 The public directory shows 273 candidate company records. A listing is not proof that a company still has an office in Hyderabad or is hiring. All records remain `verified=false`; check each company's own website for current details.
 
-Six official Greenhouse feeds are configured: Zenoti, Yext, HighRadius, Druva, Turing, and Fulcrum GT. They are checked twice a day. The home page shows current open roles separately from confirmed fresher jobs, lists current openings with their last-check date, and names monitored employers only while every configured feed check is fresh. A feed does not provide application deadlines, so the page says when a deadline is not listed rather than guessing. These roles are not automatically classified as fresher jobs. Other companies stay Not confirmed unless a current manual check supports a status.
+Six official Greenhouse feeds are configured: Zenoti, Yext, HighRadius, Druva, Turing, and Fulcrum GT. They are checked twice a day. The home page shows hiring counts in its brief status indicators and lists current openings with their last-check date; employer names remain with the opening listings. A feed does not provide application deadlines, so the page says when a deadline is not listed rather than guessing. These roles are not automatically classified as fresher jobs. Other companies stay Not confirmed unless a current manual check supports a status.
 
 The careers-link checker has reported broken links and cross-domain redirects that still need review. Blocked requests, timeouts, and robots.txt restrictions are manual checks, not confirmed broken links. See [PRELAUNCH_REPORT.md](./PRELAUNCH_REPORT.md) for launch blockers.
 
 ## Pages and features
 
-- Home: company tracks, search suggestions, a top-of-page hiring indicator, current hiring cards with job links and check dates, confirmed fresher openings, live-feed status, company types, and areas.
+- Home: company tracks, search suggestions, a count-only top-of-page hiring indicator, current hiring cards with job links and check dates, confirmed fresher openings, live-feed status, company types, and areas.
 - Companies: searchable directory, Core/IT and company-profile filters, advanced filters, removable filter chips, cards/table views, sorting, pagination, and recent searches.
 - Company details: company fields, hiring status and check time, careers link, and similar companies.
 - Saved: browser-local company shortlist and application-stage tracking.
