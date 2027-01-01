@@ -1,7 +1,12 @@
 ﻿{% extends "base.html" %}
 {% from "_icons.html" import alert_icon, arrow_icon, external_icon, location_icon %}
 
-{% block title %}{{ company.name }} | BeyondBig{% endblock %}
+{% block title %}{{ company.name }} jobs and careers | BeyondBig{% endblock %}
+{% block meta_description %}{{ ("Explore " ~ company.name ~ " in " ~ (company.area or company.city or "Hyderabad") ~ ": company details, Hyderabad hiring status, fresher job checks, and its official careers link.")|truncate(155, True, "") }}{% endblock %}
+{% block og_title %}{{ company.name }} jobs and careers | BeyondBig{% endblock %}
+{% block og_description %}{{ ("Explore " ~ company.name ~ " in " ~ (company.area or company.city or "Hyderabad") ~ ": company details, Hyderabad hiring status, fresher job checks, and its official careers link.")|truncate(155, True, "") }}{% endblock %}
+{% block twitter_title %}{{ company.name }} jobs and careers | BeyondBig{% endblock %}
+{% block twitter_description %}{{ ("Explore " ~ company.name ~ " in " ~ (company.area or company.city or "Hyderabad") ~ ": company details, Hyderabad hiring status, fresher job checks, and its official careers link.")|truncate(155, True, "") }}{% endblock %}
 
 {% block content %}
 <article class="company-detail">

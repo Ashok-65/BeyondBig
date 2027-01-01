@@ -2,7 +2,12 @@
 {% from "_company_card.html" import company_card %}
 {% from "_icons.html" import arrow_icon, external_icon, location_icon %}
 
-{% block title %}{% if filters.q %}{{ filters.q }} results | BeyondBig{% else %}Companies | BeyondBig{% endif %}{% endblock %}
+{% block title %}{% if filters.q %}{{ filters.q }} results | BeyondBig{% else %}Hyderabad companies and careers | BeyondBig{% endif %}{% endblock %}
+{% block meta_description %}{% if filters.q %}{{ ("Search Hyderabad companies for " ~ filters.q ~ ". Compare company profiles, hiring status, fresher checks, and official careers links on BeyondBig.")|truncate(155, True, "") }}{% else %}Browse {{ company_count }} Hyderabad companies by industry, area, and job track. Check hiring and fresher status, then visit official careers pages.{% endif %}{% endblock %}
+{% block og_title %}{% if filters.q %}{{ filters.q }} results | BeyondBig{% else %}Hyderabad companies and careers | BeyondBig{% endif %}{% endblock %}
+{% block og_description %}{% if filters.q %}{{ ("Search Hyderabad companies for " ~ filters.q ~ ". Compare company profiles, hiring status, fresher checks, and official careers links on BeyondBig.")|truncate(155, True, "") }}{% else %}Browse {{ company_count }} Hyderabad companies by industry, area, and job track. Check hiring and fresher status, then visit official careers pages.{% endif %}{% endblock %}
+{% block twitter_title %}{% if filters.q %}{{ filters.q }} results | BeyondBig{% else %}Hyderabad companies and careers | BeyondBig{% endif %}{% endblock %}
+{% block twitter_description %}{% if filters.q %}{{ ("Search Hyderabad companies for " ~ filters.q ~ ". Compare company profiles, hiring status, fresher checks, and official careers links on BeyondBig.")|truncate(155, True, "") }}{% else %}Browse {{ company_count }} Hyderabad companies by industry, area, and job track. Check hiring and fresher status, then visit official careers pages.{% endif %}{% endblock %}
 
 {% block content %}
 <section class="page-heading">

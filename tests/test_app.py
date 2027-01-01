@@ -1,5 +1,6 @@
 import csv
 import json
+import re
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
@@ -48,6 +49,73 @@ def test_home_route(client):
     assert b'aria-current="page"' in response.data
     assert b"Go back" not in response.data
     assert b"Refresh page" not in response.data
+
+
+@pytest.mark.parametrize(
+    ("path", "title", "description_fragment"),
+    [
+        ("/", "Fresher jobs in Hyderabad | BeyondBig", "Find fresher jobs and graduate roles"),
+        ("/companies", "Hyderabad companies and careers | BeyondBig", "Hyderabad companies by industry"),
+        ("/about", "How BeyondBig checks Hyderabad jobs | BeyondBig", "Learn how BeyondBig checks"),
+        ("/companies/zenoti", "Zenoti jobs and careers | BeyondBig", "Explore Zenoti in"),
+    ],
+)
+def test_indexable_pages_have_relevant_seo_metadata(client, path, title, description_fragment):
+    response = client.get(path)
+
+    assert response.status_code == 200
+    html = response.data.decode("utf-8")
+    assert f"<title>{title}</title>" in html
+    description = re.search(r'<meta name="description" content="([^"]+)">', html)
+    assert description
+    assert description_fragment in description.group(1)
+    assert len(description.group(1)) <= 160
+    assert f'<meta property="og:title" content="{title}">' in html
+    assert f'<meta name="twitter:title" content="{title}">' in html
+    assert f'<meta name="robots" content="index, follow">' in html
+    assert f'<link rel="canonical" href="http://localhost{path}">' in html
+    for name in ("og:description", "twitter:description"):
+        social_description = re.search(
+            rf'<meta (?:property|name)="{re.escape(name)}" content="([^"]+)">',
+            html,
+        )
+        assert social_description
+        assert social_description.group(1) == description.group(1)
+
+
+def test_saved_page_is_noindex(client):
+    response = client.get("/saved")
+
+    assert response.status_code == 200
+    assert b'<meta name="robots" content="noindex, nofollow">' in response.data
+
+
+def test_homepage_has_valid_search_action_structured_data(client):
+    response = client.get("/")
+    structured_data = re.search(
+        rb'<script type="application/ld\+json">\s*(.*?)\s*</script>',
+        response.data,
+        re.DOTALL,
+    )
+
+    assert structured_data
+    data = json.loads(structured_data.group(1))
+    website = next(item for item in data["@graph"] if item["@type"] == "WebSite")
+    assert website["potentialAction"]["target"].endswith(
+        "/companies?q={search_term_string}"
+    )
+
+
+def test_search_result_meta_description_is_bounded(client):
+    response = client.get("/companies?q=" + "x" * 500)
+    description = re.search(
+        rb'<meta name="description" content="([^"]+)">',
+        response.data,
+    )
+
+    assert response.status_code == 200
+    assert description
+    assert len(description.group(1)) <= 155
 
 
 @pytest.mark.parametrize(
