@@ -1,9 +1,9 @@
 {
-  "last_run": "2027-01-01T09:09:56.620152Z",
+  "last_run": "2027-01-01T21:36:46.722243Z",
   "companies": {
     "abb": {
       "careers_url": "https://global.abb/careers",
-      "checked_at": "2027-01-01T08:35:20.734181Z",
+      "checked_at": "2027-01-01T20:58:50.197014Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -11,7 +11,7 @@
     },
     "accenture": {
       "careers_url": "https://accenture.com/careers",
-      "checked_at": "2027-01-01T08:35:00.668991Z",
+      "checked_at": "2027-01-01T20:58:31.812946Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -19,7 +19,7 @@
     },
     "access-healthcare": {
       "careers_url": "https://www.accesshealthcare.com/careers/",
-      "checked_at": "2027-01-01T08:37:34.084866Z",
+      "checked_at": "2027-01-01T21:01:20.693538Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -27,7 +27,7 @@
     },
     "adani-defence-aerospace": {
       "careers_url": "https://www.adani.com/careers",
-      "checked_at": "2027-01-01T08:33:07.233566Z",
+      "checked_at": "2027-01-01T20:56:25.392703Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -35,7 +35,7 @@
     },
     "adp": {
       "careers_url": "https://adp.com/careers",
-      "checked_at": "2027-01-01T08:34:55.002904Z",
+      "checked_at": "2027-01-01T20:58:25.176796Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -43,7 +43,7 @@
     },
     "aes": {
       "careers_url": "https://aes.com/careers",
-      "checked_at": "2027-01-01T08:35:39.736211Z",
+      "checked_at": "2027-01-01T20:59:15.012152Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -51,15 +51,15 @@
     },
     "agnikul-cosmos": {
       "careers_url": "https://agnikul.in/careers",
-      "checked_at": "2027-01-01T08:36:41.344938Z",
+      "checked_at": "2027-01-01T21:00:16.819273Z",
       "method": "none",
-      "accessible": false,
+      "accessible": true,
       "open_jobs": [],
-      "error": "ConnectTimeout"
+      "error": "no_jobs_found"
     },
     "amara-raja-group": {
       "careers_url": "https://www.amararaja.com/careers",
-      "checked_at": "2027-01-01T08:36:50.703485Z",
+      "checked_at": "2027-01-01T21:00:27.623483Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -89,7 +89,7 @@
     },
     "amazon": {
       "careers_url": "https://www.amazon.jobs/en/location/hyderabad-india",
-      "checked_at": "2027-01-01T08:33:11.813964Z",
+      "checked_at": "2027-01-01T20:56:33.262162Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -124,7 +124,14 @@
         {
           "title": "Log in",
           "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://atoz.amazon.work/en-us/jobs/locations/india/hyderabad?sourceUrl=atoz.amazon&adobe_mc=MCMID%3D33011806865368844547920866058084493602%7CMCORGID%3DCCBC879D5572070E7F000101%2540AdobeOrg%7CTS%3D1798792762#origurl=https%3A%2F%2Fwww.amazon.jobs%2Fen%2Flocation%2Fhyderabad-india",
+          "apply_url": "https://atoz.amazon.work/en-us/jobs/locations/india/hyderabad?sourceUrl=atoz.amazon&adobe_mc=MCMID%3D15887148116868532315706342771623387475%7CMCORGID%3DCCBC879D5572070E7F000101%2540AdobeOrg%7CTS%3D1798837495#origurl=https%3A%2F%2Fwww.amazon.jobs%2Fen%2Flocation%2Fhyderabad-india",
+          "source": "browser_dom",
+          "entry_level": false
+        },
+        {
+          "title": "MHLS Advisor [S]",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://atoz.amazon/en-us/jobs/job/10640522",
           "source": "browser_dom",
           "entry_level": false
         },
@@ -146,13 +153,6 @@
           "title": "NW Deployment Build Lead, GND India Team",
           "location": "Hyderabad/Secunderabad",
           "apply_url": "https://atoz.amazon/en-us/jobs/job/10629218",
-          "source": "browser_dom",
-          "entry_level": false
-        },
-        {
-          "title": "Program Manager II, Process Improvement, ROW HCP",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://atoz.amazon/en-us/jobs/job/10617699",
           "source": "browser_dom",
           "entry_level": false
         },
@@ -280,7 +280,7 @@
     },
     "amd": {
       "careers_url": "https://amd.com/careers",
-      "checked_at": "2027-01-01T08:35:51.229886Z",
+      "checked_at": "2027-01-01T20:59:27.945879Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -288,7 +288,7 @@
     },
     "amgen": {
       "careers_url": "https://careers.amgen.com/en/location/hyderabad-jobs/87/1269750-1254788-1269843/4/2271924200",
-      "checked_at": "2027-01-01T08:33:16.506583Z",
+      "checked_at": "2027-01-01T20:56:39.409826Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -766,7 +766,7 @@
     },
     "amplelogic": {
       "careers_url": "https://www.amplelogic.com/careers#job/applied-ai-llm-engineer",
-      "checked_at": "2027-01-01T08:37:38.228007Z",
+      "checked_at": "2027-01-01T21:01:25.110190Z",
       "method": "browser",
       "accessible": false,
       "open_jobs": [
@@ -796,7 +796,7 @@
     },
     "ananth-technologies": {
       "careers_url": "https://ananthtechnologies.com/careers/",
-      "checked_at": "2027-01-01T08:33:09.085093Z",
+      "checked_at": "2027-01-01T20:56:30.390193Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -804,14 +804,14 @@
     },
     "anjana-engineering-works": {
       "careers_url": "https://www.google.com/search?q=%22Anjana+Engineering+Works%22+Hyderabad+careers",
-      "checked_at": "2027-01-01T08:34:03.624614Z",
+      "checked_at": "2027-01-01T20:57:29.271320Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
         {
           "title": "Why did this happen?",
           "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%2522Anjana%2BEngineering%2BWorks%2522%2BHyderabad%2Bcareers%26sei%3D2mc3a4bnHo_U5NoP3O-_qAs&q=EgSszmdwGNrP3dkGIjAj-7T0BOAhVkfrisbfh-JNk2_nxMPu5WkGt8fJOwCmXioOvE6N6aD0JG9-Uy85kfoyAVJaAUNgurzu1eGU1rMy",
+          "apply_url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%2522Anjana%2BEngineering%2BWorks%2522%2BHyderabad%2Bcareers%26sei%3DixY4a4OyEoud0PEP8tXjIQ&q=EgQUqIBSGIut4NkGIjBl0RXJWWxxUkKFmv3-p-TlBvuSzGSCD_UXGzCREQiUv3VT5l33Sq9veXiKwIpXBo4yAVJaAUNg7JDC2fbn2bJH",
           "source": "browser_dom",
           "entry_level": false
         },
@@ -834,7 +834,7 @@
     },
     "apcin": {
       "careers_url": "https://apcin.com/careers",
-      "checked_at": "2027-01-01T08:36:07.711503Z",
+      "checked_at": "2027-01-01T20:59:40.356455Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -842,7 +842,7 @@
     },
     "apple": {
       "careers_url": "https://apple.com/careers",
-      "checked_at": "2027-01-01T08:35:43.851547Z",
+      "checked_at": "2027-01-01T20:59:17.622314Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -850,7 +850,7 @@
     },
     "aragen-life-sciences": {
       "careers_url": "https://www.aragen.com/careers",
-      "checked_at": "2027-01-01T08:37:13.181761Z",
+      "checked_at": "2027-01-01T21:00:54.291529Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -971,170 +971,22 @@
     },
     "arcesium": {
       "careers_url": "https://arcesium.com/careers",
-      "checked_at": "2027-01-01T08:35:38.674452Z",
-      "method": "browser",
+      "checked_at": "2027-01-01T20:59:14.598653Z",
+      "method": "none",
       "accessible": false,
-      "open_jobs": [
-        {
-          "title": "Opterra Investment Management PlatformAutomate and unify investment lifecycle operations",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.arcesium.com/opterra",
-          "source": "browser_dom",
-          "entry_level": false
-        },
-        {
-          "title": "ReconciliationReconcile data across any asset or external party",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.arcesium.com/opterra/reconciliation",
-          "source": "browser_dom",
-          "entry_level": false
-        },
-        {
-          "title": "Managed ServicesA force multiplier for your financial operations teams",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.arcesium.com/opterra/managed-services",
-          "source": "browser_dom",
-          "entry_level": false
-        },
-        {
-          "title": "Financial Data StackMaster and distribute foundational investment data",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.arcesium.com/opterra/financial-data-stack",
-          "source": "browser_dom",
-          "entry_level": false
-        },
-        {
-          "title": "Aquata Data PlatformData harmonization and analytics platform",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.arcesium.com/aquata-data-platform",
-          "source": "browser_dom",
-          "entry_level": false
-        },
-        {
-          "title": "Data Modeling & IntegrationsSelf-service data models, pipelines, and integrations",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.arcesium.com/aquata-data-platform/data-modeling-integrations",
-          "source": "browser_dom",
-          "entry_level": false
-        },
-        {
-          "title": "Data Quality & HealthNormalized and reliable data; validated and verified",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.arcesium.com/aquata-data-platform/data-quality-for-investment-firms",
-          "source": "browser_dom",
-          "entry_level": false
-        },
-        {
-          "title": "Discovery & GovernanceFull visibility and control over every data asset",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.arcesium.com/aquata-data-platform/data-discovery-governance",
-          "source": "browser_dom",
-          "entry_level": false
-        },
-        {
-          "title": "Prepare Your DataTurn raw data into a trusted source of truth",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.arcesium.com/aquata-data-platform/data-ingestion-and-preparation-tools",
-          "source": "browser_dom",
-          "entry_level": false
-        },
-        {
-          "title": "Analyze & ReportData-Driven Investment Reporting & Data Management",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.arcesium.com/aquata-data-platform/data-driven-investment-reporting",
-          "source": "browser_dom",
-          "entry_level": false
-        },
-        {
-          "title": "Leverage AIHarness Arcesium Intelligence for deeper data value",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.arcesium.com/arcesium-intelligence",
-          "source": "browser_dom",
-          "entry_level": false
-        },
-        {
-          "title": "Automate & ScaleEmpower every team with data-driven reporting",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.arcesium.com/aquata-data-platform/automated-financial-reporting",
-          "source": "browser_dom",
-          "entry_level": false
-        },
-        {
-          "title": "Digital AssetsInstitutional investment operations for digital asset firms",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.arcesium.com/digital-assets",
-          "source": "browser_dom",
-          "entry_level": false
-        },
-        {
-          "title": "Institutional: Asset Managers | Asset OwnersScale confidently with unified data and operations",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.arcesium.com/institutional-asset-managers",
-          "source": "browser_dom",
-          "entry_level": false
-        },
-        {
-          "title": "Product Tours",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.arcesium.com/resources/product-tours",
-          "source": "browser_dom",
-          "entry_level": false
-        },
-        {
-          "title": "Product Updates",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.arcesium.com/resources/product-updates",
-          "source": "browser_dom",
-          "entry_level": false
-        },
-        {
-          "title": "Insights BlogPerspectives on data, operations, and technology for institutional finance.",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.arcesium.com/blogs",
-          "source": "browser_dom",
-          "entry_level": false
-        },
-        {
-          "title": "Data & Governance",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.arcesium.com/blogs/data-governance",
-          "source": "browser_dom",
-          "entry_level": false
-        },
-        {
-          "title": "Finance & Markets",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.arcesium.com/blogs/finance-markets",
-          "source": "browser_dom",
-          "entry_level": false
-        },
-        {
-          "title": "Operations & Growth",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.arcesium.com/blogs/operations-growth",
-          "source": "browser_dom",
-          "entry_level": false
-        },
-        {
-          "title": "Join Us",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.arcesium.com/careers#open-positions",
-          "source": "browser_dom",
-          "entry_level": false
-        }
-      ],
-      "error": null
+      "open_jobs": [],
+      "error": "no_jobs_found"
     },
     "aseiro-industries": {
       "careers_url": "https://www.google.com/search?q=%22Aseiro+Industries+Private+Limited%22+Hyderabad+careers",
-      "checked_at": "2027-01-01T08:34:10.449906Z",
+      "checked_at": "2027-01-01T20:57:36.796106Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
         {
           "title": "Why did this happen?",
           "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%2522Aseiro%2BIndustries%2BPrivate%2BLimited%2522%2BHyderabad%2Bcareers%26sei%3DCGg3a7qcCNPY5NoPzcL6yAY&q=EgSszmdwGIjQ3dkGIjDZdAHDFooVUWOgbVW3sqeZIXjQF_nEp63VCx1zvvHZHRIft_xQkPweKxPZPdPihOEyAVJaAUNglPjxrNOF15gN",
+          "apply_url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%2522Aseiro%2BIndustries%2BPrivate%2BLimited%2522%2BHyderabad%2Bcareers%26sei%3DvBY4a4b-EPuhkPIPteS28Qw&q=EgQUqIBSGLyt4NkGIjBWejVEZbhzwPA4ShYxVUF8ddGkgZDkJ0FBbDlz-N0r2DQ2LKAnY3WOwtBQht27bakyAVJaAUNg2N67w--a0-Iw",
           "source": "browser_dom",
           "entry_level": false
         },
@@ -1157,7 +1009,7 @@
     },
     "astra-microwave-products": {
       "careers_url": "https://astramwp.com/careers",
-      "checked_at": "2027-01-01T08:34:17.782104Z",
+      "checked_at": "2027-01-01T20:57:43.744117Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -1187,7 +1039,7 @@
     },
     "astrazeneca": {
       "careers_url": "https://astrazeneca.com/careers",
-      "checked_at": "2027-01-01T08:35:15.705543Z",
+      "checked_at": "2027-01-01T20:58:46.692379Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -1195,14 +1047,14 @@
     },
     "ats-india": {
       "careers_url": "https://www.google.com/search?q=%22ATS+India+Pvt+Ltd%22+Hyderabad+careers",
-      "checked_at": "2027-01-01T08:34:02.573231Z",
+      "checked_at": "2027-01-01T20:57:29.092871Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
         {
           "title": "Why did this happen?",
           "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%2522ATS%2BIndia%2BPvt%2BLtd%2522%2BHyderabad%2Bcareers%26sei%3D2Gc3a9j9MLDV5NoP683JEQ&q=EgSszmdwGNjP3dkGIjD6EcU7PhDmJi1M1P16y3OTntt0ZvhLcBab8FvouB3EyXAHxEBdsy9r3Ls-Pu8p9OkyAVJaAUNgrM_X1bO9jqyHAQ",
+          "apply_url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%2522ATS%2BIndia%2BPvt%2BLtd%2522%2BHyderabad%2Bcareers%26sei%3DiRY4a4XMHt-u0PEP_dqo8A8&q=EgQUqIBSGImt4NkGIjAX8E4DH9S3WV_abqngw9yYNTSEOcr8xjVW-e5VKh6asCDrdLo8oynIMZSwwLUhqHoyAVJaAUNgjIa_zLiY89sr",
           "source": "browser_dom",
           "entry_level": false
         },
@@ -1225,7 +1077,7 @@
     },
     "aurigene-pharmaceutical-services": {
       "careers_url": "https://www.aurigeneservices.com/careers",
-      "checked_at": "2027-01-01T08:37:16.538587Z",
+      "checked_at": "2027-01-01T21:00:59.277306Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -1233,7 +1085,7 @@
     },
     "aurobindo-pharma": {
       "careers_url": "https://www.aurobindo.com/careers",
-      "checked_at": "2027-01-01T08:37:03.866971Z",
+      "checked_at": "2027-01-01T21:00:45.790698Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -1263,7 +1115,7 @@
     },
     "avantel": {
       "careers_url": "https://www.avantel.in/careers",
-      "checked_at": "2027-01-01T08:34:22.892491Z",
+      "checked_at": "2027-01-01T20:57:46.872584Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -1279,7 +1131,7 @@
     },
     "axis-bank": {
       "careers_url": "https://www.axisbank.com/careers",
-      "checked_at": "2027-01-01T08:37:26.232608Z",
+      "checked_at": "2027-01-01T21:01:16.031995Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -1287,7 +1139,7 @@
     },
     "azad-engineering": {
       "careers_url": "https://azad.in/careers/",
-      "checked_at": "2027-01-01T08:33:06.914856Z",
+      "checked_at": "2027-01-01T20:56:25.176830Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -1310,14 +1162,14 @@
     },
     "balaji-precision-engineering": {
       "careers_url": "https://www.google.com/search?q=%22Balaji+Precision+Engineering%22+Hyderabad+careers",
-      "checked_at": "2027-01-01T08:34:06.385138Z",
+      "checked_at": "2027-01-01T20:57:32.939936Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
         {
           "title": "Why did this happen?",
           "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%2522Balaji%2BPrecision%2BEngineering%2522%2BHyderabad%2Bcareers%26sei%3D4Wc3a9zGA6fa5NoPxtLUiQM&q=EgSszmdwGOHP3dkGIjCwX6aHYl-KsvWROT-7Va0MIKM6dYx2G7202etd9S321Pu1Ulk5ELuBsYmKkYs3ymcyAVJaAUNg3_D-16WO3O-PAQ",
+          "apply_url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%2522Balaji%2BPrecision%2BEngineering%2522%2BHyderabad%2Bcareers%26sei%3DrBY4a-WyEvCM8L0Phpvc2Aw&q=EgQUqIBSGKyt4NkGIjB09yt54bG0tK91QnOQ_qO7uZkEIvz47J_tsXWks-rbqo7nNlQ_dzh4VfbFppMizsQyAVJaAUNg5f6d36C6tfjmAQ",
           "source": "browser_dom",
           "entry_level": false
         },
@@ -1340,7 +1192,7 @@
     },
     "bandhan-bank": {
       "careers_url": "https://bandhanbank.com/careers",
-      "checked_at": "2027-01-01T08:37:34.013564Z",
+      "checked_at": "2027-01-01T21:01:20.258197Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -1348,7 +1200,7 @@
     },
     "bank-of-america": {
       "careers_url": "https://bankofamerica.com/careers",
-      "checked_at": "2027-01-01T08:35:27.812882Z",
+      "checked_at": "2027-01-01T20:59:05.089962Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -1356,7 +1208,7 @@
     },
     "bec-fertilisers": {
       "careers_url": "https://becfertilisers.com/careers",
-      "checked_at": "2027-01-01T08:37:07.683874Z",
+      "checked_at": "2027-01-01T21:00:49.957976Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -1364,7 +1216,7 @@
     },
     "bharat-biotech": {
       "careers_url": "https://www.bharatbiotech.com/careers",
-      "checked_at": "2027-01-01T08:37:03.496150Z",
+      "checked_at": "2027-01-01T21:00:42.427160Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -1372,7 +1224,7 @@
     },
     "bharat-dynamics": {
       "careers_url": "https://bdl-india.in/careers",
-      "checked_at": "2027-01-01T08:33:55.472891Z",
+      "checked_at": "2027-01-01T20:57:19.903504Z",
       "method": "browser",
       "accessible": false,
       "open_jobs": [
@@ -1430,7 +1282,7 @@
     },
     "bharat-dynamics-limited": {
       "careers_url": "https://bdl-india.in/recruitments",
-      "checked_at": "2027-01-01T08:33:07.525623Z",
+      "checked_at": "2027-01-01T20:56:25.955355Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -1586,7 +1438,7 @@
     },
     "bharat-heavy-electricals-limited": {
       "careers_url": "https://careers.bhel.in/index.jsp",
-      "checked_at": "2027-01-01T08:33:08.600353Z",
+      "checked_at": "2027-01-01T20:56:29.911181Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -1594,7 +1446,7 @@
     },
     "bhel-hyderabad": {
       "careers_url": "https://careers.bhel.in/careers",
-      "checked_at": "2027-01-01T08:34:00.917462Z",
+      "checked_at": "2027-01-01T20:57:26.336198Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -1602,7 +1454,7 @@
     },
     "biological-e": {
       "careers_url": "https://biological-e.com/careers",
-      "checked_at": "2027-01-01T08:37:11.278844Z",
+      "checked_at": "2027-01-01T21:00:52.925686Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -1610,7 +1462,7 @@
     },
     "birlasoft": {
       "careers_url": "https://birlasoft.com/careers",
-      "checked_at": "2027-01-01T08:36:13.105023Z",
+      "checked_at": "2027-01-01T20:59:48.470880Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -1618,7 +1470,7 @@
     },
     "bmc-software": {
       "careers_url": "https://www.bmc.com/careers",
-      "checked_at": "2027-01-01T08:36:19.449527Z",
+      "checked_at": "2027-01-01T20:59:58.276282Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -1626,7 +1478,7 @@
     },
     "boeing-tata-boeing-aerospace": {
       "careers_url": "https://jobs.boeing.com/",
-      "checked_at": "2027-01-01T08:33:06.916164Z",
+      "checked_at": "2027-01-01T20:56:25.177565Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -1634,7 +1486,7 @@
     },
     "bristol-myers-squibb": {
       "careers_url": "https://bms.com/careers",
-      "checked_at": "2027-01-01T08:35:14.021517Z",
+      "checked_at": "2027-01-01T20:58:45.933422Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -1642,7 +1494,7 @@
     },
     "broadridge": {
       "careers_url": "https://broadridge.wd5.myworkdayjobs.com/Careers",
-      "checked_at": "2027-01-01T08:33:48.369090Z",
+      "checked_at": "2027-01-01T20:57:11.736972Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -1650,7 +1502,7 @@
     },
     "byteridge": {
       "careers_url": "https://byteridge.turbohire.co/job/publicjobs/OMaaK6bKJGP76%2FRu1HsCq1bYjMQtZbC_UXSY5vRGUR_d7FaGcxUFdt9u7YSA42RX",
-      "checked_at": "2027-01-01T08:34:27.315551Z",
+      "checked_at": "2027-01-01T20:57:58.272401Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -1658,7 +1510,7 @@
     },
     "capgemini": {
       "careers_url": "https://www.capgemini.com/careers/",
-      "checked_at": "2027-01-01T08:33:40.283051Z",
+      "checked_at": "2027-01-01T20:57:00.685158Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -1666,7 +1518,7 @@
     },
     "carrier": {
       "careers_url": "https://carrier.com/careers",
-      "checked_at": "2027-01-01T08:35:17.212500Z",
+      "checked_at": "2027-01-01T20:58:46.972829Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -1674,7 +1526,7 @@
     },
     "carrier-global": {
       "careers_url": "https://carrier.com/careers",
-      "checked_at": "2027-01-01T08:35:21.891004Z",
+      "checked_at": "2027-01-01T20:58:53.261653Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -1682,23 +1534,15 @@
     },
     "centific": {
       "careers_url": "https://centific.wd1.myworkdayjobs.com/Centific_Global/job/India-Office---Hyderabad/Associate-Software-Engineer_JR108807-1",
-      "checked_at": "2027-01-01T08:37:38.393338Z",
-      "method": "browser",
+      "checked_at": "2027-01-01T21:01:25.633527Z",
+      "method": "none",
       "accessible": false,
-      "open_jobs": [
-        {
-          "title": "Skip to main content",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://centific.wd1.myworkdayjobs.com/Centific_Global/job/India-Office---Hyderabad/Associate-Software-Engineer_JR108807-1",
-          "source": "browser_dom",
-          "entry_level": false
-        }
-      ],
-      "error": null
+      "open_jobs": [],
+      "error": "no_jobs_found"
     },
     "chubb": {
       "careers_url": "https://careers.chubb.com/",
-      "checked_at": "2027-01-01T08:33:44.951880Z",
+      "checked_at": "2027-01-01T20:57:04.464235Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -1706,7 +1550,7 @@
     },
     "cibc": {
       "careers_url": "https://www.cibc.com/en/about-cibc/careers.html",
-      "checked_at": "2027-01-01T08:33:48.805959Z",
+      "checked_at": "2027-01-01T20:57:11.984880Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -1714,7 +1558,7 @@
     },
     "cigniti": {
       "careers_url": "https://cigniti.com/careers",
-      "checked_at": "2027-01-01T08:34:42.004905Z",
+      "checked_at": "2027-01-01T20:58:16.449429Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -1722,7 +1566,7 @@
     },
     "cisco": {
       "careers_url": "https://cisco.com/careers",
-      "checked_at": "2027-01-01T08:35:54.034235Z",
+      "checked_at": "2027-01-01T20:59:29.864897Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -1730,7 +1574,7 @@
     },
     "citi": {
       "careers_url": "https://citi.com/careers",
-      "checked_at": "2027-01-01T08:35:26.821122Z",
+      "checked_at": "2027-01-01T20:59:01.433330Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -1738,7 +1582,7 @@
     },
     "cloud4c": {
       "careers_url": "https://cloud4c.com/careers",
-      "checked_at": "2027-01-01T08:36:08.078451Z",
+      "checked_at": "2027-01-01T20:59:41.758665Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -1746,7 +1590,7 @@
     },
     "cognizant": {
       "careers_url": "https://careers.cognizant.com/india-en/",
-      "checked_at": "2027-01-01T08:33:35.246346Z",
+      "checked_at": "2027-01-01T20:56:56.302916Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -2091,7 +1935,7 @@
     },
     "collins-aerospace": {
       "careers_url": "https://www.rtx.com/careers/careers",
-      "checked_at": "2027-01-01T08:34:00.711858Z",
+      "checked_at": "2027-01-01T20:57:26.170672Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -2099,7 +1943,7 @@
     },
     "concentrix": {
       "careers_url": "https://concentrix.com/careers",
-      "checked_at": "2027-01-01T08:35:04.864301Z",
+      "checked_at": "2027-01-01T20:58:35.524800Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -2388,7 +2232,7 @@
     },
     "coreel-technologies": {
       "careers_url": "https://coreel.com/careers",
-      "checked_at": "2027-01-01T08:34:24.416129Z",
+      "checked_at": "2027-01-01T20:57:50.362729Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -2396,7 +2240,7 @@
     },
     "ctrls": {
       "careers_url": "https://www.ctrls.com/careers",
-      "checked_at": "2027-01-01T08:34:32.400108Z",
+      "checked_at": "2027-01-01T20:58:00.112024Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -2404,7 +2248,7 @@
     },
     "cyfuture": {
       "careers_url": "https://cyfuture.com/careers",
-      "checked_at": "2027-01-01T08:36:30.465610Z",
+      "checked_at": "2027-01-01T21:00:13.314160Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -2412,7 +2256,7 @@
     },
     "cyient": {
       "careers_url": "https://www.cyient.careers/",
-      "checked_at": "2027-01-01T08:33:22.623929Z",
+      "checked_at": "2027-01-01T20:56:46.303957Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -2484,10 +2328,45 @@
     },
     "cyient-dlm": {
       "careers_url": "https://careers.cyientdlm.com/jobs/Careers",
-      "checked_at": "2027-01-01T08:33:10.151183Z",
+      "checked_at": "2027-01-01T20:56:32.107350Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
+        {
+          "title": "Associate Engineer - IT Infra",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://careers.cyientdlm.com/jobs/Careers/710042000014650001/Associate-Engineer---IT-Infra?source=CareerSite",
+          "source": "browser_dom",
+          "entry_level": false
+        },
+        {
+          "title": "Process Engineer",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://careers.cyientdlm.com/jobs/Careers/710042000015028008/Process-Engineer?source=CareerSite",
+          "source": "browser_dom",
+          "entry_level": false
+        },
+        {
+          "title": "Supervisor - Production",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://careers.cyientdlm.com/jobs/Careers/710042000013738178/Supervisor---Production?source=CareerSite",
+          "source": "browser_dom",
+          "entry_level": false
+        },
+        {
+          "title": "Engineer - Supplier Quality Mech",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://careers.cyientdlm.com/jobs/Careers/710042000012709019/Engineer---Supplier-Quality-Mech?source=CareerSite",
+          "source": "browser_dom",
+          "entry_level": false
+        },
+        {
+          "title": "Executive – Purchase",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://careers.cyientdlm.com/jobs/Careers/710042000011420067/Executive-%E2%80%93-Purchase?source=CareerSite",
+          "source": "browser_dom",
+          "entry_level": false
+        },
         {
           "title": "Engineer Quality",
           "location": "Hyderabad/Secunderabad",
@@ -2496,16 +2375,16 @@
           "entry_level": false
         },
         {
-          "title": "Sr.Engineer - Production",
+          "title": "Manager - Purchase",
           "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://careers.cyientdlm.com/jobs/Careers/710042000015087039/Sr-Engineer---Production?source=CareerSite",
+          "apply_url": "https://careers.cyientdlm.com/jobs/Careers/710042000015726017/Manager---Purchase?source=CareerSite",
           "source": "browser_dom",
           "entry_level": false
         },
         {
-          "title": "Associate Engineer - IT Infra",
+          "title": "Sr.Engineer - Production",
           "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://careers.cyientdlm.com/jobs/Careers/710042000014650001/Associate-Engineer---IT-Infra?source=CareerSite",
+          "apply_url": "https://careers.cyientdlm.com/jobs/Careers/710042000015087039/Sr-Engineer---Production?source=CareerSite",
           "source": "browser_dom",
           "entry_level": false
         },
@@ -2643,13 +2522,6 @@
           "entry_level": false
         },
         {
-          "title": "Process Engineer",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://careers.cyientdlm.com/jobs/Careers/710042000015028008/Process-Engineer?source=CareerSite",
-          "source": "browser_dom",
-          "entry_level": false
-        },
-        {
           "title": "Executive - Sourcing",
           "location": "Hyderabad/Secunderabad",
           "apply_url": "https://careers.cyientdlm.com/jobs/Careers/710042000015152172/Executive---Sourcing?source=CareerSite",
@@ -2674,13 +2546,6 @@
           "title": "Assistant Manager – Component Engineering",
           "location": "Hyderabad/Secunderabad",
           "apply_url": "https://careers.cyientdlm.com/jobs/Careers/710042000011398111/Assistant-Manager-%E2%80%93-Component-Engineering?source=CareerSite",
-          "source": "browser_dom",
-          "entry_level": false
-        },
-        {
-          "title": "Manager - Purchase",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://careers.cyientdlm.com/jobs/Careers/710042000015726017/Manager---Purchase?source=CareerSite",
           "source": "browser_dom",
           "entry_level": false
         },
@@ -2748,13 +2613,6 @@
           "entry_level": false
         },
         {
-          "title": "Executive – Purchase",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://careers.cyientdlm.com/jobs/Careers/710042000011420067/Executive-%E2%80%93-Purchase?source=CareerSite",
-          "source": "browser_dom",
-          "entry_level": false
-        },
-        {
           "title": "Operator - Production",
           "location": "Hyderabad/Secunderabad",
           "apply_url": "https://careers.cyientdlm.com/jobs/Careers/710042000015448059/Operator---Production?source=CareerSite",
@@ -2807,13 +2665,6 @@
           "title": "Senior Engineer - NPI and Engineering",
           "location": "Hyderabad/Secunderabad",
           "apply_url": "https://careers.cyientdlm.com/jobs/Careers/710042000015190087/Senior-Engineer---NPI-and-Engineering?source=CareerSite",
-          "source": "browser_dom",
-          "entry_level": false
-        },
-        {
-          "title": "Supervisor - Production",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://careers.cyientdlm.com/jobs/Careers/710042000013738178/Supervisor---Production?source=CareerSite",
           "source": "browser_dom",
           "entry_level": false
         },
@@ -2895,13 +2746,6 @@
           "entry_level": false
         },
         {
-          "title": "Engineer - Supplier Quality Mech",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://careers.cyientdlm.com/jobs/Careers/710042000012709019/Engineer---Supplier-Quality-Mech?source=CareerSite",
-          "source": "browser_dom",
-          "entry_level": false
-        },
-        {
           "title": "Assistant General Manager – Sales (Automotive EMS)",
           "location": "Hyderabad/Secunderabad",
           "apply_url": "https://careers.cyientdlm.com/jobs/Careers/710042000014219010/Assistant-General-Manager-%E2%80%93-Sales-Automotive-EMS-?source=CareerSite",
@@ -2969,7 +2813,7 @@
     },
     "darwinbox": {
       "careers_url": "https://darwinbox.com/careers",
-      "checked_at": "2027-01-01T08:34:26.060281Z",
+      "checked_at": "2027-01-01T20:57:51.055072Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -2977,7 +2821,7 @@
     },
     "data-patterns": {
       "careers_url": "https://www.datapatternsindia.com/careers",
-      "checked_at": "2027-01-01T08:34:17.988805Z",
+      "checked_at": "2027-01-01T20:57:46.608929Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -2985,7 +2829,7 @@
     },
     "dazeworks": {
       "careers_url": "https://dazeworks.com/careers",
-      "checked_at": "2027-01-01T08:36:07.616887Z",
+      "checked_at": "2027-01-01T20:59:39.913649Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -2993,7 +2837,7 @@
     },
     "dell-technologies": {
       "careers_url": "https://dell.com/careers",
-      "checked_at": "2027-01-01T08:35:51.850596Z",
+      "checked_at": "2027-01-01T20:59:28.273986Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -3001,7 +2845,7 @@
     },
     "deloitte": {
       "careers_url": "https://www.deloitte.com/in/en/careers.html",
-      "checked_at": "2027-01-01T08:33:14.256028Z",
+      "checked_at": "2027-01-01T20:56:36.580443Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -3009,7 +2853,7 @@
     },
     "deutsche-bank": {
       "careers_url": "https://db.com/careers",
-      "checked_at": "2027-01-01T08:35:27.873968Z",
+      "checked_at": "2027-01-01T20:59:06.522859Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -3017,7 +2861,7 @@
     },
     "dhruva-space": {
       "careers_url": "https://www.dhruvaspace.com/careers",
-      "checked_at": "2027-01-01T08:33:06.921918Z",
+      "checked_at": "2027-01-01T20:56:25.190584Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -3082,7 +2926,7 @@
     },
     "diebold-nixdorf": {
       "careers_url": "https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20888",
-      "checked_at": "2027-01-01T08:37:40.789665Z",
+      "checked_at": "2027-01-01T21:01:30.334665Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -3090,7 +2934,7 @@
     },
     "digilogic-systems": {
       "careers_url": "https://digilogicsystems.com/careers",
-      "checked_at": "2027-01-01T08:34:00.556517Z",
+      "checked_at": "2027-01-01T20:57:25.295223Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -3204,7 +3048,7 @@
     },
     "digitals-ai": {
       "careers_url": "https://apply.workable.com/digitals/j/DFC5FDEFE5/",
-      "checked_at": "2027-01-01T08:37:40.328997Z",
+      "checked_at": "2027-01-01T21:01:30.276735Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -3248,7 +3092,7 @@
     },
     "divi-s-laboratories": {
       "careers_url": "https://www.divislabs.com/careers",
-      "checked_at": "2027-01-01T08:36:58.307472Z",
+      "checked_at": "2027-01-01T21:00:38.059840Z",
       "method": "browser",
       "accessible": false,
       "open_jobs": [
@@ -3292,7 +3136,7 @@
     },
     "dr-reddy-s-laboratories": {
       "careers_url": "https://www.drreddys.com/careers",
-      "checked_at": "2027-01-01T08:36:56.357153Z",
+      "checked_at": "2027-01-01T21:00:35.943592Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -3300,14 +3144,14 @@
     },
     "dreamzeal-technologies": {
       "careers_url": "https://www.google.com/search?q=%22Dreamzeal+Technologies+Pvt+Ltd%22+Hyderabad+careers",
-      "checked_at": "2027-01-01T08:34:05.043222Z",
+      "checked_at": "2027-01-01T20:57:31.142771Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
         {
           "title": "Why did this happen?",
           "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%2522Dreamzeal%2BTechnologies%2BPvt%2BLtd%2522%2BHyderabad%2Bcareers%26sei%3D3Wc3a8HmMNDW5NoP55vogAQ&q=EgSszmdwGN3P3dkGIjCizGfM91irneSr7pa9aYR9RkgBC20TzdAwKw8URHgFQZx_rCAjVttwO-v4DPatKygyAVJaAUNg0djFvprrqOVw",
+          "apply_url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%2522Dreamzeal%2BTechnologies%2BPvt%2BLtd%2522%2BHyderabad%2Bcareers%26sei%3DlBY4a_LJCOTl0PEP7N6TwQM&q=EgQUqIBSGJSt4NkGIjAUwRBpXU4GaWatjCZr4alG24HO9XO3GArUR9BeFFCH9uV3dd4GEDCiw-UpHPty1bgyAVJaAUNgyNjstJGRgY-WAQ",
           "source": "browser_dom",
           "entry_level": false
         },
@@ -3330,7 +3174,7 @@
     },
     "druva": {
       "careers_url": "https://druva.com/careers",
-      "checked_at": "2027-01-01T08:36:12.057467Z",
+      "checked_at": "2027-01-01T20:59:46.953694Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -3584,7 +3428,7 @@
     },
     "dupont": {
       "careers_url": "https://dupont.com/careers",
-      "checked_at": "2027-01-01T08:35:17.498019Z",
+      "checked_at": "2027-01-01T20:58:47.165068Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -3592,14 +3436,14 @@
     },
     "dynamake-engineering": {
       "careers_url": "https://www.google.com/search?q=%22Dynamake+Engineering%22+Hyderabad+careers",
-      "checked_at": "2027-01-01T08:34:03.970489Z",
+      "checked_at": "2027-01-01T20:57:30.904841Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
         {
           "title": "Why did this happen?",
           "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%2522Dynamake%2BEngineering%2522%2BHyderabad%2Bcareers%26sei%3D3Gc3a4n8A93l5NoPxLKGgAE&q=EgSszmdwGNzP3dkGIjCNz_aI1tWTgILSIPT3fIGTFClCEpKY2NKKoh_CBuw4twz46LnHsxxdISnD0GMQZQ8yAVJaAUNg5MGUgpzZhZ2UAQ",
+          "apply_url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%2522Dynamake%2BEngineering%2522%2BHyderabad%2Bcareers%26sei%3DkhY4a-fMEbHJkPIP3riA8Qw&q=EgQUqIBSGJKt4NkGIjDb6JWkzoljY1BaUV5H-m3dxC6j_H8FnR-moOPJ4zkwXehHXjMpuhgj7hGMh1Dy9NcyAVJaAUNg96HK0NmwxYmvAQ",
           "source": "browser_dom",
           "entry_level": false
         },
@@ -3622,7 +3466,7 @@
     },
     "elbit-systems": {
       "careers_url": "https://elbitsystemscareer.com/",
-      "checked_at": "2027-01-01T08:33:06.922894Z",
+      "checked_at": "2027-01-01T20:56:25.193031Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -3630,15 +3474,15 @@
     },
     "electro-magnetic-works": {
       "careers_url": "https://emwindia.com/careers",
-      "checked_at": "2027-01-01T08:34:24.223811Z",
+      "checked_at": "2027-01-01T20:57:49.986019Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
-      "error": "SSLError"
+      "error": "ConnectTimeout"
     },
     "epam": {
       "careers_url": "https://epam.com/careers",
-      "checked_at": "2027-01-01T08:36:13.006596Z",
+      "checked_at": "2027-01-01T20:59:48.260556Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -3646,7 +3490,7 @@
     },
     "epig": {
       "careers_url": "https://epiginfra.com/careers",
-      "checked_at": "2027-01-01T08:36:28.620708Z",
+      "checked_at": "2027-01-01T21:00:11.426106Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -3654,7 +3498,7 @@
     },
     "equifax": {
       "careers_url": "https://equifax.com/careers",
-      "checked_at": "2027-01-01T08:35:31.235399Z",
+      "checked_at": "2027-01-01T20:59:12.838624Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -3662,7 +3506,7 @@
     },
     "eurofins-advinus": {
       "careers_url": "https://www.eurofins.in/careers",
-      "checked_at": "2027-01-01T08:37:17.812290Z",
+      "checked_at": "2027-01-01T21:01:03.165415Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -3670,14 +3514,14 @@
     },
     "exodrone-systems": {
       "careers_url": "https://www.google.com/search?q=%22Exodrone+Systems%22+Hyderabad+careers",
-      "checked_at": "2027-01-01T08:34:08.907307Z",
+      "checked_at": "2027-01-01T20:57:34.168623Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
         {
           "title": "Why did this happen?",
           "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%2522Exodrone%2BSystems%2522%2BHyderabad%2Bcareers%26sei%3D9Wc3a7SPN8TV5NoP3ZCuiQI&q=EgSszmdwGPbP3dkGIjBY9evsdZmDZplU7zs7lJ5vTWFQuLPSYIJR-Jc9lxCeylM6Fy4V1I6g8dry6BLICwAyAVJaAUNg2OarzMG1_PTBAQ",
+          "apply_url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%2522Exodrone%2BSystems%2522%2BHyderabad%2Bcareers%26sei%3DrxY4a_yMOrGh0PEPlaiw0Aw&q=EgQUqIBSGLCt4NkGIjBA5OxM7Kbad7Cqjl8cNoSOZv72aVio28tDrf_zvMPa7BrO2vn7ig8dqnuknCeglU8yAVJaAUNgrp2Br7LD3ZRx",
           "source": "browser_dom",
           "entry_level": false
         },
@@ -3700,7 +3544,7 @@
     },
     "experian": {
       "careers_url": "https://experian.com/careers",
-      "checked_at": "2027-01-01T08:35:28.941337Z",
+      "checked_at": "2027-01-01T20:59:07.674338Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -3708,7 +3552,7 @@
     },
     "ey": {
       "careers_url": "https://ey.com/careers",
-      "checked_at": "2027-01-01T08:36:17.250395Z",
+      "checked_at": "2027-01-01T20:59:57.616291Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -3716,7 +3560,7 @@
     },
     "firstsource": {
       "careers_url": "https://www.firstsource.com/careers",
-      "checked_at": "2027-01-01T08:33:44.027605Z",
+      "checked_at": "2027-01-01T20:57:04.015831Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -3724,7 +3568,7 @@
     },
     "fis": {
       "careers_url": "https://fisglobal.com/careers",
-      "checked_at": "2027-01-01T08:35:07.311061Z",
+      "checked_at": "2027-01-01T20:58:38.433366Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -3732,7 +3576,7 @@
     },
     "fiserv": {
       "careers_url": "https://fiserv.com/careers",
-      "checked_at": "2027-01-01T08:35:11.512351Z",
+      "checked_at": "2027-01-01T20:58:38.631642Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -3740,7 +3584,7 @@
     },
     "franklin-templeton": {
       "careers_url": "https://franklintempletonindia.com/careers",
-      "checked_at": "2027-01-01T08:35:12.147391Z",
+      "checked_at": "2027-01-01T20:58:38.738585Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -3748,7 +3592,7 @@
     },
     "freshworks": {
       "careers_url": "https://freshworks.com/careers",
-      "checked_at": "2027-01-01T08:35:56.185410Z",
+      "checked_at": "2027-01-01T20:59:33.350688Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -3756,14 +3600,14 @@
     },
     "frizair": {
       "careers_url": "https://www.google.com/search?q=%22Frizair+Private+Limited%22+Hyderabad+careers",
-      "checked_at": "2027-01-01T08:34:10.912682Z",
+      "checked_at": "2027-01-01T20:57:36.889454Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
         {
           "title": "Why did this happen?",
           "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%2522Frizair%2BPrivate%2BLimited%2522%2BHyderabad%2Bcareers%26sei%3DCWg3a5WpNvKf5NoP1tuhyAQ&q=EgSszmdwGIrQ3dkGIjBun3TNdPMllzA_AKlkDKqsYr223uZF0oUDH1X0upcQNNXKRHg2jmRexZaPWcEYZf4yAVJaAUNgsJSWoK-v15vIAQ",
+          "apply_url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%2522Frizair%2BPrivate%2BLimited%2522%2BHyderabad%2Bcareers%26sei%3DvxY4a9X6I_ud0PEP-OGe0Q8&q=EgQUqIBSGL-t4NkGIjBI-3mcOGrBlb5-Ro2avlexbBbcnfAD24DND5-2cP9VLvKbCOCV3alLflvCo411lQEyAVJaAUNgrd_vjdOovdvRAQ",
           "source": "browser_dom",
           "entry_level": false
         },
@@ -3786,7 +3630,7 @@
     },
     "fulcrum-gt": {
       "careers_url": "https://fulcrumgt.com/careers",
-      "checked_at": "2027-01-01T08:34:40.444703Z",
+      "checked_at": "2027-01-01T20:58:13.833334Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -3794,14 +3638,14 @@
     },
     "gate-manufacturing": {
       "careers_url": "https://www.google.com/search?q=%22Gate+Manufacturing+Pvt+Ltd%22+Hyderabad+careers",
-      "checked_at": "2027-01-01T08:34:09.559017Z",
+      "checked_at": "2027-01-01T20:57:35.192560Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
         {
           "title": "Why did this happen?",
           "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%2522Gate%2BManufacturing%2BPvt%2BLtd%2522%2BHyderabad%2Bcareers%26sei%3D_mc3a7Ys69Lk2g-AlbKQDw&q=EgSszmdwGP7P3dkGIjCb2bdGHMec4Ut1vhfUK3ohFCBDYueZayKPBwl3BLWhwteG2YW5aN6dro-HZL0yDggyAVJaAUNgm8LGxLWExMx5",
+          "apply_url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%2522Gate%2BManufacturing%2BPvt%2BLtd%2522%2BHyderabad%2Bcareers%26sei%3DtxY4a6LmE9S6kPIP4unquQg&q=EgQUqIBSGLet4NkGIjAVIQ98NVVpRoPY3fgZOmhT6OFNoLnvSmRH2FlaRIwfR8MfY0sMvKNZPJlPO2ikIGMyAVJaAUNg8qWC16bCoq5_",
           "source": "browser_dom",
           "entry_level": false
         },
@@ -3824,7 +3668,7 @@
     },
     "ge-aerospace": {
       "careers_url": "https://careers.geaerospace.com/global/en",
-      "checked_at": "2027-01-01T08:33:06.919154Z",
+      "checked_at": "2027-01-01T20:56:25.182645Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -3832,7 +3676,7 @@
     },
     "genpact": {
       "careers_url": "https://genpact.com/careers",
-      "checked_at": "2027-01-01T08:35:02.274031Z",
+      "checked_at": "2027-01-01T20:58:32.279550Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -3840,14 +3684,14 @@
     },
     "geometric-precision-manufacturing": {
       "careers_url": "https://www.google.com/search?q=%22Geometric+Precision+Manufacturing+Private+Limited%22+Hyderabad+careers",
-      "checked_at": "2027-01-01T08:34:07.868524Z",
+      "checked_at": "2027-01-01T20:57:34.139438Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
         {
           "title": "Why did this happen?",
           "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%2522Geometric%2BPrecision%2BManufacturing%2BPrivate%2BLimited%2522%2BHyderabad%2Bcareers%26sei%3D8mc3a7PUJPPk5NoPz76YmQs&q=EgSszmdwGPLP3dkGIjBwwEJe8yLJ628mmeos8OfxOXU0TXBi-jb-HbYo9bHXVPaDUUjGu8zL_8zuLgVeuL8yAVJaAUNgg_jbo6vjs-9C",
+          "apply_url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%2522Geometric%2BPrecision%2BManufacturing%2BPrivate%2BLimited%2522%2BHyderabad%2Bcareers%26sei%3DsRY4a4-lKrj40PEP6PS7-QM&q=EgQUqIBSGLGt4NkGIjCYYsu9b2844PHePJgb2cGaJMtmvMb93NQwZZztEMHxxEzR7eN8aUOy9k7iLdgq3yAyAVJaAUNg1JLapJnEj_3JAQ",
           "source": "browser_dom",
           "entry_level": false
         },
@@ -3870,7 +3714,7 @@
     },
     "gland-pharma": {
       "careers_url": "https://www.glandpharma.com/careers",
-      "checked_at": "2027-01-01T08:37:01.948877Z",
+      "checked_at": "2027-01-01T21:00:40.141329Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -3878,7 +3722,7 @@
     },
     "globaldata": {
       "careers_url": "https://www.globaldata.com/careers",
-      "checked_at": "2027-01-01T08:36:27.299016Z",
+      "checked_at": "2027-01-01T21:00:09.459154Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -3886,7 +3730,7 @@
     },
     "glory": {
       "careers_url": "https://gloryglobal.pinpointhq.com/postings/0c24169c-4083-42ae-9143-97cf017a2189",
-      "checked_at": "2027-01-01T08:37:39.099169Z",
+      "checked_at": "2027-01-01T21:01:27.427750Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -3894,7 +3738,7 @@
     },
     "gmr-aero-technic": {
       "careers_url": "https://careers.gmrgroup.in/",
-      "checked_at": "2027-01-01T08:33:06.920856Z",
+      "checked_at": "2027-01-01T20:56:25.186062Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -3902,7 +3746,7 @@
     },
     "goldman-sachs": {
       "careers_url": "https://www.goldmansachs.com/careers",
-      "checked_at": "2027-01-01T08:33:12.830049Z",
+      "checked_at": "2027-01-01T20:56:34.406804Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -3910,7 +3754,7 @@
     },
     "google": {
       "careers_url": "https://www.google.com/about/careers/applications/locations/hyderabad/",
-      "checked_at": "2027-01-01T08:33:12.449242Z",
+      "checked_at": "2027-01-01T20:56:34.260470Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -3926,7 +3770,7 @@
     },
     "gridlex": {
       "careers_url": "https://gridlex.com/careers",
-      "checked_at": "2027-01-01T08:36:28.647795Z",
+      "checked_at": "2027-01-01T21:00:11.498644Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -3934,7 +3778,7 @@
     },
     "guidehouse": {
       "careers_url": "https://guidehouse.wd1.myworkdayjobs.com/External/job/IN---Hyderabad/ITGICIT1---IT-Cyber-Security--India--T2_47028",
-      "checked_at": "2027-01-01T08:37:39.980546Z",
+      "checked_at": "2027-01-01T21:01:30.065117Z",
       "method": "browser",
       "accessible": false,
       "open_jobs": [
@@ -3950,7 +3794,7 @@
     },
     "hbl-engineering": {
       "careers_url": "https://hbl.in/careers",
-      "checked_at": "2027-01-01T08:34:14.184294Z",
+      "checked_at": "2027-01-01T20:57:41.982376Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -3958,7 +3802,7 @@
     },
     "hcltech": {
       "careers_url": "https://www.hcltech.com/careers",
-      "checked_at": "2027-01-01T08:33:24.833494Z",
+      "checked_at": "2027-01-01T20:56:47.083520Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -3966,7 +3810,7 @@
     },
     "hdfc-bank": {
       "careers_url": "https://www.hdfcbank.com/careers",
-      "checked_at": "2027-01-01T08:37:25.941117Z",
+      "checked_at": "2027-01-01T21:01:08.505651Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -3974,7 +3818,7 @@
     },
     "heineken": {
       "careers_url": "https://careers.theheinekencompany.com/heineken-business-services-india",
-      "checked_at": "2027-01-01T08:33:20.547761Z",
+      "checked_at": "2027-01-01T20:56:44.043404Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -4907,7 +4751,7 @@
     },
     "hetero-labs": {
       "careers_url": "https://heteroworld.com/careers",
-      "checked_at": "2027-01-01T08:36:55.528112Z",
+      "checked_at": "2027-01-01T21:00:35.606862Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -4915,7 +4759,7 @@
     },
     "highradius": {
       "careers_url": "https://highradius.com/careers",
-      "checked_at": "2027-01-01T08:34:26.892804Z",
+      "checked_at": "2027-01-01T20:57:52.661944Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -4923,15 +4767,15 @@
     },
     "hindustan-aeronautics-limited": {
       "careers_url": "https://hal-india.co.in/career",
-      "checked_at": "2027-01-01T08:33:07.844494Z",
+      "checked_at": "2027-01-01T20:56:26.240232Z",
       "method": "none",
-      "accessible": false,
+      "accessible": true,
       "open_jobs": [],
-      "error": "ConnectionError"
+      "error": "no_jobs_found"
     },
     "hitachi": {
       "careers_url": "https://hitachi.com/careers",
-      "checked_at": "2027-01-01T08:35:21.449755Z",
+      "checked_at": "2027-01-01T20:58:52.475854Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -4939,7 +4783,7 @@
     },
     "honeywell": {
       "careers_url": "https://honeywell.com/careers",
-      "checked_at": "2027-01-01T08:35:15.858630Z",
+      "checked_at": "2027-01-01T20:58:46.845041Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -4947,7 +4791,7 @@
     },
     "hsbc": {
       "careers_url": "https://www.hsbc.com/careers",
-      "checked_at": "2027-01-01T08:33:42.954834Z",
+      "checked_at": "2027-01-01T20:57:02.688195Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -4955,7 +4799,7 @@
     },
     "ibm": {
       "careers_url": "https://ibm.com/careers",
-      "checked_at": "2027-01-01T08:34:57.496463Z",
+      "checked_at": "2027-01-01T20:58:28.779726Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -4963,7 +4807,7 @@
     },
     "icici-bank": {
       "careers_url": "https://www.icicicareers.com/careers",
-      "checked_at": "2027-01-01T08:37:23.956579Z",
+      "checked_at": "2027-01-01T21:01:07.481795Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -4971,7 +4815,7 @@
     },
     "idfc-first-bank": {
       "careers_url": "https://www.idfcbank.com/careers",
-      "checked_at": "2027-01-01T08:37:27.717964Z",
+      "checked_at": "2027-01-01T21:01:17.517436Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -4979,7 +4823,7 @@
     },
     "incepto": {
       "careers_url": "https://incepto.com/careers",
-      "checked_at": "2027-01-01T08:34:34.850698Z",
+      "checked_at": "2027-01-01T20:58:02.873960Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -4987,7 +4831,7 @@
     },
     "indian-immunologicals": {
       "careers_url": "https://www.indimmune.com/careers",
-      "checked_at": "2027-01-01T08:37:05.693416Z",
+      "checked_at": "2027-01-01T21:00:47.527377Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -4995,14 +4839,63 @@
     },
     "infor": {
       "careers_url": "https://careers.infor.com/",
-      "checked_at": "2027-01-01T08:33:45.103889Z",
+      "checked_at": "2027-01-01T20:57:04.954437Z",
       "method": "sitemap",
       "accessible": true,
       "open_jobs": [
         {
-          "title": "Software Engineer, Senior ( Dot net with AWS )",
+          "title": "Business Analyst, Senior",
           "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://careers.infor.com/postings/{'@type': 'PropertyValue', 'name': 'Pinpoint Job Posting ID', 'value': '5861cde1-fc16-4045-a122-66e94a383cda'}",
+          "apply_url": "https://careers.infor.com/postings/{'@type': 'PropertyValue', 'name': 'Pinpoint Job Posting ID', 'value': '25930748-297e-4e0a-94b1-ae9b550b8497'}",
+          "source": "json_ld",
+          "entry_level": false
+        },
+        {
+          "title": "IT Data Engineer, Senior",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://careers.infor.com/postings/{'@type': 'PropertyValue', 'name': 'Pinpoint Job Posting ID', 'value': '9e76b06c-6011-448d-bf93-5d24ccff29fc'}",
+          "source": "json_ld",
+          "entry_level": false
+        },
+        {
+          "title": "Business Systems Analyst(ERP Exp, 3-5Yrs Exp)",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://careers.infor.com/postings/{'@type': 'PropertyValue', 'name': 'Pinpoint Job Posting ID', 'value': 'b71945fb-f873-4208-bf7f-b59e638d3675'}",
+          "source": "json_ld",
+          "entry_level": false
+        },
+        {
+          "title": "Infor WMS Techno-Functional Consultant",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://careers.infor.com/postings/{'@type': 'PropertyValue', 'name': 'Pinpoint Job Posting ID', 'value': '76226e38-7bc2-4825-b21a-edec05dcc4b6'}",
+          "source": "json_ld",
+          "entry_level": false
+        },
+        {
+          "title": "Software Engineer, Senior ( SQL Developer )",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://careers.infor.com/postings/{'@type': 'PropertyValue', 'name': 'Pinpoint Job Posting ID', 'value': '5a56689c-6df6-4890-a342-03fe38b22576'}",
+          "source": "json_ld",
+          "entry_level": false
+        },
+        {
+          "title": "Software Engineer, Associate",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://careers.infor.com/postings/{'@type': 'PropertyValue', 'name': 'Pinpoint Job Posting ID', 'value': '818ea0d7-84c9-4553-b4b8-54094cef49fb'}",
+          "source": "json_ld",
+          "entry_level": false
+        },
+        {
+          "title": "Software Engineer, Senior - Java  ( 7-10 years )",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://careers.infor.com/postings/{'@type': 'PropertyValue', 'name': 'Pinpoint Job Posting ID', 'value': 'e743b1c4-a871-433e-8a5f-e5b26fbbac7f'}",
+          "source": "json_ld",
+          "entry_level": false
+        },
+        {
+          "title": "Quality Assurance Analyst (UX Automation)",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://careers.infor.com/postings/{'@type': 'PropertyValue', 'name': 'Pinpoint Job Posting ID', 'value': 'c5506b9a-c99f-4352-9a62-5a44ec1b2fe6'}",
           "source": "json_ld",
           "entry_level": false
         },
@@ -5014,13 +4907,6 @@
           "entry_level": false
         },
         {
-          "title": "Software Engineer, Senior ( Python )",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://careers.infor.com/postings/{'@type': 'PropertyValue', 'name': 'Pinpoint Job Posting ID', 'value': 'de22781e-b3bd-4127-8d3e-f1472e12998f'}",
-          "source": "json_ld",
-          "entry_level": false
-        },
-        {
           "title": "Software Engineer, Senior",
           "location": "Hyderabad/Secunderabad",
           "apply_url": "https://careers.infor.com/postings/{'@type': 'PropertyValue', 'name': 'Pinpoint Job Posting ID', 'value': '93e9ef47-7612-4cfb-8396-a5786cb3e3c7'}",
@@ -5028,9 +4914,9 @@
           "entry_level": false
         },
         {
-          "title": "Consultant, Senior",
+          "title": "Dev Business Analyst(BA with US/Canada Payroll process exp, 5-7Yrs)",
           "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://careers.infor.com/postings/{'@type': 'PropertyValue', 'name': 'Pinpoint Job Posting ID', 'value': '7d9f077d-d8d1-49e2-8419-fe53e8905ee2'}",
+          "apply_url": "https://careers.infor.com/postings/{'@type': 'PropertyValue', 'name': 'Pinpoint Job Posting ID', 'value': '321d7a3f-e3cf-4b65-8cb0-58a308c557c2'}",
           "source": "json_ld",
           "entry_level": false
         },
@@ -5044,21 +4930,28 @@
         {
           "title": "Software Engineer, Senior ( Dot net with AWS )",
           "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://careers.infor.com/postings/{'@type': 'PropertyValue', 'name': 'Pinpoint Job Posting ID', 'value': 'b7c2148b-21b9-4066-81a4-4f9f9b8b171a'}",
+          "apply_url": "https://careers.infor.com/postings/{'@type': 'PropertyValue', 'name': 'Pinpoint Job Posting ID', 'value': '3d342523-2cd7-4de0-8864-c3c2a8ff76dd'}",
           "source": "json_ld",
           "entry_level": false
         },
         {
-          "title": "Software Engineer, Sr. Principal ( Java , AWS )",
+          "title": "QA Engineer, Senior",
           "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://careers.infor.com/postings/{'@type': 'PropertyValue', 'name': 'Pinpoint Job Posting ID', 'value': '56f79da9-b52e-4f7e-bef0-cd9ce8535d04'}",
+          "apply_url": "https://careers.infor.com/postings/{'@type': 'PropertyValue', 'name': 'Pinpoint Job Posting ID', 'value': 'e7b37054-ba79-4199-bf72-c63185f09756'}",
           "source": "json_ld",
           "entry_level": false
         },
         {
-          "title": "Quality Assurance Analyst (Selenium with Robot Frame work )",
+          "title": "Quality Assurance Analyst ( Selenium with Robot Frame work )",
           "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://careers.infor.com/postings/{'@type': 'PropertyValue', 'name': 'Pinpoint Job Posting ID', 'value': '47a03b2f-8355-4f0b-88d7-8ac3fa3aaba4'}",
+          "apply_url": "https://careers.infor.com/postings/{'@type': 'PropertyValue', 'name': 'Pinpoint Job Posting ID', 'value': '3dc50ffd-00b6-422b-806f-4dee1396896d'}",
+          "source": "json_ld",
+          "entry_level": false
+        },
+        {
+          "title": "Quality Assurance Analyst ( Selenium with Robot Framework )",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://careers.infor.com/postings/{'@type': 'PropertyValue', 'name': 'Pinpoint Job Posting ID', 'value': 'f4190212-c927-43ae-85b2-4d06643da803'}",
           "source": "json_ld",
           "entry_level": false
         }
@@ -5067,7 +4960,7 @@
     },
     "infosys": {
       "careers_url": "https://www.infosys.com/careers/",
-      "checked_at": "2027-01-01T08:33:27.373970Z",
+      "checked_at": "2027-01-01T20:56:52.037980Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -5075,7 +4968,7 @@
     },
     "innominds": {
       "careers_url": "https://innominds.com/careers",
-      "checked_at": "2027-01-01T08:34:54.914570Z",
+      "checked_at": "2027-01-01T20:58:24.990474Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -5083,7 +4976,7 @@
     },
     "intel": {
       "careers_url": "https://jobs.intel.com/en/locations/india",
-      "checked_at": "2027-01-01T08:33:48.124423Z",
+      "checked_at": "2027-01-01T20:57:11.489431Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -5091,7 +4984,7 @@
     },
     "invenio-solutions": {
       "careers_url": "https://invenio-solutions.com/careers",
-      "checked_at": "2027-01-01T08:33:46.078941Z",
+      "checked_at": "2027-01-01T20:57:08.468539Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -5099,7 +4992,7 @@
     },
     "jeh-aerospace": {
       "careers_url": "https://jehaero.com/careers",
-      "checked_at": "2027-01-01T08:34:00.584101Z",
+      "checked_at": "2027-01-01T20:57:26.067287Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -5107,7 +5000,7 @@
     },
     "jll": {
       "careers_url": "https://www.us.jll.com/careers",
-      "checked_at": "2027-01-01T08:36:16.458031Z",
+      "checked_at": "2027-01-01T20:59:56.358003Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -5115,7 +5008,7 @@
     },
     "jm-engineering": {
       "careers_url": "https://www.google.com/search?q=%22JM+Engineering%22+Borampet+careers",
-      "checked_at": "2027-01-01T08:34:06.666479Z",
+      "checked_at": "2027-01-01T20:57:33.018757Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -5123,7 +5016,7 @@
     },
     "johnson-johnson": {
       "careers_url": "https://jnj.com/careers",
-      "checked_at": "2027-01-01T08:35:17.686461Z",
+      "checked_at": "2027-01-01T20:58:47.294640Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -5131,7 +5024,7 @@
     },
     "jp-morgan-chase": {
       "careers_url": "https://jpmorgan.com/careers",
-      "checked_at": "2027-01-01T08:35:25.752154Z",
+      "checked_at": "2027-01-01T20:58:57.033844Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -5139,7 +5032,7 @@
     },
     "kalyani-rafael-advanced-systems": {
       "careers_url": "https://krazy.in/careers",
-      "checked_at": "2027-01-01T08:34:14.485066Z",
+      "checked_at": "2027-01-01T20:57:42.071525Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -5147,7 +5040,7 @@
     },
     "kalyani-strategic-systems": {
       "careers_url": "https://www.bharatforge.com/careers",
-      "checked_at": "2027-01-01T08:34:14.779092Z",
+      "checked_at": "2027-01-01T20:57:42.086188Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -5155,7 +5048,7 @@
     },
     "keka": {
       "careers_url": "https://keka.com/careers",
-      "checked_at": "2027-01-01T08:36:11.074814Z",
+      "checked_at": "2027-01-01T20:59:44.731898Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -5163,7 +5056,7 @@
     },
     "kia-india-hyderabad": {
       "careers_url": "https://www.kia.com/careers",
-      "checked_at": "2027-01-01T08:36:48.182608Z",
+      "checked_at": "2027-01-01T21:00:25.687956Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -5171,7 +5064,7 @@
     },
     "kirby-building-systems": {
       "careers_url": "https://www.kirby-india.com/careers",
-      "checked_at": "2027-01-01T08:34:14.147814Z",
+      "checked_at": "2027-01-01T20:57:40.775507Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -5179,7 +5072,7 @@
     },
     "kotak-mahindra-bank": {
       "careers_url": "https://www.kotak.com/careers",
-      "checked_at": "2027-01-01T08:37:26.425115Z",
+      "checked_at": "2027-01-01T21:01:16.188333Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -5187,7 +5080,7 @@
     },
     "kpmg": {
       "careers_url": "https://kpmg.com/careers",
-      "checked_at": "2027-01-01T08:36:16.553805Z",
+      "checked_at": "2027-01-01T20:59:57.115880Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -5195,7 +5088,7 @@
     },
     "lanco-infratech": {
       "careers_url": "https://www.lancogroup.com/careers",
-      "checked_at": "2027-01-01T08:36:55.499075Z",
+      "checked_at": "2027-01-01T21:00:35.586303Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -5203,7 +5096,7 @@
     },
     "larsen-toubro-hyderabad": {
       "careers_url": "https://www.larsentoubro.com/careers",
-      "checked_at": "2027-01-01T08:36:48.037124Z",
+      "checked_at": "2027-01-01T21:00:23.031218Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -5211,7 +5104,7 @@
     },
     "laurus-labs": {
       "careers_url": "https://www.lauruslabs.com/careers",
-      "checked_at": "2027-01-01T08:37:13.787180Z",
+      "checked_at": "2027-01-01T21:00:55.017971Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -5219,7 +5112,7 @@
     },
     "lockheed-martin-tata-lockheed-martin-aerostructures": {
       "careers_url": "https://www.lockheedmartin.com/en-us/careers/index.html",
-      "checked_at": "2027-01-01T08:33:06.917957Z",
+      "checked_at": "2027-01-01T20:56:25.179273Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -5227,14 +5120,14 @@
     },
     "lokesh-machines": {
       "careers_url": "https://www.google.com/search?q=%22Lokesh+Machines+Limited%22+Hyderabad+careers",
-      "checked_at": "2027-01-01T08:34:12.975948Z",
+      "checked_at": "2027-01-01T20:57:39.705217Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
         {
           "title": "Why did this happen?",
           "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%2522Lokesh%2BMachines%2BLimited%2522%2BHyderabad%2Bcareers%26sei%3DE2g3a42QNtDW5NoPluTqyAo&q=EgSszmdwGJTQ3dkGIjDdYwzPJrn_Iw-iPzA5GtqcErjMiQbIJ5j8Veas-3LDJ9KyW7DQqC0slG8-Aifz-Q4yAVJaAUNg-Jzv5-y-mpfxAQ",
+          "apply_url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%2522Lokesh%2BMachines%2BLimited%2522%2BHyderabad%2Bcareers%26sei%3DyRY4a4_8Gs7JkPIPhfC_gQQ&q=EgQUqIBSGMmt4NkGIjBugPNLCIn6Gl3zW1JXkzLj54dCDQ48_TEvmHJsAfeU6ADe5S1R2Zlazjtj6s0hs4EyAVJaAUNgxM_YmJCmoqWSAQ",
           "source": "browser_dom",
           "entry_level": false
         },
@@ -5257,14 +5150,14 @@
     },
     "lotus-microwave-technologies": {
       "careers_url": "https://www.google.com/search?q=%22Lotus+Microwave+Technologies+Pvt+Ltd%22+Hyderabad+careers",
-      "checked_at": "2027-01-01T08:34:02.192604Z",
+      "checked_at": "2027-01-01T20:57:27.773381Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
         {
           "title": "Why did this happen?",
           "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%2522Lotus%2BMicrowave%2BTechnologies%2BPvt%2BLtd%2522%2BHyderabad%2Bcareers%26sei%3D12c3a5zJBNbZ5NoPxdyCmQw&q=EgSszmdwGNfP3dkGIjC2qdqJzHXpzEZJOs_6LZNcAG1MIbdsx6JSnlgpXPyV4OBosHwA4Z63T1n_FCXb-KoyAVJaAUNgt4XBr6PC3_n9AQ",
+          "apply_url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%2522Lotus%2BMicrowave%2BTechnologies%2BPvt%2BLtd%2522%2BHyderabad%2Bcareers%26sei%3DuRY4a7HEBe-_kPIP_pXxsQ8&q=EgQUqIBSGLmt4NkGIjDhE3d-c6LFM6_YZKgrUaAIp-Yzn1CtgsX3cUxSFxLEvqeOV9ZPV9gTw-BonmgH2_AyAVJaAUNg3sKoqfDj6pP_AQ",
           "source": "browser_dom",
           "entry_level": false
         },
@@ -5287,7 +5180,7 @@
     },
     "lpl-financial": {
       "careers_url": "https://careers.lplfinancial.in/in/en/search-results?s=1",
-      "checked_at": "2027-01-01T08:33:21.515263Z",
+      "checked_at": "2027-01-01T20:56:44.690061Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -5327,13 +5220,6 @@
           "entry_level": false
         },
         {
-          "title": "Network Engineer Security I",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://careers.lplfinancial.in/in/en/job/R-050306/Network-Engineer-Security-I",
-          "source": "browser_dom",
-          "entry_level": false
-        },
-        {
           "title": "Senior Engineer - Software Development Engineer in Test (SDET) - Platform Modernization",
           "location": "Hyderabad/Secunderabad",
           "apply_url": "https://careers.lplfinancial.in/in/en/job/R-050796/Senior-Engineer-Software-Development-Engineer-in-Test-SDET-Platform-Modernization",
@@ -5348,23 +5234,16 @@
           "entry_level": false
         },
         {
+          "title": "Network Engineer Security I",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://careers.lplfinancial.in/in/en/job/R-050306/Network-Engineer-Security-I",
+          "source": "browser_dom",
+          "entry_level": false
+        },
+        {
           "title": "Salesforce Engineer II",
           "location": "Hyderabad/Secunderabad",
           "apply_url": "https://careers.lplfinancial.in/in/en/job/R-052148/Salesforce-Engineer-II",
-          "source": "browser_dom",
-          "entry_level": false
-        },
-        {
-          "title": "Sr Engineer, DevOps",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://careers.lplfinancial.in/in/en/job/R-052846/Sr-Engineer-DevOps",
-          "source": "browser_dom",
-          "entry_level": false
-        },
-        {
-          "title": "Sr Software Engineer",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://careers.lplfinancial.in/in/en/job/R-053756/Sr-Software-Engineer",
           "source": "browser_dom",
           "entry_level": false
         },
@@ -5397,6 +5276,20 @@
           "entry_level": false
         },
         {
+          "title": "Sr Engineer, Software Development",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://careers.lplfinancial.in/in/en/job/R-054496/Sr-Engineer-Software-Development",
+          "source": "browser_dom",
+          "entry_level": false
+        },
+        {
+          "title": "Sr.Software Engineer, Software Development",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://careers.lplfinancial.in/in/en/job/R-054498/Sr-Software-Engineer-Software-Development",
+          "source": "browser_dom",
+          "entry_level": false
+        },
+        {
           "title": "Next",
           "location": "Hyderabad/Secunderabad",
           "apply_url": "https://careers.lplfinancial.in/in/en/search-results?from=10&s=1",
@@ -5422,7 +5315,7 @@
     },
     "ltimindtree": {
       "careers_url": "https://ltimindtree.com/careers",
-      "checked_at": "2027-01-01T08:36:13.166045Z",
+      "checked_at": "2027-01-01T20:59:48.829827Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -5430,7 +5323,7 @@
     },
     "majik-medical-solutions": {
       "careers_url": "https://www.google.com/search?q=%22MAJiK+Medical+Solutions+Pvt+Ltd%22+Patancheru+careers",
-      "checked_at": "2027-01-01T08:34:09.291541Z",
+      "checked_at": "2027-01-01T20:57:34.931295Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -5438,14 +5331,14 @@
     },
     "maker-global": {
       "careers_url": "https://www.google.com/search?q=%22Maker+Global%22+Hyderabad+3D+printing+careers",
-      "checked_at": "2027-01-01T08:34:08.126413Z",
+      "checked_at": "2027-01-01T20:57:34.162845Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
         {
           "title": "Why did this happen?",
           "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%2522Maker%2BGlobal%2522%2BHyderabad%2B3D%2Bprinting%2Bcareers%26sei%3D9Gc3a4uREZTR5NoP7YnV-A0&q=EgSszmdwGPTP3dkGIjAoi2eM8KC2Z1_kypzsrb7wLKEmLxzHVN1Pults8riSVFXOMruMZS7PNaE2uZLMk8MyAVJaAUNgku-Lu6re5IM3",
+          "apply_url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%2522Maker%2BGlobal%2522%2BHyderabad%2B3D%2Bprinting%2Bcareers%26sei%3DsxY4a7eqI9nn0PEPssKm6AE&q=EgQUqIBSGLOt4NkGIjAhclndStT-RGZhBzbngzGXsBk0VgyiS9qsmYJM-E0mOCcge85y1A3Qsl5_t5If1vgyAVJaAUNgwujQuLj11faQAQ",
           "source": "browser_dom",
           "entry_level": false
         },
@@ -5468,7 +5361,7 @@
     },
     "mastercard": {
       "careers_url": "https://mastercard.com/careers",
-      "checked_at": "2027-01-01T08:35:49.365988Z",
+      "checked_at": "2027-01-01T20:59:24.959659Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -5476,7 +5369,7 @@
     },
     "mcdonald-s-india": {
       "careers_url": "https://mcdonalds.com/careers",
-      "checked_at": "2027-01-01T08:35:22.661335Z",
+      "checked_at": "2027-01-01T20:58:55.754574Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -5484,7 +5377,7 @@
     },
     "medha-servo-drives": {
       "careers_url": "https://medhaindia.com/careers",
-      "checked_at": "2027-01-01T08:34:13.717374Z",
+      "checked_at": "2027-01-01T20:57:40.164997Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -5492,7 +5385,7 @@
     },
     "medtronic": {
       "careers_url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers",
-      "checked_at": "2027-01-01T08:37:37.864100Z",
+      "checked_at": "2027-01-01T21:01:24.873321Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -5500,7 +5393,7 @@
     },
     "meil": {
       "careers_url": "https://meil.in/careers",
-      "checked_at": "2027-01-01T08:34:01.680482Z",
+      "checked_at": "2027-01-01T20:57:26.793632Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -5530,7 +5423,7 @@
     },
     "meta": {
       "careers_url": "https://www.metacareers.com/",
-      "checked_at": "2027-01-01T08:33:20.517846Z",
+      "checked_at": "2027-01-01T20:56:43.240116Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -5538,7 +5431,7 @@
     },
     "micron": {
       "careers_url": "https://careers.micron.com/careers",
-      "checked_at": "2027-01-01T08:33:16.465173Z",
+      "checked_at": "2027-01-01T20:56:37.993024Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -5546,7 +5439,7 @@
     },
     "micron-engineering-enterprises": {
       "careers_url": "https://www.google.com/search?q=%22Micron+Engineering+Enterprises%22+Patancheru+careers",
-      "checked_at": "2027-01-01T08:34:05.309932Z",
+      "checked_at": "2027-01-01T20:57:32.298092Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -5554,7 +5447,7 @@
     },
     "microsoft": {
       "careers_url": "https://careers.microsoft.com/v2/global/en/locations/hyderabad.html",
-      "checked_at": "2027-01-01T08:33:11.360449Z",
+      "checked_at": "2027-01-01T20:56:33.084843Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -5697,13 +5590,55 @@
           "apply_url": "https://careers.microsoft.com/v2/global/en/locations/india.html",
           "source": "browser_dom",
           "entry_level": false
+        },
+        {
+          "title": "Support",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://apply.careers.microsoft.com/careers/forms/create?templateId=yx2LlRBJ7wq&fullPageResponse=1&hl=en-US",
+          "source": "browser_dom",
+          "entry_level": false
+        },
+        {
+          "title": "Accessibility",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://careers.microsoft.com/v2/global/en/accessibility.html",
+          "source": "browser_dom",
+          "entry_level": false
+        },
+        {
+          "title": "Microsoft Data Privacy Notice",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "http://go.microsoft.com/fwlink/?LinkId=518021",
+          "source": "browser_dom",
+          "entry_level": false
+        },
+        {
+          "title": "Transparency FAQ",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://careers.microsoft.com/v2/global/en/transparency.html",
+          "source": "browser_dom",
+          "entry_level": false
+        },
+        {
+          "title": "Legal policies",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://careers.microsoft.com/v2/global/en/legal-policies.html",
+          "source": "browser_dom",
+          "entry_level": false
+        },
+        {
+          "title": "Contractor roles",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://careers.microsoft.com/v2/global/en/contractor-roles.html",
+          "source": "browser_dom",
+          "entry_level": false
         }
       ],
       "error": null
     },
     "miracle-electronic-devices": {
       "careers_url": "https://www.miracle.net.in/careers",
-      "checked_at": "2027-01-01T08:34:24.622048Z",
+      "checked_at": "2027-01-01T20:57:50.816712Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -5711,7 +5646,7 @@
     },
     "morgan-stanley": {
       "careers_url": "https://morganstanley.com/careers",
-      "checked_at": "2027-01-01T08:35:25.897476Z",
+      "checked_at": "2027-01-01T20:58:59.719905Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -5719,7 +5654,7 @@
     },
     "mphasis": {
       "careers_url": "https://mphasis.com/careers",
-      "checked_at": "2027-01-01T08:36:13.233814Z",
+      "checked_at": "2027-01-01T20:59:50.930586Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -5727,7 +5662,7 @@
     },
     "msci": {
       "careers_url": "https://msci.com/careers",
-      "checked_at": "2027-01-01T08:35:37.322123Z",
+      "checked_at": "2027-01-01T20:59:13.974727Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -5735,7 +5670,7 @@
     },
     "msn-laboratories": {
       "careers_url": "https://www.msnlabs.com/careers",
-      "checked_at": "2027-01-01T08:37:14.005398Z",
+      "checked_at": "2027-01-01T21:00:58.456253Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -5743,7 +5678,7 @@
     },
     "mtar-technologies": {
       "careers_url": "https://mtar.in/career/",
-      "checked_at": "2027-01-01T08:33:06.914537Z",
+      "checked_at": "2027-01-01T20:56:25.176440Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -5759,7 +5694,7 @@
     },
     "murf": {
       "careers_url": "https://murf.ai/careers",
-      "checked_at": "2027-01-01T08:36:11.773758Z",
+      "checked_at": "2027-01-01T20:59:45.736866Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -5767,7 +5702,7 @@
     },
     "ncl-industries": {
       "careers_url": "https://www.nclind.com/careers",
-      "checked_at": "2027-01-01T08:36:51.385301Z",
+      "checked_at": "2027-01-01T21:00:29.842527Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -5775,7 +5710,7 @@
     },
     "ncr-atleos": {
       "careers_url": "https://ncratleos.com/careers",
-      "checked_at": "2027-01-01T08:35:21.801587Z",
+      "checked_at": "2027-01-01T20:58:52.713313Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -5783,7 +5718,7 @@
     },
     "neoteric": {
       "careers_url": "https://neoteric.eu/careers",
-      "checked_at": "2027-01-01T08:36:05.573804Z",
+      "checked_at": "2027-01-01T20:59:38.870855Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -5791,7 +5726,7 @@
     },
     "netapp": {
       "careers_url": "https://netapp.com/careers",
-      "checked_at": "2027-01-01T08:35:54.489522Z",
+      "checked_at": "2027-01-01T20:59:31.044223Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -5799,7 +5734,7 @@
     },
     "netflix": {
       "careers_url": "https://netflix.com/careers",
-      "checked_at": "2027-01-01T08:35:44.150490Z",
+      "checked_at": "2027-01-01T20:59:20.721055Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -5807,7 +5742,7 @@
     },
     "nielseniq": {
       "careers_url": "https://nielseniq.com/careers",
-      "checked_at": "2027-01-01T08:35:13.542144Z",
+      "checked_at": "2027-01-01T20:58:43.195425Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -5815,7 +5750,7 @@
     },
     "notion": {
       "careers_url": "https://notion.com/careers",
-      "checked_at": "2027-01-01T08:34:48.658123Z",
+      "checked_at": "2027-01-01T20:58:21.073665Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -5836,21 +5771,21 @@
         {
           "title": "Try Notion",
           "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.notion.com/signup?from=marketing&pathname=%2Fcareers&tid=d17baa072ed84ebfb0761ceefce8bc2b",
+          "apply_url": "https://www.notion.com/signup?from=marketing&pathname=%2Fcareers&tid=caad720782aa491cb771c4c4818ee1b7",
           "source": "browser_dom",
           "entry_level": false
         },
         {
           "title": "Log in",
           "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.notion.com/login?from=marketing&pathname=%2Fcareers&tid=d17baa072ed84ebfb0761ceefce8bc2b",
+          "apply_url": "https://www.notion.com/login?from=marketing&pathname=%2Fcareers&tid=caad720782aa491cb771c4c4818ee1b7",
           "source": "browser_dom",
           "entry_level": false
         },
         {
           "title": "Explore open roles",
           "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.notion.com/careers?_ck=82aacf6b2de151812d8d0c0e237cb09c6ae041b9d2f3fd13a4d329ece49ff4a1#startups-apply",
+          "apply_url": "https://www.notion.com/careers?_ck=804fb3f27fcc8bf537c3f4670322b67f260853c9ecc5368e5b31ebbb5c51a63a#startups-apply",
           "source": "browser_dom",
           "entry_level": false
         },
@@ -7231,7 +7166,7 @@
     },
     "novartis": {
       "careers_url": "https://www.novartis.com/careers",
-      "checked_at": "2027-01-01T08:33:15.830755Z",
+      "checked_at": "2027-01-01T20:56:37.795976Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -7239,7 +7174,7 @@
     },
     "nucon-aerospace": {
       "careers_url": "https://nuconaerospace.com/careers",
-      "checked_at": "2027-01-01T08:33:59.703152Z",
+      "checked_at": "2027-01-01T20:57:23.597875Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -7247,7 +7182,7 @@
     },
     "nvidia": {
       "careers_url": "https://nvidia.com/careers",
-      "checked_at": "2027-01-01T08:35:50.643860Z",
+      "checked_at": "2027-01-01T20:59:26.865743Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -7255,7 +7190,7 @@
     },
     "o9-solutions": {
       "careers_url": "https://o9solutions.com/careers",
-      "checked_at": "2027-01-01T08:37:34.244786Z",
+      "checked_at": "2027-01-01T21:01:21.849004Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -7263,7 +7198,7 @@
     },
     "olectra-greentech": {
       "careers_url": "https://olectra.com/careers",
-      "checked_at": "2027-01-01T08:34:13.940723Z",
+      "checked_at": "2027-01-01T20:57:40.475020Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -7271,7 +7206,7 @@
     },
     "openfinancial": {
       "careers_url": "https://ofbusiness.com/careers",
-      "checked_at": "2027-01-01T08:34:42.275891Z",
+      "checked_at": "2027-01-01T20:58:18.424991Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -7279,7 +7214,7 @@
     },
     "opentext": {
       "careers_url": "https://careers.opentext.com/",
-      "checked_at": "2027-01-01T08:33:51.681167Z",
+      "checked_at": "2027-01-01T20:57:15.406579Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -7287,7 +7222,7 @@
     },
     "oracle": {
       "careers_url": "https://oracle.com/careers",
-      "checked_at": "2027-01-01T08:34:55.849927Z",
+      "checked_at": "2027-01-01T20:58:27.287916Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -7295,7 +7230,7 @@
     },
     "osi-digital": {
       "careers_url": "https://osidigital.com/careers/",
-      "checked_at": "2027-01-01T08:33:47.054823Z",
+      "checked_at": "2027-01-01T20:57:08.956345Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -7303,7 +7238,7 @@
     },
     "ozonetel": {
       "careers_url": "https://ozonetel.com/careers",
-      "checked_at": "2027-01-01T08:36:10.795558Z",
+      "checked_at": "2027-01-01T20:59:43.903409Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -7396,7 +7331,7 @@
     },
     "paypal": {
       "careers_url": "https://paypal.com/careers",
-      "checked_at": "2027-01-01T08:35:46.493198Z",
+      "checked_at": "2027-01-01T20:59:21.111553Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -7404,7 +7339,7 @@
     },
     "penna-cement-industries": {
       "careers_url": "https://pennacement.com/careers",
-      "checked_at": "2027-01-01T08:36:53.006636Z",
+      "checked_at": "2027-01-01T21:00:35.472207Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -7412,7 +7347,7 @@
     },
     "pepsico": {
       "careers_url": "https://pepjobs.mypepsico.com/india?lang=en-US",
-      "checked_at": "2027-01-01T08:33:20.166279Z",
+      "checked_at": "2027-01-01T20:56:41.693629Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -7420,7 +7355,7 @@
     },
     "persistent-systems": {
       "careers_url": "https://persistent.com/careers",
-      "checked_at": "2027-01-01T08:34:50.998906Z",
+      "checked_at": "2027-01-01T20:58:24.801246Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -7428,7 +7363,7 @@
     },
     "philips": {
       "careers_url": "https://philips.com/careers",
-      "checked_at": "2027-01-01T08:35:17.765793Z",
+      "checked_at": "2027-01-01T20:58:48.108002Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -7436,7 +7371,7 @@
     },
     "pragma-edge": {
       "careers_url": "https://jobs.pragmaedge.com/jobs/Careers/27074000051616463/Jr-Quality-Analyst-with-AI---Hyd?source=CareerSite",
-      "checked_at": "2027-01-01T08:37:42.362616Z",
+      "checked_at": "2027-01-01T21:01:31.617164Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -7452,7 +7387,7 @@
     },
     "premier-explosives": {
       "careers_url": "https://premierexplosives.com/careers",
-      "checked_at": "2027-01-01T08:34:17.724182Z",
+      "checked_at": "2027-01-01T20:57:43.649105Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -7460,7 +7395,7 @@
     },
     "proarch": {
       "careers_url": "https://apply.workable.com/proarch-3/j/79BDD471DA/",
-      "checked_at": "2027-01-01T08:37:39.454135Z",
+      "checked_at": "2027-01-01T21:01:28.701985Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -7511,7 +7446,7 @@
     },
     "prodiscover": {
       "careers_url": "https://prodiscover.com/careers",
-      "checked_at": "2027-01-01T08:34:32.696940Z",
+      "checked_at": "2027-01-01T20:58:00.214939Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -7519,7 +7454,7 @@
     },
     "pwc": {
       "careers_url": "https://pwc.com/careers",
-      "checked_at": "2027-01-01T08:36:18.503162Z",
+      "checked_at": "2027-01-01T20:59:57.627431Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -7527,7 +7462,7 @@
     },
     "qualcomm": {
       "careers_url": "https://careers.qualcomm.com/careers",
-      "checked_at": "2027-01-01T08:33:41.854683Z",
+      "checked_at": "2027-01-01T20:57:02.466933Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -7535,7 +7470,7 @@
     },
     "quantela": {
       "careers_url": "https://quantela.com/careers",
-      "checked_at": "2027-01-01T08:36:07.223987Z",
+      "checked_at": "2027-01-01T20:59:39.142275Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -7543,7 +7478,7 @@
     },
     "r-and-d-engineers": {
       "careers_url": "https://www.google.com/search?q=%22R+%26+D+Engineers%22+Kukatpally+careers",
-      "checked_at": "2027-01-01T08:34:11.193713Z",
+      "checked_at": "2027-01-01T20:57:37.444727Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -7551,14 +7486,14 @@
     },
     "raghu-vamsi-aerospace-group": {
       "careers_url": "https://www.google.com/search?q=%22Raghu+Vamsi+Aerospace+Group%22+Hyderabad+careers",
-      "checked_at": "2027-01-01T08:34:12.074171Z",
+      "checked_at": "2027-01-01T20:57:38.032688Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
         {
           "title": "Why did this happen?",
           "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%2522Raghu%2BVamsi%2BAerospace%2BGroup%2522%2BHyderabad%2Bcareers%26sei%3DDmg3a7H9I_it5NoP4v7SyAo&q=EgSszmdwGI7Q3dkGIjBTVI90nnDHsDwpHoODiZezLec8hPHwGI_22OsMCXheOMHFSkNfYqaPvN9SwQPqCVgyAVJaAUNgk6aPstj7nOS8AQ",
+          "apply_url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%2522Raghu%2BVamsi%2BAerospace%2BGroup%2522%2BHyderabad%2Bcareers%26sei%3DxRY4a8S3KbON8L0PjYGd0Ao&q=EgQUqIBSGMWt4NkGIjDZcVtYhKT7K48Qwz-f9F7f1ojvs6Tw8z5YJwWIxLgIQmESeky1e3fR2EMYKG4SQ5syAVJaAUNgsvb435e1vY6XAQ",
           "source": "browser_dom",
           "entry_level": false
         },
@@ -7581,7 +7516,7 @@
     },
     "raghu-vamsi-machine-tools": {
       "careers_url": "https://raghuvamsi.com/careers/search",
-      "checked_at": "2027-01-01T08:33:11.342598Z",
+      "checked_at": "2027-01-01T20:56:32.438093Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -7589,7 +7524,7 @@
     },
     "ramky-infrastructure": {
       "careers_url": "https://www.ramkyinfrastructure.com/careers",
-      "checked_at": "2027-01-01T08:36:53.687255Z",
+      "checked_at": "2027-01-01T21:00:35.576458Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -7597,7 +7532,7 @@
     },
     "rane-holdings": {
       "careers_url": "https://www.rane.co.in/careers",
-      "checked_at": "2027-01-01T08:36:50.278485Z",
+      "checked_at": "2027-01-01T21:00:26.997660Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -7605,7 +7540,7 @@
     },
     "red-hat": {
       "careers_url": "https://www.redhat.com/careers",
-      "checked_at": "2027-01-01T08:36:14.530480Z",
+      "checked_at": "2027-01-01T20:59:51.609412Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -7613,7 +7548,7 @@
     },
     "redbus": {
       "careers_url": "https://redbus.in/careers",
-      "checked_at": "2027-01-01T08:35:56.576140Z",
+      "checked_at": "2027-01-01T20:59:33.983798Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -7621,7 +7556,7 @@
     },
     "refroid": {
       "careers_url": "https://www.refroid.com/careers",
-      "checked_at": "2027-01-01T08:37:09.350432Z",
+      "checked_at": "2027-01-01T21:00:52.087421Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -7714,7 +7649,7 @@
     },
     "relx": {
       "careers_url": "https://relx.com/careers",
-      "checked_at": "2027-01-01T08:35:38.557568Z",
+      "checked_at": "2027-01-01T20:59:14.465159Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -7722,7 +7657,7 @@
     },
     "roche": {
       "careers_url": "https://roche.com/careers",
-      "checked_at": "2027-01-01T08:35:12.657231Z",
+      "checked_at": "2027-01-01T20:58:40.395664Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -7730,7 +7665,7 @@
     },
     "rudra-ecovation": {
       "careers_url": "https://rudraecovation.com/careers",
-      "checked_at": "2027-01-01T08:36:44.329491Z",
+      "checked_at": "2027-01-01T21:00:21.973476Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -7738,7 +7673,7 @@
     },
     "s-p-global": {
       "careers_url": "https://spglobal.com/careers",
-      "checked_at": "2027-01-01T08:35:36.323337Z",
+      "checked_at": "2027-01-01T20:59:13.742792Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -7746,7 +7681,7 @@
     },
     "s-p-global-mobility": {
       "careers_url": "https://spglobal.com/careers",
-      "checked_at": "2027-01-01T08:35:55.075228Z",
+      "checked_at": "2027-01-01T20:59:33.106249Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -7754,7 +7689,7 @@
     },
     "safran": {
       "careers_url": "https://www.safran-group.com/jobs/india/hyderabad",
-      "checked_at": "2027-01-01T08:33:06.919820Z",
+      "checked_at": "2027-01-01T20:56:25.183691Z",
       "method": "browser",
       "accessible": false,
       "open_jobs": [
@@ -7777,7 +7712,7 @@
     },
     "sagility": {
       "careers_url": "https://www.sagilityhealth.com/careers",
-      "checked_at": "2027-01-01T08:36:26.116427Z",
+      "checked_at": "2027-01-01T21:00:06.244430Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -7785,7 +7720,7 @@
     },
     "sai-life-sciences": {
       "careers_url": "https://www.sailife.com/careers",
-      "checked_at": "2027-01-01T08:37:12.598389Z",
+      "checked_at": "2027-01-01T21:00:54.051388Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -7836,7 +7771,7 @@
     },
     "salesforce": {
       "careers_url": "https://www.salesforce.com/company/careers/locations/india/",
-      "checked_at": "2027-01-01T08:33:13.981659Z",
+      "checked_at": "2027-01-01T20:56:36.266375Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -7844,7 +7779,7 @@
     },
     "san-engineering-locomotive": {
       "careers_url": "https://www.google.com/search?q=%22SAN+Engineering+and+Locomotive%22+Patancheru+careers",
-      "checked_at": "2027-01-01T08:34:12.251401Z",
+      "checked_at": "2027-01-01T20:57:39.367536Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -7852,7 +7787,7 @@
     },
     "sanofi": {
       "careers_url": "https://sanofi.com/careers",
-      "checked_at": "2027-01-01T08:35:13.077612Z",
+      "checked_at": "2027-01-01T20:58:42.692994Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -8039,16 +7974,9 @@
           "entry_level": false
         },
         {
-          "title": "心血管及移植事业部-医学信息沟通代表-杭州",
+          "title": "View All of Our Available Opportunities",
           "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://jobs.sanofi.com/en/job/hangzhou/%e5%bf%83%e8%a1%80%e7%ae%a1%e5%8f%8a%e7%a7%bb%e6%a4%8d%e4%ba%8b%e4%b8%9a%e9%83%a8-%e5%8c%bb%e5%ad%a6%e4%bf%a1%e6%81%af%e6%b2%9f%e9%80%9a%e4%bb%a3%e8%a1%a8-%e6%9d%ad%e5%b7%9e/2649/48045682816",
-          "source": "browser_dom",
-          "entry_level": false
-        },
-        {
-          "title": "Medical Excellence Lead, Hong Kong and Taiwan",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://jobs.sanofi.com/en/job/taipei/medical-excellence-lead-hong-kong-and-taiwan/2649/39411663552",
+          "apply_url": "https://jobs.sanofi.com/en/search-jobs",
           "source": "browser_dom",
           "entry_level": false
         },
@@ -8155,7 +8083,7 @@
     },
     "sap": {
       "careers_url": "https://www.sap.com/careers",
-      "checked_at": "2027-01-01T08:36:15.189314Z",
+      "checked_at": "2027-01-01T20:59:54.672003Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -8163,7 +8091,7 @@
     },
     "schneider-electric": {
       "careers_url": "https://se.com/careers",
-      "checked_at": "2027-01-01T08:35:20.781082Z",
+      "checked_at": "2027-01-01T20:58:52.130959Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -8171,7 +8099,7 @@
     },
     "servicenow": {
       "careers_url": "https://careers.servicenow.com/",
-      "checked_at": "2027-01-01T08:33:18.003911Z",
+      "checked_at": "2027-01-01T20:56:40.737700Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -8314,20 +8242,13 @@
           "apply_url": "https://careers.servicenow.com/jobs/",
           "source": "browser_dom",
           "entry_level": false
-        },
-        {
-          "title": "Cookie Policy",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.servicenow.com/cookie-policy.html",
-          "source": "browser_dom",
-          "entry_level": false
         }
       ],
       "error": null
     },
     "siemens": {
       "careers_url": "https://siemens.com/careers",
-      "checked_at": "2027-01-01T08:35:19.192663Z",
+      "checked_at": "2027-01-01T20:58:48.801798Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -8335,7 +8256,7 @@
     },
     "sikorsky-tata-sikorsky-aerospace": {
       "careers_url": "https://www.lockheedmartin.com/en-us/careers/index.html",
-      "checked_at": "2027-01-01T08:33:06.918555Z",
+      "checked_at": "2027-01-01T20:56:25.181750Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -8343,7 +8264,7 @@
     },
     "silicon-labs": {
       "careers_url": "https://www.silabs.com/careers",
-      "checked_at": "2027-01-01T08:36:28.298444Z",
+      "checked_at": "2027-01-01T21:00:10.980359Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -8351,7 +8272,7 @@
     },
     "skillsoft": {
       "careers_url": "https://skillsoft.com/careers",
-      "checked_at": "2027-01-01T08:34:40.861196Z",
+      "checked_at": "2027-01-01T20:58:15.494026Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -8423,7 +8344,7 @@
     },
     "sky-industries": {
       "careers_url": "https://skyindustries.com/careers",
-      "checked_at": "2027-01-01T08:36:42.404780Z",
+      "checked_at": "2027-01-01T21:00:21.758984Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -8431,7 +8352,7 @@
     },
     "skyroot-aerospace": {
       "careers_url": "https://www.skyroot.in/careers",
-      "checked_at": "2027-01-01T08:33:06.921634Z",
+      "checked_at": "2027-01-01T20:56:25.186934Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -8454,7 +8375,7 @@
     },
     "smartdocs": {
       "careers_url": "https://www.smartdocs.ai/about/careers/associate-developer-early-careers/",
-      "checked_at": "2027-01-01T08:37:41.220693Z",
+      "checked_at": "2027-01-01T21:01:31.596978Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -8547,7 +8468,7 @@
     },
     "smartrecon": {
       "careers_url": "https://smartrecon.com/careers",
-      "checked_at": "2027-01-01T08:34:32.246141Z",
+      "checked_at": "2027-01-01T20:57:59.500656Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -8555,7 +8476,7 @@
     },
     "solar-industries": {
       "careers_url": "https://solargroup.com/careers",
-      "checked_at": "2027-01-01T08:34:15.682788Z",
+      "checked_at": "2027-01-01T20:57:43.540100Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -8563,7 +8484,7 @@
     },
     "southwest-airlines": {
       "careers_url": "https://careers.southwestair.com/us/en/",
-      "checked_at": "2027-01-01T08:33:18.596659Z",
+      "checked_at": "2027-01-01T20:56:41.496985Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -8571,7 +8492,7 @@
     },
     "sreenidhi-engineering-works": {
       "careers_url": "https://sreenidhi.edu.in/careers",
-      "checked_at": "2027-01-01T08:37:07.721006Z",
+      "checked_at": "2027-01-01T21:00:50.005836Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -8615,7 +8536,7 @@
     },
     "state-street": {
       "careers_url": "https://careers.statestreet.com/global/en",
-      "checked_at": "2027-01-01T08:33:43.690856Z",
+      "checked_at": "2027-01-01T20:57:03.872593Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -8623,7 +8544,7 @@
     },
     "statwig": {
       "careers_url": "https://statwig.com/careers",
-      "checked_at": "2027-01-01T08:34:37.557620Z",
+      "checked_at": "2027-01-01T20:58:09.864821Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -8631,14 +8552,14 @@
     },
     "sttellar-dawanag-automation": {
       "careers_url": "https://www.google.com/search?q=%22Sttellar+Dawanag+Automation+Pvt+Ltd%22+Hyderabad+careers",
-      "checked_at": "2027-01-01T08:34:11.758883Z",
+      "checked_at": "2027-01-01T20:57:37.712554Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
         {
           "title": "Why did this happen?",
           "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%2522Sttellar%2BDawanag%2BAutomation%2BPvt%2BLtd%2522%2BHyderabad%2Bcareers%26sei%3DDWg3a8OHAqfa5NoP6463yQ8&q=EgSszmdwGI3Q3dkGIjBBMFaL30QQI6Spsm_rRsRQkYvO6aWKNFoYlgd7BlAbzazDMWirMHT0hJArZi1hPtsyAVJaAUNgxMiSwseP747DAQ",
+          "apply_url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%2522Sttellar%2BDawanag%2BAutomation%2BPvt%2BLtd%2522%2BHyderabad%2Bcareers%26sei%3DwxY4a5KrLfWg0PEPr6b94AQ&q=EgQUqIBSGMOt4NkGIjCSXhS8WVCdmlpxRKj5zNJcPxigj4MiTNNVtRhJz8Jt0UT0CN6-wKenKiQo_0qhUF0yAVJaAUNg_YqF7LCh0Owr",
           "source": "browser_dom",
           "entry_level": false
         },
@@ -8661,7 +8582,7 @@
     },
     "swipe": {
       "careers_url": "https://getswipe.in/careers",
-      "checked_at": "2027-01-01T08:34:27.216584Z",
+      "checked_at": "2027-01-01T20:57:54.232477Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -8669,7 +8590,7 @@
     },
     "synamedia": {
       "careers_url": "https://synamedia.com/careers",
-      "checked_at": "2027-01-01T08:35:39.836317Z",
+      "checked_at": "2027-01-01T20:59:15.354326Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -8677,7 +8598,7 @@
     },
     "synchrony": {
       "careers_url": "https://www.synchronycareers.com/",
-      "checked_at": "2027-01-01T08:33:45.910076Z",
+      "checked_at": "2027-01-01T20:57:07.479262Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -8685,7 +8606,7 @@
     },
     "syngene-international": {
       "careers_url": "https://www.syngeneintl.com/careers",
-      "checked_at": "2027-01-01T08:37:11.644136Z",
+      "checked_at": "2027-01-01T21:00:52.955557Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -8693,7 +8614,7 @@
     },
     "synopsys": {
       "careers_url": "https://careers.synopsys.com/location/hyderabad-jobs/44408/1269750-1254788-1269843/4",
-      "checked_at": "2027-01-01T08:37:34.450088Z",
+      "checked_at": "2027-01-01T21:01:21.937959Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -8810,7 +8731,7 @@
           "entry_level": false
         },
         {
-          "title": "720",
+          "title": "718",
           "location": "Hyderabad/Secunderabad",
           "apply_url": "https://careers.synopsys.com/search-jobs",
           "source": "browser_dom",
@@ -8943,7 +8864,7 @@
           "entry_level": false
         },
         {
-          "title": "Cookie Policy",
+          "title": "Privacy Policy",
           "location": "Hyderabad/Secunderabad",
           "apply_url": "https://www.synopsys.com/company/legal/privacy-policy.html",
           "source": "browser_dom",
@@ -8954,7 +8875,7 @@
     },
     "t-mobile": {
       "careers_url": "https://careers.t-mobile.com/",
-      "checked_at": "2027-01-01T08:33:18.255816Z",
+      "checked_at": "2027-01-01T20:56:40.985220Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -8962,7 +8883,7 @@
     },
     "tanla-platforms": {
       "careers_url": "https://tanla.com/careers",
-      "checked_at": "2027-01-01T08:36:29.076581Z",
+      "checked_at": "2027-01-01T21:00:13.271951Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -8970,7 +8891,7 @@
     },
     "tata-advanced-systems": {
       "careers_url": "https://www.tataadvancedsystems.com/public/careers",
-      "checked_at": "2027-01-01T08:33:06.915147Z",
+      "checked_at": "2027-01-01T20:56:25.177098Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -9028,7 +8949,7 @@
     },
     "tata-consultancy-services": {
       "careers_url": "https://www.tcs.com/careers",
-      "checked_at": "2027-01-01T08:33:36.087351Z",
+      "checked_at": "2027-01-01T20:56:59.842455Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -9036,7 +8957,7 @@
     },
     "tata-elxsi": {
       "careers_url": "https://tataelxsi.com/careers",
-      "checked_at": "2027-01-01T08:34:50.780520Z",
+      "checked_at": "2027-01-01T20:58:24.411297Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -9150,7 +9071,7 @@
     },
     "tech-mahindra": {
       "careers_url": "https://careers.techmahindra.com/",
-      "checked_at": "2027-01-01T08:33:36.682795Z",
+      "checked_at": "2027-01-01T20:57:00.034767Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -9158,15 +9079,15 @@
     },
     "techwave": {
       "careers_url": "https://techwave.net/careers",
-      "checked_at": "2027-01-01T08:36:09.025401Z",
+      "checked_at": "2027-01-01T20:59:43.470582Z",
       "method": "none",
-      "accessible": false,
+      "accessible": true,
       "open_jobs": [],
       "error": "no_jobs_found"
     },
     "teksystems": {
       "careers_url": "https://www.teksystems.com/careers",
-      "checked_at": "2027-01-01T08:36:19.760762Z",
+      "checked_at": "2027-01-01T20:59:58.356400Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -9174,7 +9095,7 @@
     },
     "thermo-fisher-scientific": {
       "careers_url": "https://www.thermofisher.com/careers",
-      "checked_at": "2027-01-01T08:37:19.351655Z",
+      "checked_at": "2027-01-01T21:01:06.950335Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -9182,14 +9103,14 @@
     },
     "thermosystems": {
       "careers_url": "https://www.google.com/search?q=%22Thermosystems+Private+Limited%22+Hyderabad+careers",
-      "checked_at": "2027-01-01T08:34:12.668991Z",
+      "checked_at": "2027-01-01T20:57:39.633217Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
         {
           "title": "Why did this happen?",
           "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%2522Thermosystems%2BPrivate%2BLimited%2522%2BHyderabad%2Bcareers%26sei%3DEmg3a5vwDPvm5NoPkJnfoQ0&q=EgSszmdwGJLQ3dkGIjADwNS-j33E6mbi7G-m8diAPk82aIz1DfYMU5Ux7tLKurX3RXqofy5oF_24aiGatHwyAVJaAUNg8Pb8j97-6cL9AQ",
+          "apply_url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%2522Thermosystems%2BPrivate%2BLimited%2522%2BHyderabad%2Bcareers%26sei%3DxxY4a670IcX10PEP1NuigQ0&q=EgQUqIBSGMet4NkGIjCIodAL2m642U2cnoPMXjy4d3lki5jEMMgg4gSIAmjrEhpdeh9z_dpuxnObmvzZT9cyAVJaAUNgy4aciOiRhYJn",
           "source": "browser_dom",
           "entry_level": false
         },
@@ -9212,7 +9133,7 @@
     },
     "thomson-reuters": {
       "careers_url": "https://thomsonreuters.com/careers",
-      "checked_at": "2027-01-01T08:35:38.315497Z",
+      "checked_at": "2027-01-01T20:59:14.062691Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -9220,7 +9141,7 @@
     },
     "torry-harris": {
       "careers_url": "https://torryharris.com/careers",
-      "checked_at": "2027-01-01T08:36:07.719385Z",
+      "checked_at": "2027-01-01T20:59:40.407755Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -9228,7 +9149,7 @@
     },
     "transunion": {
       "careers_url": "https://transunion.com/careers",
-      "checked_at": "2027-01-01T08:35:35.238991Z",
+      "checked_at": "2027-01-01T20:59:13.714210Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -9236,7 +9157,7 @@
     },
     "trimble": {
       "careers_url": "https://trimble.com/careers",
-      "checked_at": "2027-01-01T08:35:40.666462Z",
+      "checked_at": "2027-01-01T20:59:16.604645Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -9244,7 +9165,7 @@
     },
     "turbohire": {
       "careers_url": "https://www.turbohire.co/careers",
-      "checked_at": "2027-01-01T08:34:27.255367Z",
+      "checked_at": "2027-01-01T20:57:56.498806Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -9252,7 +9173,7 @@
     },
     "turing": {
       "careers_url": "https://turing.com/careers",
-      "checked_at": "2027-01-01T08:36:01.044042Z",
+      "checked_at": "2027-01-01T20:59:35.140224Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -9260,7 +9181,7 @@
     },
     "uber": {
       "careers_url": "https://uber.com/careers",
-      "checked_at": "2027-01-01T08:35:41.150568Z",
+      "checked_at": "2027-01-01T20:59:16.940838Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -9451,7 +9372,7 @@
     },
     "ubs": {
       "careers_url": "https://www.ubs.com/global/en/careers.html",
-      "checked_at": "2027-01-01T08:33:15.682157Z",
+      "checked_at": "2027-01-01T20:56:37.773516Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -9459,14 +9380,14 @@
     },
     "unistring-tech-solutions": {
       "careers_url": "https://www.google.com/search?q=%22Unistring+Tech+Solutions+Pvt+Ltd%22+Hyderabad+careers",
-      "checked_at": "2027-01-01T08:34:10.403105Z",
+      "checked_at": "2027-01-01T20:57:36.780764Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
         {
           "title": "Why did this happen?",
           "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%2522Unistring%2BTech%2BSolutions%2BPvt%2BLtd%2522%2BHyderabad%2Bcareers%26sei%3DBmg3a8fZFdKsiLMPisGPgQM&q=EgSszmdwGIbQ3dkGIjCG_DHW5JkZjM1sIkIXMOS5ii59l_4YuCJ8kJHU8FQkrV-asJVTszEMyrqLAt2NqSEyAVJaAUNg29rkwuqB2K36AQ",
+          "apply_url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3D%2522Unistring%2BTech%2BSolutions%2BPvt%2BLtd%2522%2BHyderabad%2Bcareers%26sei%3DvRY4a7KwNoqWkPIPzZmMgQs&q=EgQUqIBSGL6t4NkGIjB5rpxk_rqR3nJUrD6jFVYlBImTysemU4cnC42EN5PQzTKs6ApuxjZ3GX2NPZKsrkYyAVJaAUNgn5nxusK54a5x",
           "source": "browser_dom",
           "entry_level": false
         },
@@ -9489,7 +9410,7 @@
     },
     "ust": {
       "careers_url": "https://www.ust.com/careers",
-      "checked_at": "2027-01-01T08:36:24.445323Z",
+      "checked_at": "2027-01-01T21:00:05.331990Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -9497,7 +9418,7 @@
     },
     "valuelabs": {
       "careers_url": "https://www.valuelabs.com/careers/",
-      "checked_at": "2027-01-01T08:33:45.740433Z",
+      "checked_at": "2027-01-01T20:57:06.418383Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -9562,7 +9483,7 @@
     },
     "valuemomentum": {
       "careers_url": "https://www.valuemomentum.com/careers/",
-      "checked_at": "2027-01-01T08:33:45.398547Z",
+      "checked_at": "2027-01-01T20:57:06.358566Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -9570,7 +9491,7 @@
     },
     "vem-technologies": {
       "careers_url": "https://vem-technologies.com/careers",
-      "checked_at": "2027-01-01T08:34:17.739759Z",
+      "checked_at": "2027-01-01T20:57:43.699138Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -9578,7 +9499,7 @@
     },
     "vertiv": {
       "careers_url": "https://vertiv.com/careers",
-      "checked_at": "2027-01-01T08:35:40.146203Z",
+      "checked_at": "2027-01-01T20:59:16.440035Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -9586,7 +9507,7 @@
     },
     "vimta-labs": {
       "careers_url": "https://www.vimta.com/careers",
-      "checked_at": "2027-01-01T08:37:16.272874Z",
+      "checked_at": "2027-01-01T21:00:59.244547Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -9728,7 +9649,7 @@
     },
     "virtusa": {
       "careers_url": "https://virtusa.com/careers",
-      "checked_at": "2027-01-01T08:36:12.307630Z",
+      "checked_at": "2027-01-01T20:59:47.215240Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -9736,7 +9657,7 @@
     },
     "visa": {
       "careers_url": "https://visa.com/careers",
-      "checked_at": "2027-01-01T08:35:47.999543Z",
+      "checked_at": "2027-01-01T20:59:24.050448Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -9744,7 +9665,7 @@
     },
     "vistex": {
       "careers_url": "https://recruiting2.ultipro.com/VIS1012VISX/JobBoard/23e64b4e-ff01-4579-9e5a-835480ac7a51/OpportunityDetail?opportunityId=b659cf37-16a2-401a-87c6-64cecae6fb2a",
-      "checked_at": "2027-01-01T08:37:38.738030Z",
+      "checked_at": "2027-01-01T21:01:25.910716Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -9760,7 +9681,7 @@
     },
     "vmware": {
       "careers_url": "https://www.vmware.com/careers",
-      "checked_at": "2027-01-01T08:36:14.657453Z",
+      "checked_at": "2027-01-01T20:59:54.228340Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -9768,7 +9689,7 @@
     },
     "voya-india": {
       "careers_url": "https://voyaplans.com/careers",
-      "checked_at": "2027-01-01T08:35:21.845542Z",
+      "checked_at": "2027-01-01T20:58:53.232465Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -9776,7 +9697,7 @@
     },
     "warburg-pincus": {
       "careers_url": "https://warburgpincus.com/careers",
-      "checked_at": "2027-01-01T08:35:39.513850Z",
+      "checked_at": "2027-01-01T20:59:14.609135Z",
       "method": "none",
       "accessible": false,
       "open_jobs": [],
@@ -9784,7 +9705,7 @@
     },
     "wells-fargo": {
       "careers_url": "https://www.wellsfargojobs.com/en/jobs/?country=India&location=HYDERABAD",
-      "checked_at": "2027-01-01T08:33:13.424807Z",
+      "checked_at": "2027-01-01T20:56:34.513818Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -10076,13 +9997,6 @@
           "entry_level": false
         },
         {
-          "title": "Lead Commercial Loan Servicing Specialist",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.wellsfargojobs.com/en/jobs/r-574503/lead-commercial-loan-servicing-specialist/",
-          "source": "browser_dom",
-          "entry_level": false
-        },
-        {
           "title": "Lead Software Engineer - Java Full stack Developer",
           "location": "Hyderabad/Secunderabad",
           "apply_url": "https://www.wellsfargojobs.com/en/jobs/r-593703/lead-software-engineer-java-full-stack-developer/",
@@ -10157,7 +10071,7 @@
     },
     "wipro": {
       "careers_url": "https://careers.wipro.com/",
-      "checked_at": "2027-01-01T08:33:27.831012Z",
+      "checked_at": "2027-01-01T20:56:52.311819Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -10165,7 +10079,7 @@
     },
     "xerago": {
       "careers_url": "https://xerago.com/careers",
-      "checked_at": "2027-01-01T08:36:31.402788Z",
+      "checked_at": "2027-01-01T21:00:16.203106Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -10173,7 +10087,7 @@
     },
     "yext": {
       "careers_url": "https://yext.com/careers",
-      "checked_at": "2027-01-01T08:34:38.530225Z",
+      "checked_at": "2027-01-01T20:58:13.255313Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -10329,7 +10243,7 @@
     },
     "zaggle": {
       "careers_url": "https://zaggle.in/careers",
-      "checked_at": "2027-01-01T08:34:34.488183Z",
+      "checked_at": "2027-01-01T20:58:00.773715Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -10380,7 +10294,7 @@
     },
     "zen-technologies": {
       "careers_url": "https://zentechnologies.zohorecruit.in/jobs/Careers",
-      "checked_at": "2027-01-01T08:33:07.516921Z",
+      "checked_at": "2027-01-01T20:56:25.780291Z",
       "method": "browser",
       "accessible": true,
       "open_jobs": [
@@ -10620,7 +10534,7 @@
     },
     "zenoti": {
       "careers_url": "https://zenoti.com/careers",
-      "checked_at": "2027-01-01T08:34:44.979484Z",
+      "checked_at": "2027-01-01T20:58:20.812935Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -10628,7 +10542,7 @@
     },
     "zf": {
       "careers_url": "https://jobs.zf.com/",
-      "checked_at": "2027-01-01T08:33:50.597093Z",
+      "checked_at": "2027-01-01T20:57:12.208457Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
@@ -10636,7 +10550,7 @@
     },
     "zoho": {
       "careers_url": "https://zoho.com/careers",
-      "checked_at": "2027-01-01T08:35:55.429259Z",
+      "checked_at": "2027-01-01T20:59:33.116323Z",
       "method": "none",
       "accessible": true,
       "open_jobs": [],
