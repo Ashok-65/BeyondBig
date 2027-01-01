@@ -332,7 +332,7 @@ def sitemap():
     from xml.sax.saxutils import escape
 
     base_url = request.url_root.rstrip("/")
-    urls = [base_url + "/", base_url + "/companies", base_url + "/saved", base_url + "/about"]
+    urls = [base_url + "/", base_url + "/companies", base_url + "/about"]
     urls.extend(base_url + "/companies/" + item["slug"] for item in load_companies())
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n'
     xml += '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

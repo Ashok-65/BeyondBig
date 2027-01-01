@@ -1,6 +1,7 @@
 import csv
 import json
 from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
 
 import pytest
 
@@ -47,6 +48,31 @@ def test_home_route(client):
     assert b'aria-current="page"' in response.data
     assert b"Go back" not in response.data
     assert b"Refresh page" not in response.data
+
+
+@pytest.mark.parametrize(
+    ("path", "mimetype"),
+    [
+        ("/theme.js", "text/javascript"),
+        ("/app.js", "text/javascript"),
+        ("/style.css", "text/css"),
+        ("/brand-mark.svg", "image/svg+xml"),
+    ],
+)
+def test_public_assets_are_served(client, path, mimetype):
+    response = client.get(path)
+
+    assert response.status_code == 200
+    assert response.mimetype == mimetype
+    assert response.data
+
+
+def test_vercel_python_bundle_includes_public_assets():
+    config_path = Path(__file__).resolve().parents[1] / "vercel.json"
+    config = json.loads(config_path.read_text(encoding="utf-8"))
+    python_build = next(build for build in config["builds"] if build["src"] == "app.py")
+
+    assert python_build["config"]["includeFiles"] == "public/**"
 
 
 def test_home_shows_open_roles_separately_from_fresher_jobs(client, monkeypatch):
@@ -693,6 +719,14 @@ def test_security_headers_and_absolute_sitemap_reference(client):
     assert b"/_vercel/speed-insights/script.js" in response.data
     robots = client.get("/robots.txt")
     assert b"Sitemap: http://localhost/sitemap.xml" in robots.data
+
+
+def test_sitemap_excludes_noindex_saved_page(client):
+    response = client.get("/sitemap.xml")
+
+    assert response.status_code == 200
+    assert b"http://localhost/saved" not in response.data
+    assert b"http://localhost/companies" in response.data
 
 
 def test_problem_reporting_is_not_claimed_as_delivered(client):

@@ -15,5 +15,6 @@ jobs:
           python-version: "3.12"
       - run: python -m pip install -r requirements.txt
       - run: python -m compileall -q app.py tests
+      - run: python -m pytest -q tests/test_app.py
       - run: python -c "from app import app; assert app.name"
       - run: python -c "import ast, pathlib; tree=ast.parse(pathlib.Path('app.py').read_text()); assert any(isinstance(n, ast.Assign) and any(isinstance(t, ast.Name) and t.id=='app' for t in n.targets) and isinstance(n.value, ast.Call) and isinstance(n.value.func, ast.Name) and n.value.func.id=='Flask' for n in tree.body); print('top-level Flask app found')"
