@@ -66,6 +66,7 @@ def test_indexable_pages_have_relevant_seo_metadata(client, path, title, descrip
     assert response.status_code == 200
     html = response.data.decode("utf-8")
     assert f"<title>{title}</title>" in html
+    assert '<meta name="google-site-verification" content="3t5JT_6L1YMkgxLRWY2ejlTFdktXj91DZ3BOUDFPqWA">' in html
     description = re.search(r'<meta name="description" content="([^"]+)">', html)
     assert description
     assert description_fragment in description.group(1)
