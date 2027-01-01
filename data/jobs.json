@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-31T13:25:15.970424Z",
+  "last_run": "2027-01-01T08:32:38.767034Z",
   "companies": {
     "mtar-technologies": {
       "source_type": "manual",
@@ -860,7 +860,7 @@
     "highradius": {
       "source_type": "greenhouse",
       "status": "open",
-      "checked_at": "2026-12-31T13:25:15.970424Z",
+      "checked_at": "2027-01-01T08:32:38.767034Z",
       "evidence_url": "https://highradius.com/careers",
       "deadline": null,
       "jobs": [
@@ -871,7 +871,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-31T13:25:15.970424Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Agent Product Builder",
@@ -880,7 +880,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-31T13:25:15.970424Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Agent Product Builder",
@@ -889,7 +889,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-31T13:25:15.970424Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Deal Desk Analyst",
@@ -898,7 +898,7 @@
           "source": "greenhouse",
           "entry_level": true,
           "first_seen": "2026-12-31T13:25:15.970424Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Design Implementation Consultant (AP)",
@@ -907,7 +907,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-31T13:25:15.970424Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Digital Solution Advisor",
@@ -916,7 +916,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-31T13:25:15.970424Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Director - Product Security",
@@ -925,7 +925,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-31T13:25:15.970424Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Forward Deployed Architect II",
@@ -934,7 +934,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-31T13:25:15.970424Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Forward Deployed Architect II",
@@ -943,7 +943,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-31T13:25:15.970424Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Forward Deployed Architect II",
@@ -952,7 +952,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-31T13:25:15.970424Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Forward Deployed Engineer (AP)",
@@ -961,7 +961,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-31T13:25:15.970424Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Forward Deployed Engineer (Expansion)",
@@ -970,7 +970,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-31T13:25:15.970424Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Forward Deployed Engineer II",
@@ -979,7 +979,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-31T13:25:15.970424Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Functional Consultant",
@@ -988,16 +988,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-31T13:25:15.970424Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
-        },
-        {
-          "title": "Functional Consultant (M&A)",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.highradius.com/about/careers-list/?gh_jid=7732931003",
-          "source": "greenhouse",
-          "entry_level": false,
-          "first_seen": "2026-12-31T13:25:15.970424Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Functional Consultant (M&A)",
@@ -1006,7 +997,16 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-31T13:25:15.970424Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
+        },
+        {
+          "title": "Functional Consultant (M&A)",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://www.highradius.com/about/careers-list/?gh_jid=7732931003",
+          "source": "greenhouse",
+          "entry_level": false,
+          "first_seen": "2026-12-31T13:25:15.970424Z",
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Java Architect",
@@ -1015,7 +1015,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-31T13:25:15.970424Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Paid Search Specialist",
@@ -1024,7 +1024,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-31T13:25:15.970424Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Product Trainer",
@@ -1033,16 +1033,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-31T13:25:15.970424Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
-        },
-        {
-          "title": "Project Manager",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://www.highradius.com/about/careers-list/?gh_jid=8042806003",
-          "source": "greenhouse",
-          "entry_level": false,
-          "first_seen": "2026-12-31T13:25:15.970424Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Project Manager",
@@ -1051,7 +1042,16 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-31T13:25:15.970424Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
+        },
+        {
+          "title": "Project Manager",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://www.highradius.com/about/careers-list/?gh_jid=8042806003",
+          "source": "greenhouse",
+          "entry_level": false,
+          "first_seen": "2026-12-31T13:25:15.970424Z",
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Proprietary Content Creator - ABM II",
@@ -1060,7 +1060,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-31T13:25:15.970424Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Quality Analyst",
@@ -1069,7 +1069,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-31T13:25:15.970424Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Senior Legal Counsel",
@@ -1078,7 +1078,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-31T13:25:15.970424Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Senior Web Developer",
@@ -1087,7 +1087,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-31T13:25:15.970424Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Solution Design Manager",
@@ -1096,7 +1096,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-31T13:25:15.970424Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Specialist - Talent Management",
@@ -1105,7 +1105,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-31T13:25:15.970424Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Technical Account Manager",
@@ -1114,7 +1114,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-31T13:25:15.970424Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         }
       ]
     },
@@ -1193,7 +1193,7 @@
     "yext": {
       "source_type": "greenhouse",
       "status": "open",
-      "checked_at": "2026-12-31T13:25:15.970424Z",
+      "checked_at": "2027-01-01T08:32:38.767034Z",
       "evidence_url": "https://yext.com/careers",
       "deadline": null,
       "jobs": [
@@ -1204,7 +1204,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-31T13:25:15.970424Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Manager, IT Audit",
@@ -1213,7 +1213,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-31T13:25:15.970424Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Manager, Operational Audit",
@@ -1222,7 +1222,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-31T13:25:15.970424Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Platform Consultant",
@@ -1231,7 +1231,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-31T13:25:15.970424Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Revenue Accountant",
@@ -1240,7 +1240,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-31T13:25:15.970424Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Security Data Engineer",
@@ -1249,7 +1249,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-31T13:25:15.970424Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Senior International Accountant",
@@ -1258,7 +1258,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-31T13:25:15.970424Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Senior Salesforce Developer",
@@ -1267,14 +1267,14 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-31T13:25:15.970424Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         }
       ]
     },
     "fulcrum-gt": {
       "source_type": "greenhouse",
       "status": "none",
-      "checked_at": "2026-12-31T13:25:15.970424Z",
+      "checked_at": "2027-01-01T08:32:38.767034Z",
       "evidence_url": "https://fulcrumgt.com/careers",
       "deadline": null,
       "jobs": []
@@ -1306,7 +1306,7 @@
     "zenoti": {
       "source_type": "greenhouse",
       "status": "open",
-      "checked_at": "2026-12-31T13:25:15.970424Z",
+      "checked_at": "2027-01-01T08:32:38.767034Z",
       "evidence_url": "https://www.zenoti.com/company/careers",
       "deadline": null,
       "jobs": [
@@ -1317,7 +1317,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Director -  Product Management (Payments/Fintech)",
@@ -1326,7 +1326,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Implementation Consultant",
@@ -1335,7 +1335,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "IT Engineer",
@@ -1344,7 +1344,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Lead - AI Data Intelligence (ETL,Azure, SQL, Python, Spark, Data Lakehouse) 7 - 11 years exp from SaaS companies",
@@ -1353,7 +1353,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Lead Engineer - Full Stack (AI)",
@@ -1362,7 +1362,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Lead Product Manager (Market + Billing)",
@@ -1371,7 +1371,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Lead Product Manager(SaaS + AI)",
@@ -1380,7 +1380,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Lead - Product Specialist",
@@ -1389,7 +1389,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Lead Reliability Engineer - Network and Security",
@@ -1398,7 +1398,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Lead Site Reliability Engineer  -   Platform Engineering / SRE",
@@ -1407,7 +1407,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Manager, Product Management (SaaS B2B)",
@@ -1416,7 +1416,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Project Manager",
@@ -1425,7 +1425,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Sales Operations Analyst",
@@ -1434,7 +1434,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Senior Gainsight Administrator",
@@ -1443,34 +1443,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
-        },
-        {
-          "title": "Senior Implementation Consultant",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/7799421003",
-          "source": "greenhouse",
-          "entry_level": false,
-          "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
-        },
-        {
-          "title": "Senior Implementation Consultant",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/7795653003",
-          "source": "greenhouse",
-          "entry_level": false,
-          "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
-        },
-        {
-          "title": "Senior Implementation Consultant",
-          "location": "Hyderabad/Secunderabad",
-          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/7821167003",
-          "source": "greenhouse",
-          "entry_level": false,
-          "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Senior Implementation Consultant",
@@ -1479,7 +1452,34 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
+        },
+        {
+          "title": "Senior Implementation Consultant",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/7799421003",
+          "source": "greenhouse",
+          "entry_level": false,
+          "first_seen": "2026-12-29T19:28:50.232055Z",
+          "last_seen": "2027-01-01T08:32:38.767034Z"
+        },
+        {
+          "title": "Senior Implementation Consultant",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/7821167003",
+          "source": "greenhouse",
+          "entry_level": false,
+          "first_seen": "2026-12-29T19:28:50.232055Z",
+          "last_seen": "2027-01-01T08:32:38.767034Z"
+        },
+        {
+          "title": "Senior Implementation Consultant",
+          "location": "Hyderabad/Secunderabad",
+          "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/7795653003",
+          "source": "greenhouse",
+          "entry_level": false,
+          "first_seen": "2026-12-29T19:28:50.232055Z",
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Senior Manager -  Product Management (Payments/Fintech)",
@@ -1488,7 +1488,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Senior Manager -  Product Marketing",
@@ -1497,7 +1497,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Senior Product Specialist - Customer Onboarding",
@@ -1506,7 +1506,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Senior Product Specialist (Implementation) - SaaS",
@@ -1515,7 +1515,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Senior Product Specialist - SaaS Implementation",
@@ -1524,7 +1524,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Senior Product Specialist (SaaS Implementation and Onboarding)",
@@ -1533,7 +1533,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Senior Software Engineer - .NET + AI",
@@ -1542,7 +1542,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Senior Software Engineer - Python, Data Engineering, AI",
@@ -1551,7 +1551,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Technical Project Manager (AI Enabled Initiaives)",
@@ -1560,7 +1560,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         },
         {
           "title": "Vice President, Product Marketing",
@@ -1569,7 +1569,7 @@
           "source": "greenhouse",
           "entry_level": false,
           "first_seen": "2026-12-29T19:28:50.232055Z",
-          "last_seen": "2026-12-31T13:25:15.970424Z"
+          "last_seen": "2027-01-01T08:32:38.767034Z"
         }
       ]
     },
@@ -2088,7 +2088,7 @@
     "turing": {
       "source_type": "greenhouse",
       "status": "none",
-      "checked_at": "2026-12-31T13:25:15.970424Z",
+      "checked_at": "2027-01-01T08:32:38.767034Z",
       "evidence_url": "https://turing.com/careers",
       "deadline": null,
       "jobs": []
@@ -2176,7 +2176,7 @@
     "druva": {
       "source_type": "greenhouse",
       "status": "none",
-      "checked_at": "2026-12-31T13:25:15.970424Z",
+      "checked_at": "2027-01-01T08:32:38.767034Z",
       "evidence_url": "https://druva.com/careers",
       "deadline": null,
       "jobs": []
