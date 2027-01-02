@@ -22,6 +22,10 @@
   {% block structured_data %}{% endblock %}
   <script src="{{ url_for('static', filename='theme.js') }}?v=1"></script>
   <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=60">
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body data-page="{{ request.endpoint or 'page' }}">
   {% include "_preloader.html" %}
