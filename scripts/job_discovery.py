@@ -131,6 +131,8 @@ def normalize_job(title, location, apply_url, source):
         or not region
         or parsed_apply_url.scheme not in {"http", "https"}
         or not parsed_apply_url.netloc
+        or re.search(r"""[\s{}<>"']""", apply_url)
+        or is_search_page(apply_url)
     ):
         return None
     return {
@@ -163,10 +165,20 @@ def jsonld_jobs(html, base_url):
                 item_type = item.get("@type")
                 types = item_type if isinstance(item_type, list) else [item_type]
                 if "JobPosting" in types and not posting_is_expired(item.get("validThrough")):
+                    posting_url = item.get("url")
+                    if not isinstance(posting_url, str) or not posting_url.strip():
+                        page_ref = item.get("mainEntityOfPage")
+                        if isinstance(page_ref, dict):
+                            posting_url = page_ref.get("@id") or page_ref.get("url")
+                        elif isinstance(page_ref, str):
+                            posting_url = page_ref
+                    if not isinstance(posting_url, str) or not posting_url.strip():
+                        stack.extend(item.values())
+                        continue
                     job = normalize_job(
                         item.get("title"),
                         item.get("jobLocation"),
-                        urljoin(base_url, str(item.get("url") or item.get("identifier") or "")),
+                        urljoin(base_url, posting_url.strip()),
                         "json_ld",
                     )
                     if job and job["apply_url"] not in seen:

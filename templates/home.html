@@ -91,9 +91,9 @@
         {% if monitor_status.active %}
           Monitoring {{ monitor_status.source_count }} verified job {{ "feed" if monitor_status.source_count == 1 else "feeds" }}
           {% if monitor_status.get("career_page_count", 0) %}
-            - careers pages checked {{ monitor_status.career_checked_count }}/{{ monitor_status.career_page_count }}
+            - career URLs processed {{ monitor_status.career_checked_count }}/{{ monitor_status.career_page_count }}
               ({{ monitor_status.career_accessible_count }} accessible)
-            - job discovery checked {{ monitor_status.discovery_checked_count }}/{{ monitor_status.discovery_company_count }}
+            - job discovery processed {{ monitor_status.discovery_checked_count }}/{{ monitor_status.discovery_company_count }}
           {% endif %}
           - scheduled to refresh twice daily -
           {% if active_hiring_companies %}
@@ -105,8 +105,8 @@
         {% elif monitor_status.source_count %}
           Monitoring {{ monitor_status.source_count }} verified job feeds
           {% if monitor_status.get("career_page_count", 0) %}
-            - careers pages checked {{ monitor_status.career_checked_count }}/{{ monitor_status.career_page_count }}
-            - job discovery checked {{ monitor_status.discovery_checked_count }}/{{ monitor_status.discovery_company_count }}
+            - career URLs processed {{ monitor_status.career_checked_count }}/{{ monitor_status.career_page_count }}
+            - job discovery processed {{ monitor_status.discovery_checked_count }}/{{ monitor_status.discovery_company_count }}
           {% endif %}
           - Last feed check {{ monitor_status.last_run | ist }}; some results may be out of date.
         {% else %}
@@ -211,7 +211,7 @@
     <div><strong>No jobs for freshers are confirmed right now.</strong><p>We list only jobs we have checked. Check the company list again later.</p></div>
   </div>
   {% endif %}
-  <p class="role-radar-note">We do not check jobs all the time. Check the company website before you apply.</p>
+  <p class="role-radar-note">We scan listed career URLs twice a day, but some pages do not show reliable job data. Check the company website before you apply.</p>
 </section>
 
 <section class="freshers-quickstart" aria-labelledby="freshers-quickstart-title">

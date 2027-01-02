@@ -71,8 +71,8 @@ def test_homepage_reports_all_company_scan_coverage(client, monkeypatch):
 
     assert response.status_code == 200
     assert "6 verified job feeds" in page_text
-    assert "careers pages checked 273/273 (182 accessible)" in page_text
-    assert "job discovery checked 273/273" in page_text
+    assert "career URLs processed 273/273 (182 accessible)" in page_text
+    assert "job discovery processed 273/273" in page_text
 
 
 @pytest.mark.parametrize(
@@ -732,7 +732,14 @@ def test_discovery_only_publishes_trusted_jobs_and_complete_empty_ats_results(
             "fresher_status", "experienced_status", "careers_url",
         ])
         writer.writeheader()
-        for slug in ("false-positive", "verified", "complete-empty", "incomplete-empty"):
+        for slug in (
+            "false-positive",
+            "verified",
+            "complete-empty",
+            "incomplete-empty",
+            "search-source",
+            "malformed-link",
+        ):
             writer.writerow({
                 "name": slug,
                 "slug": slug,
@@ -741,7 +748,11 @@ def test_discovery_only_publishes_trusted_jobs_and_complete_empty_ats_results(
                 "visible": "yes",
                 "fresher_status": "unknown",
                 "experienced_status": "unknown",
-                "careers_url": "https://example.com/careers",
+                "careers_url": (
+                    "https://www.google.com/search?q=example+careers"
+                    if slug == "search-source"
+                    else "https://example.com/careers"
+                ),
             })
 
     jobs_path = tmp_path / "jobs.json"
@@ -764,10 +775,38 @@ def test_discovery_only_publishes_trusted_jobs_and_complete_empty_ats_results(
                 "checked_at": checked_at,
                 "method": "json_ld",
                 "status": "open",
+                "careers_url": "https://example.com/careers",
                 "open_jobs": [{
                     "title": "Software Engineer",
                     "location": "Hyderabad/Secunderabad",
                     "apply_url": "https://example.com/jobs/1",
+                    "source": "json_ld",
+                }],
+            },
+            "search-source": {
+                "checked_at": checked_at,
+                "method": "json_ld",
+                "status": "open",
+                "careers_url": "https://www.google.com/search?q=example+careers",
+                "open_jobs": [{
+                    "title": "Software Engineer",
+                    "location": "Hyderabad/Secunderabad",
+                    "apply_url": "https://example.com/jobs/search-source",
+                    "source": "json_ld",
+                }],
+            },
+            "malformed-link": {
+                "checked_at": checked_at,
+                "method": "json_ld",
+                "status": "open",
+                "careers_url": "https://example.com/careers",
+                "open_jobs": [{
+                    "title": "Software Engineer",
+                    "location": "Hyderabad/Secunderabad",
+                    "apply_url": (
+                        "https://careers.example.com/postings/"
+                        "{'@type': 'PropertyValue'}"
+                    ),
                     "source": "json_ld",
                 }],
             },
@@ -800,6 +839,8 @@ def test_discovery_only_publishes_trusted_jobs_and_complete_empty_ats_results(
     assert companies["false-positive"]["jobs"] == []
     assert companies["verified"]["hiring_status"] == "open"
     assert companies["verified"]["jobs"][0]["title"] == "Software Engineer"
+    assert companies["search-source"]["hiring_status"] == "unknown"
+    assert companies["malformed-link"]["hiring_status"] == "unknown"
     assert companies["complete-empty"]["hiring_status"] == "none"
     assert companies["incomplete-empty"]["hiring_status"] == "unknown"
 

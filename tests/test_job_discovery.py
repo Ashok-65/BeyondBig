@@ -43,6 +43,18 @@ def test_jsonld_expired_posting_is_not_extracted():
     assert jsonld_jobs(html, "https://example.com/careers") == []
 
 
+def test_jsonld_property_value_identifier_is_not_used_as_a_job_link():
+    html = """
+    <script type="application/ld+json">
+    {"@type":"JobPosting","title":"Software Engineer",
+     "jobLocation":{"addressLocality":"Hyderabad"},
+     "identifier":{"@type":"PropertyValue","name":"Job ID","value":"123"}}
+    </script>
+    """
+
+    assert jsonld_jobs(html, "https://example.com/careers") == []
+
+
 def test_location_parser_recognizes_hyderabad_and_remote_india():
     assert parse_location("Hyderabad, Telangana") == "Hyderabad/Secunderabad"
     assert parse_location("Remote - India") == "Remote - India"
@@ -50,6 +62,14 @@ def test_location_parser_recognizes_hyderabad_and_remote_india():
 
 def test_normalize_job_rejects_missing_apply_url():
     assert normalize_job("Engineer", "Hyderabad", "", "json_ld") is None
+
+
+def test_normalize_job_rejects_malformed_and_search_result_apply_urls():
+    malformed = "https://careers.example.com/jobs/{'@type': 'PropertyValue'}"
+    search_result = "https://www.google.com/search?q=engineer"
+
+    assert normalize_job("Engineer", "Hyderabad", malformed, "json_ld") is None
+    assert normalize_job("Engineer", "Hyderabad", search_result, "json_ld") is None
 
 
 def test_dom_jobs_extracts_visible_job_link_and_nearby_location():

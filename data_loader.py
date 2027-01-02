@@ -3,6 +3,7 @@ import json
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 import re
+from urllib.parse import urlparse
 from zoneinfo import ZoneInfo
 
 
@@ -13,6 +14,13 @@ AUTOMATIC_STATUS_MAX_AGE_HOURS = 48
 MONITOR_HEALTH_MAX_AGE_HOURS = 36
 MANUAL_STATUS_MAX_AGE_DAYS = 14
 UNKNOWN_STATUS = "unknown"
+SEARCH_DOMAINS = (
+    "google.com",
+    "google.co.in",
+    "bing.com",
+    "search.yahoo.com",
+    "duckduckgo.com",
+)
 AUTOMATIC_SOURCE_TYPES = {"greenhouse", "lever"}
 DISCOVERED_JOB_SOURCES = {
     "ashby",
@@ -49,6 +57,22 @@ def get_company_group(company):
 
 def is_visible_company(company):
     return (company.get("visible") or "").strip().lower() == "yes"
+
+
+def is_search_engine_url(value):
+    host = (urlparse(str(value or "").strip()).hostname or "").lower()
+    return any(host == domain or host.endswith(f".{domain}") for domain in SEARCH_DOMAINS)
+
+
+def is_valid_job_apply_url(value):
+    value = str(value or "").strip()
+    parsed = urlparse(value)
+    return bool(
+        parsed.scheme in {"http", "https"}
+        and parsed.netloc
+        and not re.search(r"""[\s{}<>"']""", value)
+        and not is_search_engine_url(value)
+    )
 
 
 def _read_jobs_document(path):
@@ -277,6 +301,7 @@ def load_companies(include_hidden=False):
             not company["jobs_current"]
             and isinstance(discovered, dict)
             and isinstance(discovered.get("open_jobs"), list)
+            and not is_search_engine_url(discovered.get("careers_url"))
         ):
             jobs = discovered["open_jobs"]
             local_jobs = [
@@ -285,6 +310,7 @@ def load_companies(include_hidden=False):
                     isinstance(job, dict)
                     and job.get("source") in DISCOVERED_JOB_SOURCES
                     and job.get("location") == "Hyderabad/Secunderabad"
+                    and is_valid_job_apply_url(job.get("apply_url"))
                 )
             ]
             if local_jobs:
