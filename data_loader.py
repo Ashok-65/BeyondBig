@@ -14,6 +14,16 @@ MONITOR_HEALTH_MAX_AGE_HOURS = 36
 MANUAL_STATUS_MAX_AGE_DAYS = 14
 UNKNOWN_STATUS = "unknown"
 AUTOMATIC_SOURCE_TYPES = {"greenhouse", "lever"}
+DISCOVERED_JOB_SOURCES = {
+    "ashby",
+    "greenhouse",
+    "json_ld",
+    "lever",
+    "recruitee",
+    "smartrecruiters",
+    "workable",
+    "workday",
+}
 LOCAL_TIMEZONE = ZoneInfo("Asia/Kolkata")
 COMPANY_GROUP_LABELS = {
     "startup": "Startup",
@@ -71,9 +81,19 @@ def _parse_monitor_timestamp(value):
     return parsed
 
 
-def get_monitor_status(jobs_file=None, sources_file=None, now=None):
+def get_monitor_status(
+    jobs_file=None,
+    sources_file=None,
+    now=None,
+    careers_file=None,
+    discovery_file=None,
+    companies_file=None,
+):
     jobs_file = Path(jobs_file or JOBS_FILE)
     sources_file = Path(sources_file or jobs_file.with_name("sources.json"))
+    careers_file = Path(careers_file or jobs_file.with_name("careers_checks.json"))
+    discovery_file = Path(discovery_file or jobs_file.with_name("discovered_jobs.json"))
+    companies_file = Path(companies_file or jobs_file.with_name("companies.csv"))
     try:
         source_config = json.loads(sources_file.read_text(encoding="utf-8"))
     except FileNotFoundError:
@@ -101,6 +121,35 @@ def get_monitor_status(jobs_file=None, sources_file=None, now=None):
     last_run_is_fresh = bool(
         last_run and last_run <= now and now - last_run <= fresh_cutoff
     )
+
+    def coverage(path):
+        document = _read_jobs_document(path)
+        run_at = _parse_monitor_timestamp(document.get("last_run"))
+        run_is_fresh = bool(
+            run_at and run_at <= now and now - run_at <= fresh_cutoff
+        )
+        checked = 0
+        accessible = 0
+        for record in document["companies"].values():
+            if not isinstance(record, dict):
+                continue
+            checked_at = _parse_monitor_timestamp(record.get("checked_at"))
+            if not checked_at or checked_at > now or now - checked_at > fresh_cutoff:
+                continue
+            checked += 1
+            if record.get("accessible") is True:
+                accessible += 1
+        return checked, accessible, document.get("last_run"), run_is_fresh
+
+    careers_checked, careers_accessible, careers_last_run, careers_fresh = coverage(careers_file)
+    discovery_checked, _, discovery_last_run, discovery_fresh = coverage(discovery_file)
+    try:
+        with companies_file.open("r", encoding="utf-8-sig", newline="") as handle:
+            company_count = sum(
+                1 for row in csv.DictReader(handle) if (row.get("slug") or "").strip()
+            )
+    except FileNotFoundError:
+        company_count = 0
 
     checked_sources = 0
     open_companies = 0
@@ -134,13 +183,33 @@ def get_monitor_status(jobs_file=None, sources_file=None, now=None):
             open_roles += local_job_count
 
     source_count = len(configured_sources)
+    coverage_active = bool(
+        company_count > 0
+        and careers_fresh
+        and discovery_fresh
+        and careers_checked == company_count
+        and discovery_checked == company_count
+    )
     return {
-        "active": source_count > 0 and last_run_is_fresh and checked_sources == source_count,
+        "active": (
+            source_count > 0
+            and last_run_is_fresh
+            and checked_sources == source_count
+            and coverage_active
+        ),
         "source_count": source_count,
         "checked_count": checked_sources,
         "open_companies": open_companies,
         "open_roles": open_roles,
         "last_run": document.get("last_run"),
+        "coverage_active": coverage_active,
+        "career_page_count": company_count,
+        "career_checked_count": careers_checked,
+        "career_accessible_count": careers_accessible,
+        "career_last_run": careers_last_run,
+        "discovery_company_count": company_count,
+        "discovery_checked_count": discovery_checked,
+        "discovery_last_run": discovery_last_run,
     }
 
 
@@ -212,15 +281,29 @@ def load_companies(include_hidden=False):
             jobs = discovered["open_jobs"]
             local_jobs = [
                 job for job in jobs
-                if isinstance(job, dict) and job.get("location") == "Hyderabad/Secunderabad"
+                if (
+                    isinstance(job, dict)
+                    and job.get("source") in DISCOVERED_JOB_SOURCES
+                    and job.get("location") == "Hyderabad/Secunderabad"
+                )
             ]
             if local_jobs:
                 company["hiring_source_type"] = "discovered"
                 company["hiring_checked_at"] = discovered.get("checked_at") or ""
                 company["hiring_status"] = "open"
-                company["jobs_current"] = True
-                company["jobs"] = local_jobs
                 company["hiring_status"] = get_status(company, "hiring")
+                company["jobs_current"] = company["hiring_status"] == "open"
+                company["jobs"] = local_jobs if company["jobs_current"] else []
+            elif (
+                discovered.get("method") == "ats_api"
+                and discovered.get("status") == "none"
+                and discovered.get("complete") is True
+            ):
+                company["hiring_source_type"] = "discovered"
+                company["hiring_checked_at"] = discovered.get("checked_at") or ""
+                company["hiring_status"] = "none"
+                company["hiring_status"] = get_status(company, "hiring")
+                company["jobs_current"] = company["hiring_status"] == "none"
         if not company.get("slug"):
             company["slug"] = re.sub(r"[^a-z0-9]+", "-", company["name"].lower()).strip("-")
         company.setdefault("website", "")

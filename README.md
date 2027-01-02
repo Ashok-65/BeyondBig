@@ -6,18 +6,18 @@ BeyondBig is a Hyderabad-focused directory for Core and IT companies, official c
 
 The public directory shows 273 candidate company records. A listing is not proof that a company still has an office in Hyderabad or is hiring. All records remain `verified=false`; check each company's own website for current details.
 
-Six official Greenhouse feeds are configured: Zenoti, Yext, HighRadius, Druva, Turing, and Fulcrum GT. They are checked twice a day. The home page shows hiring counts in its brief status indicators and lists current openings with their last-check date; employer names remain with the opening listings. A feed does not provide application deadlines, so the page says when a deadline is not listed rather than guessing. These roles are not automatically classified as fresher jobs. Other companies stay Not confirmed unless a current manual check supports a status.
+The scheduled workflow attempts careers-page checks and job discovery for all 273 listed companies twice a day. The careers-page check reports reachability; it does not prove that a company is hiring. Six verified Greenhouse feeds provide complete structured results: Zenoti, Yext, HighRadius, Druva, Turing, and Fulcrum GT. Discovery also recognizes structured job postings and supported ATS boards linked from company career pages. Only verified job evidence is shown as Open. A successful empty ATS/feed scan can show No openings; blocked pages, Google search-result links, unsupported systems, and incomplete scans remain Not confirmed. The home page distinguishes the six verified feeds from all-company scan coverage. These roles are not automatically classified as fresher jobs.
 
 The careers-link checker has reported broken links and cross-domain redirects that still need review. Blocked requests, timeouts, and robots.txt restrictions are manual checks, not confirmed broken links. See [PRELAUNCH_REPORT.md](./PRELAUNCH_REPORT.md) for launch blockers.
 
 ## Pages and features
 
-- Home: company tracks, search suggestions, a count-only top-of-page hiring indicator, current hiring cards with job links and check dates, confirmed fresher openings, live-feed status, company types, and areas.
+- Home: company tracks, search suggestions, a count-only top-of-page hiring indicator, current hiring cards with job links and check dates, confirmed fresher openings, verified-feed and all-company scan coverage, company types, and areas.
 - Companies: searchable directory, Core/IT and company-profile filters, advanced filters, removable filter chips, cards/table views, sorting, pagination, and recent searches.
 - Company details: company fields, hiring status and check time, careers link, and similar companies.
 - Saved: browser-local company shortlist and application-stage tracking.
 - About: hiring-check policy, non-affiliation notice, and job-safety guidance.
-- `/health`, `/api/companies`, `/api/hiring-status`, `/robots.txt`, and `/sitemap.xml` provide operational, data, and crawler endpoints. `/health` returns HTTP 200 only when every configured automatic feed has a successful check from the last 36 hours.
+- `/health`, `/api/companies`, `/api/hiring-status`, `/robots.txt`, and `/sitemap.xml` provide operational, data, and crawler endpoints. `/health` returns HTTP 200 only when every configured automatic feed and all 273 careers/discovery scans have recent results from the last 36 hours.
 
 ## Run locally (PowerShell)
 
@@ -56,4 +56,4 @@ python -m pip_audit -r requirements.txt
 
 ## Data trust rules
 
-Only rows with `visible=yes` are eligible for public display. A visible candidate is not necessarily verified. Manual hiring statuses need a date and evidence and expire after 14 days. Automatic feed statuses expire after 48 hours. Missing, stale, or invalid status is shown as Not confirmed. Never infer Open from a careers link or use a general job feed to claim a fresher role. Users should apply only on the employer's official site and never pay to apply, register, train, or get placed.
+Only rows with `visible=yes` are eligible for public display. A visible candidate is not necessarily verified. Manual hiring statuses need a date and evidence and expire after 14 days. Automatic feed and discovery statuses expire after 48 hours. Missing, stale, blocked, incomplete, or unsupported status is shown as Not confirmed. Never infer Open from a careers link or use a general job feed to claim a fresher role. Users should apply only on the employer's official site and never pay to apply, register, train, or get placed.

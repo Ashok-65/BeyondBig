@@ -13,6 +13,13 @@ USER_AGENT = (
     "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 )
+SEARCH_DOMAINS = (
+    "google.com",
+    "google.co.in",
+    "bing.com",
+    "search.yahoo.com",
+    "duckduckgo.com",
+)
 JOB_SIGNALS = (
     "current openings",
     "open positions",
@@ -28,6 +35,11 @@ def valid_http_url(value):
     return parsed.scheme in {"http", "https"} and bool(parsed.netloc)
 
 
+def is_search_engine_url(value):
+    host = (urlparse((value or "").strip()).hostname or "").lower()
+    return any(host == domain or host.endswith(f".{domain}") for domain in SEARCH_DOMAINS)
+
+
 def check_careers_page(url, session=None, timeout=8):
     url = (url or "").strip()
     if not valid_http_url(url):
@@ -38,6 +50,15 @@ def check_careers_page(url, session=None, timeout=8):
             "accessible": False,
             "job_page_signal": False,
             "error": "invalid_url",
+        }
+    if is_search_engine_url(url):
+        return {
+            "careers_url": url,
+            "http_status": None,
+            "final_url": url,
+            "accessible": False,
+            "job_page_signal": False,
+            "error": "search_engine_url_not_official",
         }
 
     http = session or requests.Session()

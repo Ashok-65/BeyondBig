@@ -152,6 +152,13 @@ def home():
                     "live_open_roles": len(local_jobs),
                 })
         active_hiring_companies.sort(key=lambda item: item["name"].lower())
+    monitor_status = {
+        **monitor_status,
+        "open_companies": len(active_hiring_companies),
+        "open_roles": sum(
+            company["live_open_roles"] for company in active_hiring_companies
+        ),
+    }
     options = get_filter_options(companies)
     profile_groups = [
         {
@@ -279,6 +286,11 @@ def health():
             "last_run": monitor["last_run"],
             "monitored_companies": monitor["source_count"],
             "checked_companies": monitor["checked_count"],
+            "career_pages_checked": monitor["career_checked_count"],
+            "career_pages_total": monitor["career_page_count"],
+            "career_pages_accessible": monitor["career_accessible_count"],
+            "job_discovery_checked": monitor["discovery_checked_count"],
+            "job_discovery_total": monitor["discovery_company_count"],
             "open_companies": monitor["open_companies"],
             "open_roles": monitor["open_roles"],
         }), 200

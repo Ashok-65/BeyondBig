@@ -51,6 +51,30 @@ def test_home_route(client):
     assert b"Refresh page" not in response.data
 
 
+def test_homepage_reports_all_company_scan_coverage(client, monkeypatch):
+    monkeypatch.setattr(app_module, "get_monitor_status", lambda: {
+        "active": True,
+        "source_count": 6,
+        "checked_count": 6,
+        "open_companies": 0,
+        "open_roles": 0,
+        "last_run": "2027-01-02T07:50:00Z",
+        "career_page_count": 273,
+        "career_checked_count": 273,
+        "career_accessible_count": 182,
+        "discovery_company_count": 273,
+        "discovery_checked_count": 273,
+    })
+
+    response = client.get("/")
+    page_text = re.sub(r"\s+", " ", response.data.decode("utf-8"))
+
+    assert response.status_code == 200
+    assert "6 verified job feeds" in page_text
+    assert "careers pages checked 273/273 (182 accessible)" in page_text
+    assert "job discovery checked 273/273" in page_text
+
+
 @pytest.mark.parametrize(
     ("path", "title", "description_fragment"),
     [
@@ -145,6 +169,25 @@ def test_vercel_python_bundle_includes_public_assets():
 
 
 def test_home_shows_open_roles_separately_from_fresher_jobs(client, monkeypatch):
+    companies = data_loader.load_companies(include_hidden=True)
+    for company in companies:
+        company.update(
+            hiring_status="unknown",
+            jobs_current=False,
+            jobs=[],
+            fresher_status="unknown",
+            fresher_role="",
+        )
+    companies[0].update(
+        hiring_status="open",
+        jobs_current=True,
+        jobs=[{
+            "title": f"Engineer {index}",
+            "location": "Hyderabad/Secunderabad",
+            "apply_url": f"https://example.com/jobs/{index}",
+        } for index in range(30)],
+    )
+    monkeypatch.setattr(app_module, "load_companies", lambda: companies)
     monkeypatch.setattr(app_module, "get_monitor_status", lambda: {
         "active": True,
         "source_count": 1,
@@ -677,6 +720,90 @@ def test_only_visible_rows_load_and_manual_csv_status_wins(tmp_path, monkeypatch
     assert companies[1]["jobs_current"] is False
 
 
+def test_discovery_only_publishes_trusted_jobs_and_complete_empty_ats_results(
+    tmp_path,
+    monkeypatch,
+):
+    checked_at = datetime.now(timezone.utc).isoformat()
+    companies_path = tmp_path / "companies.csv"
+    with companies_path.open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.DictWriter(handle, fieldnames=[
+            "name", "slug", "track", "company_type", "visible",
+            "fresher_status", "experienced_status", "careers_url",
+        ])
+        writer.writeheader()
+        for slug in ("false-positive", "verified", "complete-empty", "incomplete-empty"):
+            writer.writerow({
+                "name": slug,
+                "slug": slug,
+                "track": "it",
+                "company_type": "software",
+                "visible": "yes",
+                "fresher_status": "unknown",
+                "experienced_status": "unknown",
+                "careers_url": "https://example.com/careers",
+            })
+
+    jobs_path = tmp_path / "jobs.json"
+    jobs_path.write_text(json.dumps({"companies": {}}), encoding="utf-8")
+    discovered_path = tmp_path / "discovered_jobs.json"
+    discovered_path.write_text(json.dumps({
+        "companies": {
+            "false-positive": {
+                "checked_at": checked_at,
+                "method": "browser",
+                "status": "open",
+                "open_jobs": [{
+                    "title": "ABOUT US",
+                    "location": "Hyderabad/Secunderabad",
+                    "apply_url": "https://example.com/careers",
+                    "source": "browser_dom",
+                }],
+            },
+            "verified": {
+                "checked_at": checked_at,
+                "method": "json_ld",
+                "status": "open",
+                "open_jobs": [{
+                    "title": "Software Engineer",
+                    "location": "Hyderabad/Secunderabad",
+                    "apply_url": "https://example.com/jobs/1",
+                    "source": "json_ld",
+                }],
+            },
+            "complete-empty": {
+                "checked_at": checked_at,
+                "method": "ats_api",
+                "status": "none",
+                "complete": True,
+                "open_jobs": [],
+            },
+            "incomplete-empty": {
+                "checked_at": checked_at,
+                "method": "ats_api",
+                "status": "none",
+                "complete": False,
+                "open_jobs": [],
+            },
+        },
+    }), encoding="utf-8")
+    monkeypatch.setattr(data_loader, "DATA_FILE", companies_path)
+    monkeypatch.setattr(data_loader, "JOBS_FILE", jobs_path)
+    monkeypatch.setattr(data_loader, "DISCOVERED_FILE", discovered_path)
+
+    companies = {
+        company["slug"]: company
+        for company in data_loader.load_companies()
+    }
+
+    assert companies["false-positive"]["hiring_status"] == "unknown"
+    assert companies["false-positive"]["jobs"] == []
+    assert companies["verified"]["hiring_status"] == "open"
+    assert companies["verified"]["jobs"][0]["title"] == "Software Engineer"
+    assert companies["complete-empty"]["hiring_status"] == "none"
+    assert companies["incomplete-empty"]["hiring_status"] == "unknown"
+
+
 def test_fresh_automatic_feed_updates_company_hiring_status(tmp_path, monkeypatch):
     data_path = tmp_path / "companies.csv"
     fields = [
@@ -814,6 +941,29 @@ def test_problem_reporting_is_not_claimed_as_delivered(client):
     assert b"mailto:" not in detail.data
 
 
+def write_health_coverage(data_dir, slugs, checked_at):
+    with (data_dir / "companies.csv").open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.DictWriter(handle, fieldnames=["slug", "careers_url"])
+        writer.writeheader()
+        for slug in slugs:
+            writer.writerow({
+                "slug": slug,
+                "careers_url": f"https://example.com/{slug}/careers",
+            })
+    for filename in ("careers_checks.json", "discovered_jobs.json"):
+        (data_dir / filename).write_text(json.dumps({
+            "last_run": checked_at.isoformat(),
+            "companies": {
+                slug: {
+                    "checked_at": checked_at.isoformat(),
+                    "accessible": True,
+                    "open_jobs": [],
+                }
+                for slug in slugs
+            },
+        }), encoding="utf-8")
+
+
 @pytest.mark.parametrize(
     "age,status",
     [(timedelta(hours=35), 200), (timedelta(hours=37), 503)],
@@ -822,6 +972,7 @@ def test_health_endpoint_expires_last_run_at_36_hours(tmp_path, monkeypatch, age
     data = tmp_path / "data"
     data.mkdir()
     last_run = datetime.now(timezone.utc) - age
+    write_health_coverage(data, ["example"], last_run)
     (data / "sources.json").write_text(json.dumps({
         "example": {
             "source_type": "greenhouse",
@@ -842,7 +993,11 @@ def test_health_endpoint_expires_last_run_at_36_hours(tmp_path, monkeypatch, age
     }), encoding="utf-8")
     monkeypatch.setattr(app, "root_path", str(tmp_path))
     with app.test_client() as test_client:
-        assert test_client.get("/health").status_code == status
+        response = test_client.get("/health")
+    assert response.status_code == status
+    if status == 200:
+        assert response.get_json()["career_pages_checked"] == 1
+        assert response.get_json()["job_discovery_checked"] == 1
 
 
 def test_health_requires_a_recent_check_for_every_configured_feed(tmp_path, monkeypatch):
@@ -850,6 +1005,7 @@ def test_health_requires_a_recent_check_for_every_configured_feed(tmp_path, monk
     data.mkdir()
     recent = datetime.now(timezone.utc)
     stale = recent - timedelta(hours=37)
+    write_health_coverage(data, ["example"], recent)
     (data / "sources.json").write_text(json.dumps({
         "example": {
             "source_type": "greenhouse",
@@ -889,3 +1045,38 @@ def test_health_is_not_ok_when_no_automatic_feed_is_configured(tmp_path, monkeyp
         response = test_client.get("/health")
     assert response.status_code == 503
     assert response.get_json()["status"] == "not_configured"
+
+
+def test_health_requires_recent_checks_for_every_careers_url(tmp_path, monkeypatch):
+    data = tmp_path / "data"
+    data.mkdir()
+    recent = datetime.now(timezone.utc)
+    write_health_coverage(data, ["one", "two"], recent)
+    discovery = json.loads((data / "discovered_jobs.json").read_text(encoding="utf-8"))
+    discovery["companies"].pop("two")
+    (data / "discovered_jobs.json").write_text(json.dumps(discovery), encoding="utf-8")
+    (data / "sources.json").write_text(json.dumps({
+        "example": {
+            "source_type": "greenhouse",
+            "token": "verified",
+            "verified_from_url": "https://example.com/careers",
+        },
+    }), encoding="utf-8")
+    (data / "jobs.json").write_text(json.dumps({
+        "last_run": recent.isoformat(),
+        "companies": {
+            "example": {
+                "source_type": "greenhouse",
+                "status": "none",
+                "checked_at": recent.isoformat(),
+                "jobs": [],
+            },
+        },
+    }), encoding="utf-8")
+    monkeypatch.setattr(app, "root_path", str(tmp_path))
+
+    with app.test_client() as test_client:
+        response = test_client.get("/health")
+
+    assert response.status_code == 503
+    assert response.get_json()["status"] == "stale"

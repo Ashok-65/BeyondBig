@@ -26,6 +26,21 @@ def test_careers_page_check_detects_accessible_job_page_signal():
     assert result["error"] is None
 
 
+def test_careers_page_check_does_not_treat_google_search_as_official_source():
+    class UnusedSession:
+        def get(self, *_args, **_kwargs):
+            raise AssertionError("Search URLs must not be fetched")
+
+    result = check_careers_page(
+        "https://www.google.com/search?q=example+careers",
+        session=UnusedSession(),
+    )
+
+    assert result["accessible"] is False
+    assert result["error"] == "search_engine_url_not_official"
+    assert result["final_url"].startswith("https://www.google.com/")
+
+
 def test_careers_page_check_records_blocked_page():
     class BlockedResponse(Response):
         status_code = 403

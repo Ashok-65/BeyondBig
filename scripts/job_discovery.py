@@ -4,7 +4,7 @@ import re
 import sys
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import datetime, timezone
+from datetime import date, datetime, time, timezone
 from pathlib import Path
 from urllib.parse import urljoin, urlparse
 
@@ -23,6 +23,10 @@ USER_AGENT = (
     "(KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 )
 JOB_LINK_RE = re.compile(r"(?:job|career|opening|vacancy|position|apply)", re.I)
+JOB_DETAIL_PATH_RE = re.compile(
+    r"/(?:jobs?|openings?|positions?|vacancies|requisitions?)/[^/?#]+",
+    re.I,
+)
 HYDERABAD_RE = re.compile(r"\b(?:hyderabad|secunderabad)\b", re.I)
 JOB_TITLE_RE = re.compile(
     r"\b(?:engineer|developer|analyst|manager|consultant|architect|specialist|"
@@ -36,6 +40,60 @@ GENERIC_LINK_TEXT = {
     "apply", "apply now", "careers", "jobs", "openings", "current openings",
     "vacancies", "view all", "see all", "search jobs", "explore jobs",
 }
+SEARCH_DOMAINS = (
+    "google.com",
+    "google.co.in",
+    "bing.com",
+    "search.yahoo.com",
+    "duckduckgo.com",
+)
+
+
+def is_search_page(url):
+    host = (urlparse(str(url or "").strip()).hostname or "").lower()
+    return any(host == domain or host.endswith(f".{domain}") for domain in SEARCH_DOMAINS)
+
+
+def is_ats_board_url(url):
+    parsed = urlparse(str(url or "").strip())
+    host = (parsed.hostname or "").lower()
+    if parsed.scheme != "https":
+        return False
+    return host in {
+        "boards.greenhouse.io",
+        "job-boards.greenhouse.io",
+        "jobs.lever.co",
+        "jobs.ashbyhq.com",
+        "apply.workable.com",
+        "jobs.smartrecruiters.com",
+    } or any(host.endswith(suffix) for suffix in (
+        ".recruitee.com",
+        ".myworkdayjobs.com",
+    ))
+
+
+def ats_board_urls(html, base_url):
+    text = str(html or "").replace("\\/", "/")
+    candidates = [base_url]
+    for match in re.finditer(
+        r"""(?:href|src)\s*=\s*(?:"([^"]+)"|'([^']+)'|([^\s>]+))""",
+        text,
+        re.I,
+    ):
+        candidates.append(next(value for value in match.groups() if value))
+    candidates.extend(re.findall(r"https?://[^\"'<>\s]+", text, re.I))
+    results = []
+    seen = set()
+    for candidate in candidates:
+        url = urljoin(base_url, candidate)
+        if not is_ats_board_url(url):
+            continue
+        parsed = urlparse(url)
+        normalized = parsed._replace(fragment="").geturl()
+        if normalized not in seen:
+            seen.add(normalized)
+            results.append(normalized)
+    return results
 
 
 def location_text(value):
@@ -44,6 +102,8 @@ def location_text(value):
             value.get("addressLocality"),
             value.get("addressRegion"),
             value.get("addressCountry"),
+            value.get("city"),
+            value.get("region"),
             value.get("name"),
         ]
         return ", ".join(str(part) for part in parts if part)
@@ -65,7 +125,13 @@ def normalize_job(title, location, apply_url, source):
     title = str(title or "").strip()
     apply_url = str(apply_url or "").strip()
     region = parse_location(location)
-    if not title or not region or not apply_url.startswith(("http://", "https://")):
+    parsed_apply_url = urlparse(apply_url)
+    if (
+        not title
+        or not region
+        or parsed_apply_url.scheme not in {"http", "https"}
+        or not parsed_apply_url.netloc
+    ):
         return None
     return {
         "title": title,
@@ -78,6 +144,7 @@ def normalize_job(title, location, apply_url, source):
 
 def jsonld_jobs(html, base_url):
     jobs = []
+    seen = set()
     for match in re.finditer(
         r'<script[^>]+type=["\']application/ld\+json["\'][^>]*>(.*?)</script>',
         html,
@@ -95,24 +162,44 @@ def jsonld_jobs(html, base_url):
             elif isinstance(item, dict):
                 item_type = item.get("@type")
                 types = item_type if isinstance(item_type, list) else [item_type]
-                if "JobPosting" in types:
+                if "JobPosting" in types and not posting_is_expired(item.get("validThrough")):
                     job = normalize_job(
                         item.get("title"),
                         item.get("jobLocation"),
                         urljoin(base_url, str(item.get("url") or item.get("identifier") or "")),
                         "json_ld",
                     )
-                    if job:
+                    if job and job["apply_url"] not in seen:
+                        seen.add(job["apply_url"])
                         jobs.append(job)
                 stack.extend(item.values())
     return jobs
 
 
-def dom_jobs(page, base_url):
+def posting_is_expired(valid_through, now=None):
+    if not valid_through:
+        return False
+    value = str(valid_through).strip()
     try:
-        page_text = page.locator("body").inner_text(timeout=5000)
-    except (PlaywrightTimeout, PlaywrightError):
-        page_text = ""
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2}", value):
+            deadline = datetime.combine(
+                date.fromisoformat(value),
+                time.max,
+                tzinfo=timezone.utc,
+            )
+        else:
+            deadline = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except ValueError:
+        return True
+    if deadline.tzinfo is None:
+        deadline = deadline.replace(tzinfo=timezone.utc)
+    now = now or datetime.now(timezone.utc)
+    if now.tzinfo is None:
+        now = now.replace(tzinfo=timezone.utc)
+    return deadline < now
+
+
+def dom_jobs(page, base_url):
     try:
         links = page.eval_on_selector_all(
             "a[href]",
@@ -139,18 +226,11 @@ def dom_jobs(page, base_url):
             or len(text) > 120
             or lower_text in GENERIC_LINK_TEXT
             or text.casefold().startswith("apply ")
+            or not JOB_TITLE_RE.search(text)
+            or not JOB_DETAIL_PATH_RE.search(urlparse(href).path)
         ):
             continue
-        job_like = (
-            JOB_LINK_RE.search(href)
-            or JOB_TITLE_RE.search(text)
-            or JOB_TITLE_RE.search(parent)
-        )
-        if not job_like:
-            continue
-        location = parse_location(f"{text} {parent} {href}")
-        if location is None and HYDERABAD_RE.search(page_text):
-            location = "Hyderabad/Secunderabad"
+        location = parse_location(f"{text} {parent}")
         if location is None:
             continue
         apply_url = urljoin(base_url, href)
@@ -163,119 +243,191 @@ def dom_jobs(page, base_url):
     return jobs
 
 
+def response_json(response):
+    if response.status_code >= 400:
+        raise requests.HTTPError(f"HTTP {response.status_code}")
+    return response.json()
+
+
+def posting_list(payload, key, source):
+    if not isinstance(payload, dict) or not isinstance(payload.get(key), list):
+        raise ValueError(f"Unexpected {source} response structure")
+    return payload[key]
+
+
+def normalize_postings(postings, source, title_field, location_field, url_field, base_url=""):
+    jobs = []
+    seen = set()
+    for item in postings:
+        if not isinstance(item, dict):
+            continue
+        url_fields = url_field if isinstance(url_field, tuple) else (url_field,)
+        apply_url = next(
+            (item.get(field) for field in url_fields if item.get(field)),
+            "",
+        )
+        job = normalize_job(
+            item.get(title_field),
+            item.get(location_field),
+            urljoin(base_url, str(apply_url or "")),
+            source,
+        )
+        if job and job["apply_url"] not in seen:
+            seen.add(job["apply_url"])
+            jobs.append(job)
+    return jobs
+
+
 def ats_jobs(url, session=None):
+    if not is_ats_board_url(url):
+        return None
     client = session or requests
     parsed = urlparse(url)
-    host = parsed.netloc.lower()
+    host = parsed.hostname.lower()
     path = parsed.path.strip("/")
     token = path.split("/")[0] if path else ""
-    try:
-        if "boards.greenhouse.io" in host or "job-boards.greenhouse.io" in host:
-            return greenhouse_jobs(client.get(
-                f"https://boards-api.greenhouse.io/v1/boards/{token}/jobs?content=true",
+    headers = {"Accept": "application/json"}
+    page_size = 100
+
+    if host in {"boards.greenhouse.io", "job-boards.greenhouse.io"}:
+        payload = response_json(client.get(
+            f"https://boards-api.greenhouse.io/v1/boards/{token}/jobs?content=true",
+            timeout=12,
+            headers=headers,
+        ))
+        return greenhouse_jobs(payload), True
+
+    if host == "jobs.lever.co":
+        postings = []
+        complete = False
+        for page in range(20):
+            skip = page * page_size
+            payload = response_json(client.get(
+                f"https://api.lever.co/v0/postings/{token}"
+                f"?mode=json&skip={skip}&limit={page_size}",
                 timeout=12,
-                headers={"Accept": "application/json"},
-            ).json())
-        if "jobs.lever.co" in host:
-            return lever_jobs(client.get(
-                f"https://api.lever.co/v0/postings/{token}?mode=json&limit=100",
+                headers=headers,
+            ))
+            if not isinstance(payload, list):
+                raise ValueError("Unexpected Lever response structure")
+            postings.extend(payload)
+            if len(payload) < page_size:
+                complete = True
+                break
+        return lever_jobs(postings), complete
+
+    if host == "jobs.ashbyhq.com":
+        payload = response_json(client.get(
+            f"https://api.ashbyhq.com/posting-api/job-board/{token}",
+            timeout=12,
+            headers=headers,
+        ))
+        postings = posting_list(payload, "jobPostings", "Ashby")
+        return normalize_postings(
+            postings, "ashby", "title", "location", "jobUrl"
+        ), True
+
+    if host == "apply.workable.com":
+        payload = response_json(client.get(
+            f"https://apply.workable.com/api/v3/accounts/{token}/jobs",
+            timeout=12,
+            headers=headers,
+        ))
+        postings = posting_list(payload, "results", "Workable")
+        return normalize_postings(
+            postings, "workable", "title", "location",
+            ("application_url", "url"),
+        ), len(postings) < page_size
+
+    if host.endswith(".recruitee.com"):
+        token = host.split(".")[0]
+        payload = response_json(client.get(
+            f"https://{token}.recruitee.com/api/offers/",
+            timeout=12,
+            headers=headers,
+        ))
+        postings = posting_list(payload, "offers", "Recruitee")
+        jobs = []
+        for item in postings:
+            if not isinstance(item, dict):
+                continue
+            job = normalize_job(
+                item.get("title"),
+                item.get("city") or item.get("location"),
+                item.get("careers_url") or item.get("url"),
+                "recruitee",
+            )
+            if job:
+                jobs.append(job)
+        return jobs, len(postings) < page_size
+
+    if host == "jobs.smartrecruiters.com":
+        postings = []
+        complete = False
+        for page in range(20):
+            offset = page * page_size
+            payload = response_json(client.get(
+                "https://api.smartrecruiters.com/v1/postings?"
+                f"companyIdentifier={token}&limit={page_size}&offset={offset}",
                 timeout=12,
-                headers={"Accept": "application/json"},
-            ).json())
-        if "jobs.ashbyhq.com" in host:
-            payload = client.get(
-                f"https://api.ashbyhq.com/posting-api/job-board/{token}",
-                timeout=12,
-                headers={"Accept": "application/json"},
-            ).json()
-            postings = payload.get("jobPostings", []) if isinstance(payload, dict) else []
-            return [
-                job for job in (
-                    normalize_job(
-                        item.get("title"),
-                        item.get("location"),
-                        item.get("jobUrl"),
-                        "ashby",
-                    ) for item in postings if isinstance(item, dict)
-                ) if job
-            ]
-        if "apply.workable.com" in host:
-            payload = client.get(
-                f"https://apply.workable.com/api/v3/accounts/{token}/jobs",
-                timeout=12,
-                headers={"Accept": "application/json"},
-            ).json()
-            postings = payload.get("results", []) if isinstance(payload, dict) else []
-            return [
-                job for job in (
-                    normalize_job(
-                        item.get("title"),
-                        item.get("location"),
-                        item.get("application_url") or item.get("url"),
-                        "workable",
-                    ) for item in postings if isinstance(item, dict)
-                ) if job
-            ]
-        if host.endswith(".recruitee.com"):
-            token = host.split(".")[0]
-            payload = client.get(
-                f"https://{token}.recruitee.com/api/offers/",
-                timeout=12,
-                headers={"Accept": "application/json"},
-            ).json()
-            postings = payload.get("offers", []) if isinstance(payload, dict) else []
-            return [
-                job for job in (
-                    normalize_job(
-                        item.get("title"),
-                        item.get("city") or item.get("location"),
-                        item.get("careers_url") or item.get("url"),
-                        "recruitee",
-                    ) for item in postings if isinstance(item, dict)
-                ) if job
-            ]
-        if "jobs.smartrecruiters.com" in host:
-            payload = client.get(
-                f"https://api.smartrecruiters.com/v1/postings?"
-                f"companyIdentifier={token}&limit=100",
-                timeout=12,
-                headers={"Accept": "application/json"},
-            ).json()
-            postings = payload.get("content", []) if isinstance(payload, dict) else []
-            return [
-                job for job in (
-                    normalize_job(
-                        item.get("name"),
-                        item.get("location"),
-                        item.get("applyUrl") or item.get("ref"),
-                        "smartrecruiters",
-                    ) for item in postings if isinstance(item, dict)
-                ) if job
-            ]
-        if host.endswith(".myworkdayjobs.com"):
-            tenant = host.split(".")[0]
-            site = path.split("/")[0]
+                headers=headers,
+            ))
+            page_postings = posting_list(payload, "content", "SmartRecruiters")
+            postings.extend(page_postings)
+            total = payload.get("totalFound")
+            if isinstance(total, int) and len(postings) >= total:
+                complete = True
+                break
+            if len(page_postings) < page_size:
+                complete = True
+                break
+        return normalize_postings(
+            postings, "smartrecruiters", "name", "location", ("applyUrl", "ref")
+        ), complete
+
+    if host.endswith(".myworkdayjobs.com"):
+        tenant = host.split(".")[0]
+        site = path.split("/")[0]
+        postings = []
+        complete = False
+        for page in range(20):
+            offset = page * page_size
             response = client.post(
                 f"https://{host}/wday/cxs/{tenant}/{site}/jobs",
-                json={"appliedFacets": {}, "limit": 100, "offset": 0, "searchText": ""},
+                json={
+                    "appliedFacets": {},
+                    "limit": page_size,
+                    "offset": offset,
+                    "searchText": "",
+                },
                 timeout=12,
-                headers={"Accept": "application/json", "Content-Type": "application/json"},
+                headers={**headers, "Content-Type": "application/json"},
             )
-            payload = response.json()
-            postings = payload.get("jobPostings", []) if isinstance(payload, dict) else []
-            return [
-                job for job in (
-                    normalize_job(
-                        item.get("title"),
-                        item.get("locationsText"),
-                        urljoin(url, item.get("externalPath", "")),
-                        "workday",
-                    ) for item in postings if isinstance(item, dict)
-                ) if job
-            ]
-    except (requests.RequestException, ValueError, json.JSONDecodeError):
-        return []
-    return []
+            payload = response_json(response)
+            page_postings = posting_list(payload, "jobPostings", "Workday")
+            postings.extend(page_postings)
+            total = payload.get("total")
+            if isinstance(total, int) and len(postings) >= total:
+                complete = True
+                break
+            if len(page_postings) < page_size:
+                complete = True
+                break
+        jobs = []
+        for item in postings:
+            if not isinstance(item, dict):
+                continue
+            job = normalize_job(
+                item.get("title"),
+                item.get("locationsText"),
+                urljoin(url, str(item.get("externalPath") or "")),
+                "workday",
+            )
+            if job:
+                jobs.append(job)
+        return jobs, complete
+
+    return None
 
 
 def sitemap_jobs(url, session=None, limit=50):
@@ -370,15 +522,27 @@ def browser_jobs(url, browser):
         page.wait_for_timeout(1000)
         html = page.content()
         jobs.extend(jsonld_jobs(html, page.url))
-        jobs.extend(dom_jobs(page, page.url))
         links = page.eval_on_selector_all(
             "a[href]",
             "elements => elements.map(element => element.href)",
         )
-        candidates = [
+        link_markup = "".join(
+            f'<a href="{link}"></a>' for link in links if isinstance(link, str)
+        )
+        candidates = ats_board_urls(link_markup, page.url)
+        for candidate in candidates:
+            try:
+                snapshot = ats_jobs(candidate)
+            except (requests.RequestException, ValueError, json.JSONDecodeError):
+                continue
+            if snapshot is not None:
+                jobs.extend(snapshot[0])
+        candidates.extend(
             link for link in links
-            if isinstance(link, str) and JOB_LINK_RE.search(link)
-        ]
+            if isinstance(link, str)
+            and JOB_LINK_RE.search(link)
+            and JOB_DETAIL_PATH_RE.search(urlparse(link).path)
+        )
         for candidate in candidates[:20]:
             try:
                 response = requests.get(
@@ -386,14 +550,16 @@ def browser_jobs(url, browser):
                     timeout=8,
                     headers={"User-Agent": USER_AGENT},
                 )
-                jobs.extend(jsonld_jobs(response.text, candidate))
+                if response.status_code < 400:
+                    jobs.extend(jsonld_jobs(response.text, candidate))
             except requests.RequestException:
                 continue
     except (PlaywrightTimeout, PlaywrightError):
         pass
     finally:
         context.close()
-    return jobs
+    deduplicated = {job["apply_url"]: job for job in jobs}
+    return list(deduplicated.values())
 
 
 def discover_company(slug, url, session=None, browser=None):
@@ -403,9 +569,14 @@ def discover_company(slug, url, session=None, browser=None):
         "checked_at": checked_at,
         "method": "none",
         "accessible": False,
+        "status": "unknown",
+        "complete": False,
         "open_jobs": [],
         "error": None,
     }
+    if is_search_page(url):
+        result["error"] = "search_engine_url_not_official"
+        return result
     client = session or requests
     try:
         response = client.get(
@@ -415,25 +586,54 @@ def discover_company(slug, url, session=None, browser=None):
             headers={"User-Agent": USER_AGENT, "Accept": "text/html,*/*;q=0.8"},
         )
         result["accessible"] = 200 <= response.status_code < 400 and bool(response.text.strip())
+        if not result["accessible"]:
+            result["error"] = "careers_page_unavailable"
+            return result
         html = response.text or ""
         jobs = jsonld_jobs(html, response.url)
         if jobs:
-            result.update(method="json_ld", open_jobs=jobs)
+            result.update(method="json_ld", status="open", open_jobs=jobs)
             return result
-        ats = ats_jobs(url, session=client)
-        if ats:
-            result.update(method="ats_api", open_jobs=ats)
+
+        board_urls = ats_board_urls(html, response.url)
+        board_jobs = []
+        found_board = False
+        complete = True
+        for board_url in board_urls:
+            try:
+                snapshot = ats_jobs(board_url, session=client)
+            except (requests.RequestException, ValueError, json.JSONDecodeError):
+                complete = False
+                continue
+            if snapshot is None:
+                continue
+            found_board = True
+            jobs, board_complete = snapshot
+            board_jobs.extend(jobs)
+            complete = complete and board_complete
+        if board_jobs:
+            deduplicated = {job["apply_url"]: job for job in board_jobs}
+            result.update(
+                method="ats_api",
+                status="open",
+                complete=complete,
+                open_jobs=list(deduplicated.values()),
+            )
             return result
+        if found_board and complete:
+            result.update(method="ats_api", status="none", complete=True)
+            return result
+
         sitemap = sitemap_jobs(url, session=client)
         if sitemap:
-            result.update(method="sitemap", open_jobs=sitemap)
+            result.update(method="sitemap", status="open", open_jobs=sitemap)
             return result
         if browser:
             browser_result = browser_jobs(url, browser)
             if browser_result:
-                result.update(method="browser", open_jobs=browser_result)
+                result.update(method="browser", status="open", open_jobs=browser_result)
                 return result
-        result["error"] = "no_jobs_found"
+        result["error"] = "no_verified_jobs_found"
     except (requests.RequestException, ValueError) as error:
         result["error"] = type(error).__name__
     return result
@@ -451,13 +651,19 @@ def discover_all(companies_csv, output_file, workers=12, browser_fallback=True):
         }
         for future in as_completed(futures):
             results[futures[future]] = future.result()
+    if len(results) != len(targets):
+        raise RuntimeError(
+            f"Job discovery covered {len(results)} of {len(targets)} company rows"
+        )
     if browser_fallback:
         from playwright.sync_api import sync_playwright
 
         with sync_playwright() as playwright:
             browser = playwright.chromium.launch(headless=True)
             for index, (slug, result) in enumerate(results.items(), start=1):
-                if result["open_jobs"]:
+                if result["status"] in {"open", "none"}:
+                    continue
+                if not result["accessible"] or is_search_page(result["careers_url"]):
                     continue
                 if index % 25 == 0:
                     print(f"Browser fallback progress: {index}/{len(results)}", file=sys.stderr)
@@ -467,7 +673,7 @@ def discover_all(companies_csv, output_file, workers=12, browser_fallback=True):
                     result["error"] = "browser_error"
                     continue
                 if browser_result:
-                    result.update(method="browser", open_jobs=browser_result)
+                    result.update(method="browser", status="open", open_jobs=browser_result)
                     result["error"] = None
             browser.close()
 
@@ -494,5 +700,10 @@ if __name__ == "__main__":
         sys.exit(1)
     print(
         f"Job discovery checked {len(document['companies'])} companies; "
-        f"{sum(len(item['open_jobs']) for item in document['companies'].values())} jobs found."
+        f"{sum(len(item['open_jobs']) for item in document['companies'].values())} "
+        f"verified local jobs found; "
+        f"{sum(item.get('status') == 'none' for item in document['companies'].values())} "
+        f"complete feeds had no local openings; "
+        f"{sum(item.get('status') == 'unknown' for item in document['companies'].values())} "
+        "companies remain Not confirmed."
     )
