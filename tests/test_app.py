@@ -340,13 +340,11 @@ def test_footer_contains_owner_handle_and_safe_actions(client):
 def test_buy_me_a_coffee_link_requires_a_valid_profile_url(client, monkeypatch):
     monkeypatch.setitem(app.config, "BUY_ME_A_COFFEE_URL", "https://www.buymeacoffee.com/ashokk65")
     response = client.get("/")
-    assert b"Take me to UPI" in response.data
     assert b"Buy me a coffee" in response.data
     assert b'href="https://www.buymeacoffee.com/ashokk65"' not in response.data
 
     monkeypatch.setitem(app.config, "BUY_ME_A_COFFEE_URL", "javascript:alert(1)")
     response = client.get("/")
-    assert b"Take me to UPI" in response.data
     assert b"Payment setup required" not in response.data
     assert b"Buy me a coffee" in response.data
     assert b'href="javascript:alert(1)"' not in response.data
@@ -355,7 +353,7 @@ def test_buy_me_a_coffee_link_requires_a_valid_profile_url(client, monkeypatch):
 def test_payment_link_accepts_a_secure_https_gateway(client, monkeypatch):
     monkeypatch.setitem(app.config, "PAYMENT_LINK", "https://rzp.io/l/example")
     response = client.get("/")
-    assert b"Take me to UPI" in response.data
+    assert b"data-donation-trigger" in response.data
     assert b"Cards" not in response.data
     assert b"Net Banking" not in response.data
 
@@ -364,24 +362,26 @@ def test_support_button_is_visible_with_the_placeholder(client, monkeypatch):
     monkeypatch.setitem(app.config, "PAYMENT_LINK", "https://rzp.io/l/your-payment-link")
     response = client.get("/")
     assert b"data-donation-trigger" in response.data
-    assert b"Take me to UPI" in response.data
     assert b"Payment setup required" not in response.data
     assert b"Buy me a coffee" in response.data
 
 
-def test_direct_upi_id_generates_qr_and_app_link(client, monkeypatch):
+def test_direct_upi_id_generates_qr_and_copy_option(client, monkeypatch):
     monkeypatch.setitem(app.config, "UPI_ID", "beyongbig@axl")
     monkeypatch.setitem(app.config, "UPI_PAYEE_NAME", "BeyondBig")
     response = client.get("/")
     assert b'data-upi-uri="upi://pay?pa=beyongbig@axl&pn=BeyondBig&cu=INR"' in response.data
-    assert b"Take me to UPI" in response.data
+    assert b"Take me to UPI" not in response.data
+    assert b'href="upi://pay' not in response.data
     assert b"beyongbig@axl" in response.data
-    assert b"Fuel the BeyondBig build" in response.data
-    assert b"Take me to UPI" in response.data
+    assert b'<h2 id="donation-title">Buy me a coffee</h2>' in response.data
+    assert b"Scan the QR code with your UPI app. Or take a screenshot and upload it, if supported." in response.data
+    assert b"Or copy the UPI ID." in response.data
+    assert b"Help keep BeyondBig free for job seekers." in response.data
     assert b"I\xe2\x80\x99m buying the coffee" not in response.data
-    assert b"Coffee first. Debugging second. Hiring links always." in response.data
+    assert b"Coffee in. Job leads out." in response.data
     assert b"Current status:" not in response.data
-    assert b"On laptop, scan the QR with your phone or copy the UPI ID." in response.data
+    assert b"Check payment details in your UPI app. Never share your UPI PIN." in response.data
 
 
 def test_core_it_switch_keeps_explore_section(client):

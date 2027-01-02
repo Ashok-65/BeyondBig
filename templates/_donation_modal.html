@@ -3,39 +3,40 @@
     <button class="donation-close" type="button" data-donation-close aria-label="Close support dialog">
       <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg>
     </button>
-    <div class="donation-icon" aria-hidden="true">
-      <svg viewBox="0 0 24 24" focusable="false">
-        <path d="M5 9h11v5a5 5 0 0 1-5 5H10a5 5 0 0 1-5-5V9Z"/>
-        <path d="M16 11h1.5a2.5 2.5 0 0 1 0 5H16"/>
-        <path d="M8 6c0-1 .8-1.5.8-2.5M12 6c0-1 .8-1.5.8-2.5"/>
-        <path d="M10.5 14.5c-2-1.2-3.2-2.2-3.2-3.5 0-1.1.8-1.8 1.8-1.8.8 0 1.3.5 1.4 1 .1-.5.6-1 1.4-1 1 0 1.8.7 1.8 1.8 0 1.3-1.2 2.3-3.2 3.5Z"/>
-      </svg>
-    </div>
-    <p class="eyebrow">A tiny coffee, a big boost</p>
-    <h2 id="donation-title">Fuel the BeyondBig build ☕</h2>
-    <p>While I debug job feeds, chase broken links, and keep Hyderabad job search free, a coffee keeps the ideas brewing.</p>
-    {% if upi_id %}
-    <div class="upi-heading">
-      <span>One coffee, any amount you choose.</span>
-      <strong>Scan the QR, or tap the big green button to open your UPI app.</strong>
-    </div>
-    <div class="upi-payment">
-      <div class="upi-qr" data-upi-qr data-upi-uri="upi://pay?pa={{ upi_id }}&pn={{ upi_payee_name|urlencode }}&cu=INR" aria-label="QR code for UPI payment"></div>
-      <div class="upi-details">
-        <span>UPI ID</span>
-        <strong>{{ upi_id }}</strong>
-        <button type="button" data-copy-upi="{{ upi_id }}">Copy UPI ID</button>
-        <small data-upi-copy-feedback aria-live="polite"></small>
+    <div class="donation-intro">
+      <div class="donation-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" focusable="false">
+          <path d="M5 9h11v5a5 5 0 0 1-5 5H10a5 5 0 0 1-5-5V9Z"/>
+          <path d="M16 11h1.5a2.5 2.5 0 0 1 0 5H16"/>
+          <path d="M8 6c0-1 .8-1.5.8-2.5M12 6c0-1 .8-1.5.8-2.5"/>
+        </svg>
+      </div>
+      <div>
+        <h2 id="donation-title">Buy me a coffee</h2>
+        <p class="donation-lead">Help keep BeyondBig free for job seekers.</p>
       </div>
     </div>
-    <a class="donation-continue donation-upi donation-upi-primary" href="upi://pay?pa={{ upi_id }}&pn={{ upi_payee_name|urlencode }}&cu=INR" data-upi-mobile-link>
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13v7a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8Zm13 2h1.5a2.5 2.5 0 0 1 0 5H17m-9-12v2m4-2v2"/></svg>
-      Take me to UPI
-    </a>
+    {% if upi_id %}
+    <section class="upi-payment" aria-label="Pay with UPI">
+      <div class="upi-qr-option">
+        <p>Scan the QR code with your UPI app. Or take a screenshot and upload it, if supported.</p>
+        <div class="upi-qr" data-upi-qr data-upi-uri="upi://pay?pa={{ upi_id }}&pn={{ upi_payee_name|urlencode }}&cu=INR" aria-label="QR code for UPI payment"></div>
+      </div>
+      <div class="upi-copy-option">
+        <p>Or copy the UPI ID.</p>
+        <div class="upi-details">
+          <strong class="upi-id-value">{{ upi_id }}</strong>
+          <button type="button" data-copy-upi="{{ upi_id }}">Copy UPI ID</button>
+          <small data-upi-copy-feedback aria-live="polite"></small>
+        </div>
+      </div>
+    </section>
     {% else %}
-    <button class="donation-continue" type="button" disabled>Take me to UPI</button>
+    <p class="upi-unavailable" role="status">UPI details are not available right now. Please try again later.</p>
     {% endif %}
-    <p class="coffee-humor">Coffee first. Debugging second. Hiring links always.</p>
-    <small class="donation-security">On mobile, UPI opens your installed app. On laptop, scan the QR with your phone or copy the UPI ID.</small>
+    <div class="donation-footer">
+      <p class="coffee-humor">Coffee in. Job leads out.</p>
+      <small class="donation-security">Check payment details in your UPI app. Never share your UPI PIN.</small>
+    </div>
   </div>
 </dialog>
